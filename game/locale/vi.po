@@ -1,0 +1,9330 @@
+# Translations template for PROJECT.
+# Copyright (C) 2022 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2022.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-09 16:48+0200\n"
+"PO-Revision-Date: 2026-12-10 09:45+0000\n"
+"Last-Translator: nam123depchai <amnickw@gmail.com>\n"
+"Language-Team: Vietnamese <https://translate.revolutionarygamesstudio.com/projects/thrive/thrive-game/vi/>\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 5.16.1\n"
+"Generated-By: Babel 2.10.3\n"
+
+msgid "2D_MOVEMENT_TYPE_SELECTION"
+msgstr "Kiểu di chuyển 2D:"
+
+msgid "3D_EDITOR"
+msgstr "Trình chỉnh sửa 3D"
+
+msgid "3D_MOVEMENT"
+msgstr "Di chuyển 3D"
+
+msgid "3D_MOVEMENT_TYPE_SELECTION"
+msgstr "Kiểu di chuyển 3D:"
+
+msgid "ABILITIES"
+msgstr "Khả năng"
+
+msgid "ABORT"
+msgstr "Hủy"
+
+msgid "ABORTED_DOT"
+msgstr "Đã hủy."
+
+msgid "ABSORBERS_COUNT"
+msgstr "Bộ hấp thụ:"
+
+msgid "ABYSSOPELAGIC"
+msgstr "Vùng vực thẳm"
+
+msgid "ACCEPT"
+msgstr "Chấp nhận"
+
+msgid "ACHIEVEMENTS"
+msgstr "Thành tựu"
+
+#, fuzzy
+msgid "ACHIEVEMENTS_LOAD_FAILED"
+msgstr "Thành tựu {0} / {1}"
+
+#, fuzzy
+msgid "ACHIEVEMENTS_LOAD_FAILED_DESCRIPTION"
+msgstr "Mod tuyệt vời của tôi"
+
+msgid "ACHIEVEMENTS_TOTAL"
+msgstr "Thành tựu {0} / {1}"
+
+msgid "ACHIEVEMENT_ACHIEVED"
+msgstr "Đã hoàn thành"
+
+msgid "ACHIEVEMENT_LOCKED"
+msgstr "Đã khóa"
+
+msgid "ACTION_AWAKEN"
+msgstr "Thức tỉnh ({0:F1} / {1:F1})"
+
+msgid "ACTION_AWAKEN_TOOLTIP"
+msgstr "Chuyển sang Giai đoạn Thức tỉnh. Có thể thực hiện khi bạn có đủ năng lượng não (loại mô có sợi trục)."
+
+msgid "ACTION_BLOCKED_WHILE_ANOTHER_IN_PROGRESS"
+msgstr "Hành động bị chặn do đang có hành động khác diễn ra"
+
+msgid "ACTION_DELETE"
+msgstr "Xóa"
+
+msgid "ACTION_DOUBLE_POPULATION"
+msgstr "Gấp đôi dân số"
+
+msgid "ACTION_DUPLICATE_UNITS"
+msgstr "Nhân bản đơn vị"
+
+msgid "ACTION_HALF_POPULATION"
+msgstr "Giảm một nữa dân số"
+
+msgid "ACTION_TELEPORT"
+msgstr "Dịch chuyển"
+
+msgid "ACTIVE"
+msgstr "Kích hoạt"
+
+msgid "ACTIVE_THREAD_COUNT"
+msgstr "Luồng hiện tại:"
+
+msgid "ACTIVITY_EXPLANATION"
+msgstr ""
+"Các vi sinh vật hoạt động sẽ di chuyển và quay vòng khi không có gì thú vị xảy ra.\n"
+"Các vi sinh vật bám chặt (sessile) sẽ đứng yên và chờ môi trường thay đổi trước khi hành động."
+
+msgid "ACTOMYOSIN"
+msgstr ""
+
+#, fuzzy
+msgid "ACTOMYOSIN_DESCRIPTION"
+msgstr "Chemoplast là cấu trúc màng kép chứa protein có khả năng chuyển đổi [thrive:compound type=\"hydrogensulfide\"][/thrive:compound], khí [thrive:compound type=\"carbondioxide\"][/thrive:compound] và nước thành [thrive:compound type=\"glucose\"][/thrive:compound] trong quá trình gọi là [b]khổng sinh sulfua hydrogen[/b]. Tốc độ sản xuất [thrive:compound type=\"glucose\"][/thrive:compound] của nó tỉ lệ với nồng độ [thrive:compound type=\"carbondioxide\"][/thrive:compound]."
+
+#, fuzzy
+msgid "ACTOMYOSIN_PROCESSES_DESCRIPTION"
+msgstr "Biến [thrive:compound type=\"hydrogensulfide\"][/thrive:compound] thành [thrive:compound type=\"glucose\"][/thrive:compound]. Tốc độ tỷ lệ với nồng độ của [thrive:compound type=\"carbondioxide\"][/thrive:compound]."
+
+msgid "ADDITIONAL_VALIDATION_FAILED"
+msgstr "Các kiểm tra bổ sung đã phát hiện một vấn đề: {0}"
+
+msgid "ADD_INPUT_BUTTON_TOOLTIP"
+msgstr "Thêm phím tắt mới"
+
+msgid "ADVANCED_VIEW"
+msgstr "Nâng cao"
+
+msgid "ADVANCED_VIEW_BUTTON_TOOLTIP"
+msgstr "Mở giao diện thiết lập nâng cao"
+
+msgid "AEROBIC_RESPIRATION"
+msgstr "Hô hấp hiếu khí"
+
+msgid "AGENTS"
+msgstr "Tác nhân"
+
+msgid "AGENTS_COLON"
+msgstr "Tác nhân:"
+
+msgid "AGENT_NAME"
+msgstr "Tác nhân {0}"
+
+msgid "AGGRESSION_EXPLANATION"
+msgstr ""
+"Vi sinh vật hung hăng sẽ rượt đuổi con mồi từ khoảng cách xa hơn\n"
+"và có xu hướng chống trả kẻ săn mồi khi bị tấn công.\n"
+"Vi sinh vật hiền hòa sẽ không chủ động tiếp cận các sinh vật khác từ xa\n"
+"và ít có khả năng sử dụng độc tố để chống lại kẻ săn mồi."
+
+msgid "AGGRESSIVE"
+msgstr "Hung hăng"
+
+msgid "AI_MUTATION_RATE"
+msgstr "Tỷ lệ đột biến của AI"
+
+msgid "AI_MUTATION_RATE_EXPLANATION"
+msgstr "(tốc độ mà loài AI đột biến)"
+
+msgid "ALL"
+msgstr "Tất cả"
+
+msgid "ALLOW_SPECIES_SWITCH_ON_EXTINCTION"
+msgstr "Cho phép chuyển sang loài liên quan khi bị tuyệt chủng"
+
+msgid "ALLOW_SPECIES_SWITCH_ON_EXTINCTION_EXPLANATION"
+msgstr "(cho phép tiếp tục chơi với một loài khác khi loài hiện tại bị tuyệt chủng thay vì kết thúc trò chơi)"
+
+msgid "ALL_WORLDS_GENERAL_STATISTICS"
+msgstr "Thống kê tổng quát của tất cả thế giới"
+
+#, fuzzy
+msgid "ALL_WORLDS_STATISTICS"
+msgstr ""
+"[b]Các thế hệ:[/b]\n"
+"{0}\n"
+"[b]Tổng số loài:[/b]\n"
+"Trung bình {1}; Độ lệch chuẩn {2}\n"
+"[b]Các loài còn tồn tại:[/b]\n"
+"Trung bình {3}; Độ lệch chuẩn {4}\n"
+"[b]Số lượng loài trên mỗi vùng:[/b]\n"
+"Trung bình {5}; Độ lệch chuẩn {6}\n"
+"[b]Tổng dân số trên mỗi vùng:[/b]\n"
+"Trung bình {7}; Độ lệch chuẩn {8}\n"
+"[b]Kích thước lưới trung bình của loài vi sinh vật:[/b]\n"
+"Trung bình {9}; Độ lệch chuẩn {10}\n"
+"\n"
+"[b]Dữ liệu Bào Quan Tổng Quát:[/b]"
+
+msgid "ALREADY_ASCENDED"
+msgstr "Bạn đã thăng hoa rồi"
+
+msgid "ALT"
+msgstr "Alt"
+
+msgid "ALTERNATIVE_TIMESCALE_TOOLTIP"
+msgstr ""
+"Thay đổi tốc độ thay thế của mô phỏng.  \n"
+"Tốc độ này có thể dùng bằng cách nhấn nút trên HUD có giá trị tương ứng.  \n"
+"Giá trị cao hơn có thể cần CPU rất mạnh để chạy."
+
+msgid "ALTERNATVE_TIMESCALE"
+msgstr "Thời gian thay thế"
+
+msgid "ALWAYS_RESET_ENVIRONMENT"
+msgstr ""
+
+#, fuzzy
+msgid "ALWAYS_RESET_ENVIRONMENT_EXPLANATION"
+msgstr ""
+"Vi sinh vật hung hăng sẽ rượt đuổi con mồi từ khoảng cách xa hơn\n"
+"và có xu hướng chống trả kẻ săn mồi khi bị tấn công.\n"
+"Vi sinh vật hiền hòa sẽ không chủ động tiếp cận các sinh vật khác từ xa\n"
+"và ít có khả năng sử dụng độc tố để chống lại kẻ săn mồi."
+
+msgid "ALWAYS_VISIBLE"
+msgstr "Luôn hiển thị"
+
+msgid "AMBIANCE_VOLUME"
+msgstr "Âm lượng môi trường"
+
+msgid "AMMONIA"
+msgstr "Amoniac"
+
+msgid "AMMONIA_COST"
+msgstr "Chi phí amoniac:"
+
+msgid "AMMONIA_LEVELS"
+msgstr "Mức amoniac"
+
+msgid "AMOUNT_OF_AUTOSAVE_TO_KEEP"
+msgstr "Số lượng bản lưu tự động cần giữ lại:"
+
+msgid "AMOUNT_OF_QUICKSAVE_TO_KEEP"
+msgstr "Số lượng bản lưu nhanh cần giữ lại:"
+
+msgid "AND_UNLOCK_CONDITION"
+msgstr "và"
+
+msgid "ANISOTROPIC_FILTERING"
+msgstr "Lọc bất đẳng hướng:"
+
+msgid "ANTIALIASING_MSAA_TAA"
+msgstr "MSAA + TAA"
+
+msgid "ANTI_ALIASING_FXAA"
+msgstr "FXAA"
+
+msgid "ANTI_ALIASING_MODE"
+msgstr "Chế độ chống răng cưa:"
+
+msgid "ANTI_ALIASING_MSAA"
+msgstr "MSAA"
+
+msgid "ANTI_ALIASING_TAA"
+msgstr "TAA"
+
+msgid "APPEARANCE"
+msgstr "Hình dạng"
+
+msgid "APPLY"
+msgstr "Áp dụng"
+
+msgid "APPLY_CHANGES"
+msgstr "Áp dụng thay đổi"
+
+msgid "APRIL"
+msgstr "Tháng tư"
+
+msgid "ARE_YOU_SURE_TO_RESET_ALL_SETTINGS"
+msgstr "Bạn có chắc muốn đặt lại tất cả cài đặt về giá trị mặc định không?"
+
+msgid "ARE_YOU_SURE_TO_RESET_INPUT_SETTINGS"
+msgstr "Bạn có chắc muốn đặt lại các cài đặt điều khiển về giá trị mặc định không?"
+
+msgid "ARTIST_COLON"
+msgstr "Nghệ sĩ:"
+
+msgid "ARTWORK_TITLE"
+msgstr "\"{0}\" - {1}"
+
+msgid "ART_BY"
+msgstr "Tác phẩm của {0}"
+
+msgid "ART_GALLERY"
+msgstr "Phòng trưng bày nghệ thuật"
+
+msgid "ASCENSION_CONGRATULATIONS"
+msgstr "Chúc mừng!"
+
+msgid "ASCENSION_CONGRATULATIONS_CONTENT"
+msgstr ""
+"Bạn đã thăng hoa và hoàn thành trò chơi. Chúc mừng bạn đã đạt đến cuối trò chơi!\n"
+"\n"
+"Bạn có thể tiếp tục chơi ở Giai đoạn Không gian với các Công Cụ Thần đã mở khóa để thoải mái khám phá trong chế độ sandbox.\n"
+"\n"
+"Bạn cũng có thể hạ xuống và quay lại Giai đoạn Vi sinh vật trong file lưu này, chơi lại tất cả các giai đoạn với các ưu đãi bổ sung.\n"
+"\n"
+"Tổng số lần thăng hoa trong file lưu này: {0}"
+
+msgid "ASCENSION_STAGE"
+msgstr "Giai đoạn Thăng hoa"
+
+msgid "ASSEMBLY_CLASS_REQUIRED"
+msgstr "Cần có lớp mod assembly khi đã chỉ định assembly"
+
+#, fuzzy
+msgid "ASSEMBLY_REQUIRED_WITH_MOD_CLASS"
+msgstr "Cần có mod assembly khi bật tính năng tự động Harmony"
+
+msgid "ASSUME_HYPERTHREADING"
+msgstr "Giả định CPU đã bật siêu phân luồng"
+
+msgid "ASSUME_HYPERTHREADING_TOOLTIP"
+msgstr ""
+"Không thể tự động phát hiện liệu hyperthreading đã được bật hay chưa.\n"
+"Điều này ảnh hưởng đến số lượng luồng mặc định vì các luồng hyperthreading không nhanh bằng các lõi CPU thực."
+
+msgid "ATMOSPHERIC_GASSES"
+msgstr "Các loại khí trong khí quyển"
+
+msgid "ATP"
+msgstr "ATP"
+
+msgid "ATP_BALANCE"
+msgstr "Cân bằng ATP"
+
+msgid "ATP_BALANCE_TOOLTIP"
+msgstr ""
+"Phần này hiển thị cân bằng ATP (năng lượng) tổng của tế bào hiện tại.\n"
+"Để tồn tại, cân bằng này cần là dương. Với các tế bào cố định, cân bằng có thể được coi là dương nếu loại trừ hoạt động di chuyển.\n"
+"Danh sách thả xuống bên dưới có thể được dùng để kiểm tra điều gì sẽ xảy ra nếu tế bào không có một số nguồn nguyên liệu cần thiết để tạo ATP.\n"
+"Ví dụ, một số tế bào chỉ có thể duy trì cân bằng ATP dương khi chúng có nhiều loại hợp chất cùng lúc để tạo ATP.\n"
+"Những loại tế bào này khó chơi hơn vì chúng yêu cầu có nhiều loại hợp chất trong kho cùng lúc để tồn tại."
+
+msgid "ATP_BALANCE_TOOLTIP_MULTICELLULAR"
+msgstr ""
+"Phần này hiển thị các tùy chọn để tính cân bằng ATP (năng lượng) cho các tế bào.\n"
+"Các cân bằng đã tính được hiển thị trong menu chọn loại tế bào.\n"
+"Danh sách thả xuống bên dưới có thể được dùng để kiểm tra điều gì sẽ xảy ra nếu tế bào không có một số nguồn nguyên liệu cần thiết để tạo ATP."
+
+msgid "ATP_BALANCE_WITHOUT_EXTERNAL_RESOURCES"
+msgstr "Không có nguồn bên ngoài"
+
+msgid "ATP_BALANCE_WITHOUT_GLUCOSE"
+msgstr "Không có Glucose"
+
+msgid "ATP_BALANCE_WITHOUT_HYDROGEN_SULFIDE"
+msgstr "Không có Hydrogen Sulfide"
+
+msgid "ATP_BALANCE_WITHOUT_IRON"
+msgstr "Không có Sắt"
+
+#, fuzzy
+msgid "ATP_BALANCE_WITH_ALL_COMPOUNDS"
+msgstr "Có đầy đủ các hợp chất cần thiết"
+
+msgid "ATP_PRODUCTION"
+msgstr "Sản xuất ATP"
+
+msgid "ATP_PRODUCTION_TOO_LOW"
+msgstr "SẢN XUẤT ATP QUÁ THẤP!"
+
+msgid "ATTEMPT_TO_WRITE_SAVE_FAILED"
+msgstr "Không thể ghi file lưu này. Tên file có thể quá dài hoặc bạn không có quyền ghi vào thư mục lưu."
+
+msgid "AT_CURSOR"
+msgstr "Tại con trỏ:"
+
+msgid "AUDIO_OUTPUT_DEVICE"
+msgstr "Thiết bị xuất âm thanh:"
+
+msgid "AUGUST"
+msgstr "Tháng Tám"
+
+msgid "AUTO"
+msgstr "Tự động"
+
+msgid "AUTO-EVO_EXPLANATION_EXPLANATION"
+msgstr "Bảng này hiển thị các con số mà dự đoán tự động (auto-evo) dựa vào. Tổng năng lượng mà một loài có thể thu được và chi phí cho mỗi cá thể của loài đó quyết định tổng số cá thể cuối cùng. Auto-evo sử dụng một mô hình đơn giản hóa của thực tế để tính toán mức độ hiệu quả của loài dựa trên năng lượng chúng có thể thu thập. Với mỗi nguồn thức ăn, hiển thị lượng năng lượng mà loài thu được từ nó. Ngoài ra, tổng năng lượng có sẵn từ nguồn đó cũng được hiển thị. Phần năng lượng mà loài thu được dựa trên mức độ fitness so với tổng fitness. Fitness là chỉ số đo khả năng loài sử dụng nguồn thức ăn đó."
+
+msgid "AUTO-EVO_POPULATION_CHANGED_2"
+msgstr "Quần thể {0} thay đổi {1} trong {2} do: {3}"
+
+msgid "AUTO-EVO_PREDICTION"
+msgstr "Dự đoán Auto-Evo"
+
+msgid "AUTO-EVO_PREDICTION_BOX_DESCRIPTION"
+msgstr ""
+"Bảng này hiển thị tổng năng lượng dự kiến thu được và số lượng cá thể (trong ngoặc) từ auto-evo cho loài đang chỉnh sửa.\n"
+"Auto-evo chạy mô phỏng dân số, là phần khác (ngoài hiệu suất của bạn) ảnh hưởng đến số lượng cá thể."
+
+msgid "AUTO-EVO_RESULTS_TITLE"
+msgstr "Kết quả Auto-Evo"
+
+msgid "AUTO-EVO_STEPS_DONE"
+msgstr "Hoàn thành {0:F1}%. {1:n0}/{2:n0} bước."
+
+msgid "AUTO-EVO_STRENGHT_MULTIPLIER"
+msgstr "Sức mạnh auto-evo tác động lên người chơi"
+
+msgid "AUTO-EVO_STRENGHT_MULTIPLIER_EXPLANATION"
+msgstr "(tỉ lệ phần trăm thay đổi dân số mà tự động-evo áp dụng cho loài người chơi)"
+
+msgid "AUTOSAVE_DURING_THE_GAME"
+msgstr "Tự động lưu trong trò chơi"
+
+#, fuzzy
+msgid "AUTO_CALCULATE_GROWTH_ORDER"
+msgstr "(tốc độ mà loài AI đột biến)"
+
+#, fuzzy
+msgid "AUTO_CALCULATE_GROWTH_ORDER_TOOLTIP"
+msgstr ""
+"Dung lượng lưu trữ của tế bào. Lưu trữ cao cho phép chứa nhiều hợp chất hơn cùng lúc.\n"
+"Các tế bào lưu trữ cao có thể sử dụng chiến lược không di chuyển liên tục mà phải nạp lại ATP một thời gian rồi mới di chuyển.\n"
+"Lưu ý rằng lượng lưu trữ thấp có thể gây thiếu ATP ngay cả khi cân bằng ATP dương. Những vấn đề này có thể tệ hơn do độ trễ hoặc hiệu suất trò chơi kém. Thêm dung lượng lưu trữ sẽ giúp cải thiện."
+
+msgid "AUTO_EVO"
+msgstr "Tự động‑Tiến hoá"
+
+msgid "AUTO_EVO_EXPLORER_TOOL_BUTTON"
+msgstr "Sử dụng trong Trình Duyệt Auto-Evo"
+
+msgid "AUTO_EVO_EXPLORING_TOOL"
+msgstr "Công Cụ Khám Phá Auto-Evo"
+
+#, fuzzy
+msgid "AUTO_EVO_FAILED_CHECK_LOGS"
+msgstr "Auto-evo không chạy được"
+
+#, fuzzy
+msgid "AUTO_EVO_MISSING_RESULTS_IN_SAVE_LIKELY_FAIL"
+msgstr "Kết quả Auto-evo bị thiếu. Nếu bạn tải bản lưu cũ, điều này là bình thường. Nếu không phải, vui lòng báo lỗi và gửi file nhật ký trò chơi cho chúng tôi."
+
+msgid "AUTO_EVO_MISSING_RESULT_DATA_OBJECT"
+msgstr "Kết quả Auto-evo bị thiếu. Nếu bạn tải bản lưu cũ, điều này là bình thường. Nếu không phải, vui lòng báo lỗi và gửi file nhật ký trò chơi cho chúng tôi."
+
+msgid "AUTO_EVO_RESULTS"
+msgstr "Kết quả Auto-evo:"
+
+msgid "AUTO_EVO_RESULTS_GLOBAL_TITLE"
+msgstr "Kết quả toàn cầu"
+
+msgid "AUTO_EVO_RESULTS_PATCH_TITLE"
+msgstr "Kết quả Đợt Đã Chọn"
+
+msgid "AUTO_EVO_RUN_STATUS"
+msgstr "trạng thái chạy:"
+
+msgid "AUTO_EVO_STATUS_COLON"
+msgstr "Trạng thái Auto-evo:"
+
+msgid "AUTO_MOVE_FORWARDS"
+msgstr "Di chuyển tự động về phía trước"
+
+msgid "AUTO_RESOLUTION"
+msgstr "Tự động ({0}x{1})"
+
+msgid "AVAILABLE_CONSTRUCTION_PROJECTS"
+msgstr "Các dự án xây dựng khả dụng"
+
+msgid "AVAILABLE_MODS"
+msgstr "Các Mod có sẵn"
+
+msgid "AVERAGE_SURFACE_CARBON_DIOXIDE_LEVEL"
+msgstr "Mức CO₂ trung bình trên bề mặt"
+
+msgid "AVERAGE_SURFACE_LIGHT_LEVEL"
+msgstr "Mức ánh sáng bề mặt trung bình"
+
+msgid "AVERAGE_SURFACE_NITROGEN_LEVEL"
+msgstr "Mức nitơ bề mặt trung bình"
+
+msgid "AVERAGE_SURFACE_OTHER_LEVEL"
+msgstr "Mức bề mặt trung bình của các khí khác"
+
+msgid "AVERAGE_SURFACE_OXYGEN_LEVEL"
+msgstr "Mức oxy bề mặt trung bình"
+
+msgid "AVERAGE_SURFACE_TEMPERATURE"
+msgstr "Nhiệt độ bề mặt trung bình"
+
+msgid "AWAKENING_STAGE"
+msgstr "Giai đoạn Thức tỉnh"
+
+msgid "AWARE_STAGE"
+msgstr "Giai đoạn Nhận Thức"
+
+msgid "BACK"
+msgstr "Quay lại"
+
+msgid "BACKGROUND_BLUR"
+msgstr "Mờ nền:"
+
+msgid "BACKSLASH"
+msgstr "Dấu gạch chéo ngược"
+
+msgid "BACKSPACE"
+msgstr "Xóa lùi"
+
+msgid "BACK_TO_SETTINGS"
+msgstr "Quay lại Cài đặt"
+
+msgid "BACTERIAL_THERMOSYNTHESIS"
+msgstr "Cú pháp Nhiệt vi khuẩn"
+
+msgid "BALANCE_DISPLAY_AT_DAY_ALWAYS"
+msgstr "Tính như là ngày"
+
+msgid "BALANCE_DISPLAY_AT_DAY_ALWAYS_TOOLTIP"
+msgstr "Khi bật, các số trong bảng này được tính như thể luôn là ngày"
+
+msgid "BALANCE_DISPLAY_WHILE_MOVING"
+msgstr "Bao gồm chi phí di chuyển"
+
+msgid "BALANCE_DISPLAY_WHILE_MOVING_TOOLTIP"
+msgstr "Khi bật, tính cân bằng và các số khác trong bảng này giả sử tế bào luôn di chuyển"
+
+msgid "BASE_MOBILITY"
+msgstr "Độ di chuyển cơ bản"
+
+msgid "BASE_MOVEMENT"
+msgstr "Di chuyển cơ bản"
+
+msgid "BASIC_VIEW"
+msgstr "Cơ bản"
+
+msgid "BASIC_VIEW_BUTTON_TOOLTIP"
+msgstr "Quay lại màn hình cài đặt cơ bản"
+
+msgid "BATHYPELAGIC"
+msgstr "Thủy sâu"
+
+msgid "BECOME_MACROSCOPIC"
+msgstr "Trở thành Vĩ mô ({0}/{1})"
+
+#, fuzzy
+msgid "BECOME_MACROSCOPIC_MISSING_CONDITIONS"
+msgstr "Trở thành Vĩ mô ({0}/{1})"
+
+msgid "BECOME_MULTICELLULAR"
+msgstr "Trở thành đa tế bào ({0}/{1})"
+
+msgid "BEGIN_THRIVING"
+msgstr "Bắt đầu Phát Triển"
+
+msgid "BEHAVIOUR"
+msgstr "Hành vi"
+
+msgid "BEHAVIOUR_ACTIVITY"
+msgstr "Hoạt động"
+
+msgid "BEHAVIOUR_AGGRESSION"
+msgstr "Ác tính"
+
+msgid "BEHAVIOUR_FEAR"
+msgstr "Sợ"
+
+msgid "BEHAVIOUR_FOCUS"
+msgstr "Tiêu điểm"
+
+msgid "BEHAVIOUR_OPPORTUNISM"
+msgstr "Cơ hội"
+
+msgid "BELOW_SEA_LEVEL"
+msgstr "{0}-{1}m dưới mực nước biển"
+
+msgid "BENCHMARKS"
+msgstr "Tiêu chuẩn"
+
+msgid "BENCHMARK_FINISHED"
+msgstr "Bản kiểm tra hoàn thành"
+
+msgid "BENCHMARK_PHASE"
+msgstr "Giai đoạn đo chuẩn:"
+
+msgid "BENCHMARK_RESULTS_COLON"
+msgstr "Kết quả:"
+
+msgid "BEST_PATCH_COLON"
+msgstr "Bản vá tốt nhất:"
+
+msgid "BETTER_TOGETHER"
+msgstr "Tốt Hơn Khi Cùng Nhau"
+
+msgid "BEYOND_THE_CELL"
+msgstr "Vượt qua Tế bào"
+
+#, fuzzy
+msgid "BEYOND_THE_MICROBE"
+msgstr "Vượt qua Tế bào"
+
+msgid "BIG_IRON_CHUNK"
+msgstr "Mảnh Sắt Lớn"
+
+msgid "BIG_IRON_CHUNK_BANANA"
+msgstr "Miếng Chuối Sắt Lớn"
+
+msgid "BIG_PHOSPHATE_CHUNK"
+msgstr "Khối Phốt Pho Lớn"
+
+msgid "BIG_PHOSPHATE_CHUNK_BANANA"
+msgstr "Miếng chuối phosphat lớn"
+
+msgid "BILLION_ABBREVIATION"
+msgstr "{0} t"
+
+msgid "BINDING_AGENT"
+msgstr "Chất kết dính"
+
+msgid "BINDING_AGENT_DESCRIPTION"
+msgstr "Cho phép liên kết với các tế bào khác. Đây là bước đầu tiên hướng tới đa bào. Khi tế bào của bạn là một phần của lũy thừa, các hợp chất được chia sẻ giữa các tế bào. Bạn không thể vào trình chỉnh sửa khi là thành phần của lũy thừa, vì vậy cần tách liên kết sau khi đã thu thập đủ hợp chất để chia tế bào."
+
+msgid "BINDING_AGENT_PROCESSES_DESCRIPTION"
+msgstr "Nhấn [thrive:input]g_toggle_binding[/thrive:input] để bật/tắt chế độ liên kết. Khi ở chế độ này, chạm vào các tế bào cùng loài để gắn chúng vào đại dương của bạn. Để rời đại dương, nhấn [thrive:input]g_unbind_all[/thrive:input]. Bạn không thể vào trình chỉnh sửa khi đã liên kết với các tế bào khác."
+
+msgid "BIND_AXES_SENSITIVITY"
+msgstr "Gắn trục lại"
+
+msgid "BIOLUMINESCENT_VACUOLE"
+msgstr "Bong bóng Phát sáng Tự nhiên"
+
+msgid "BIOLUMINESCENT_VACUOLE_DESCRIPTION"
+msgstr "Một bào nang chứa các vị trí phản ứng nơi luciferase bị tiêu thụ để phát ra ánh sáng nhìn thấy được. Người ta giả thuyết rằng phát sáng sinh học ban đầu tiến hóa như một cơ chế bảo vệ chống lại [thrive:compound type=\"oxygen\"][/thrive:compound]. Khi sự kiện oxy hoá lớn xảy ra, các vi sinh vật quen với môi trường kỵ khí gặp rất nhiều vấn đề mới do độ phản ứng cực cao của oxy gây thiệt hại nghiêm trọng. Các bào nang này có thể được thêm vào để tăng khả năng chịu oxy và tạo ra ánh sáng đẹp mắt. Trong tương lai, phát sáng sinh học có thể trở thành một phương tiện giao tiếp."
+
+msgid "BIOLUMINESCENT_VACUOLE_PROCESSES_DESCRIPTION"
+msgstr "Sử dụng [thrive:compound type=\"atp\"][/thrive:compound] để chuyển [thrive:compound type=\"oxygen\"][/thrive:compound] thành ánh sáng. Hiện chưa có tác động gameplay nào khác, chỉ tăng khả năng chịu oxy."
+
+msgid "BIOME_LABEL"
+msgstr "Sinh cảnh: {0}"
+
+msgid "BLOOM_RENDER_EFFECT"
+msgstr "Hiệu ứng nở hoa:"
+
+msgid "BLUESKY_TOOLTIP"
+msgstr "Xem hồ sơ Bluesky của chúng tôi"
+
+msgid "BRAIN_CELL_NAME_DEFAULT"
+msgstr "Nơ-ron"
+
+msgid "BRAVE"
+msgstr "Can đảm"
+
+msgid "BROWSE"
+msgstr "Duyệt"
+
+msgid "BROWSE_WORKSHOP"
+msgstr "Duyệt Workshop"
+
+#, fuzzy
+msgid "BUDDING_REPRODUCTION_METHOD_EXPLANATION"
+msgstr "(tốc độ mà loài AI đột biến)"
+
+msgid "BUILD_CITY"
+msgstr "Xây thành phố"
+
+msgid "BUILD_QUEUE"
+msgstr "Hàng đợi Xây dựng"
+
+msgid "BUILD_STRUCTURE"
+msgstr "Xây dựng cấu trúc"
+
+msgid "BY"
+msgstr "Bởi:"
+
+msgid "BY_REVOLUTIONARY_GAMES"
+msgstr "Bởi Revolutionary Games Studio"
+
+msgid "CACHE_DISK_MAX_TIME"
+msgstr "Thời gian tối đa giữ mục trên đĩa trước khi xóa"
+
+msgid "CACHE_MEMORY_MAX_ITEMS"
+msgstr "Số mục cache tối đa lưu trong bộ nhớ"
+
+msgid "CACHE_TIME_MEMORY"
+msgstr "Bao lâu để giữ mục cache trong bộ nhớ?"
+
+msgid "CACHE_TIME_MEMORY_ONLY"
+msgstr "Thời gian cache khi chỉ dùng bộ nhớ"
+
+msgid "CACHING_TITLE"
+msgstr "Bộ nhớ đệm"
+
+msgid "CALCIUM_CARBONATE"
+msgstr "Canxi cacbonat"
+
+msgid "CALCIUM_CARBONATE_MEMBRANE_DESCRIPTION"
+msgstr "Màng này có vỏ cứng mạnh làm bằng canxi cacbonat. Nó dễ dàng chịu được sát thương và tốn ít năng lượng hơn để không biến dạng. Nhược điểm của vỏ nặng là tế bào di chuyển chậm hơn và cần thời gian lâu hơn để hấp thụ tài nguyên."
+
+msgid "CAMERA"
+msgstr "Camera"
+
+msgid "CANCEL"
+msgstr "Hủy"
+
+msgid "CANCEL_ACTION_CAPITAL"
+msgstr "HỦY HÀNH ĐỘNG"
+
+msgid "CANCEL_CURRENT_ACTION"
+msgstr "Hủy hành động hiện tại"
+
+msgid "CANNOT_DELETE_USED_CELL_TYPE"
+msgstr "Một loại tế bào đang được dùng trong kế hoạch cơ thể không thể xóa được"
+
+msgid "CANNOT_DELETE_USED_CELL_TYPE_TITLE"
+msgstr "Không thể xóa Loại Ô đã dùng"
+
+msgid "CANNOT_ENGULF"
+msgstr "Không nuốt được"
+
+msgid "CANNOT_IMPROVE_PERFECTION"
+msgstr "Không thể cải thiện được sự hoàn hảo"
+
+msgid "CANNOT_MOVE_METABALL_TO_DESCENDANT_TREE"
+msgstr "Không thể di chuyển metaball vào cây con cháu của nó"
+
+msgid "CANNOT_REDUCE_BRAIN_POWER_STAGE"
+msgstr "Lượng năng lực não hiện nay quá thấp để duy trì giai đoạn này. Quay lại các giai đoạn hiện chưa được cho phép, vui lòng tăng năng lực não để tiếp tục."
+
+msgid "CANNOT_REDUCE_BRAIN_POWER_STAGE_TITLE"
+msgstr "Không thể giảm năng lực não để quay lại giai đoạn"
+
+msgid "CANNOT_WRITE_SAVE"
+msgstr "Không thể ghi lưu"
+
+msgid "CANT_LOAD_INCOMPATIBLE_MOD"
+msgstr ""
+
+msgid "CANT_LOAD_MOD_INFO"
+msgstr "Không thể tải thông tin mod cho {0}"
+
+msgid "CAPSLOCK"
+msgstr "Caps Lock"
+
+msgid "CARBON_DIOXIDE"
+msgstr "Cacbon Dioxit"
+
+msgid "CATEGORY_AN_ABUNDANCE"
+msgstr "sự phong phú"
+
+msgid "CATEGORY_A_FAIR_AMOUNT"
+msgstr "một lượng đáng kể"
+
+msgid "CATEGORY_LITTLE"
+msgstr "nhỏ"
+
+msgid "CATEGORY_QUITE_A_BIT"
+msgstr "khá nhiều"
+
+msgid "CATEGORY_SOME"
+msgstr "một số"
+
+msgid "CATEGORY_VERY_LITTLE"
+msgstr "rất ít"
+
+msgid "CAUTIOUS"
+msgstr "Cẩn thận"
+
+msgid "CAVITY_CELLS_NEED_NEIGHBOURS"
+msgstr ""
+
+msgid "CELL"
+msgstr "Tế bào"
+
+msgid "CELLS"
+msgstr "Tế bào"
+
+msgid "CELLULASE"
+msgstr "Enzim cellulase"
+
+msgid "CELLULASE_DESCRIPTION"
+msgstr "Cellulase cho phép tế bào phá vỡ màng cellulose. Mỗi lần thêm sẽ tăng hiệu quả."
+
+msgid "CELLULOSE"
+msgstr "Cellulose"
+
+msgid "CELLULOSE_MEMBRANE_DESCRIPTION"
+msgstr "Màng này có tường ngăn, giúp bảo vệ tốt hơn trước sát thương chung và đặc biệt là sát thương vật lý. Nó cũng tiêu tốn ít năng lượng hơn để duy trì hình dạng, nhưng không thể hấp thụ tài nguyên nhanh và di chuyển chậm hơn. [b]Cellulase có thể tiêu hoại tường này[/b] khiến nó dễ bị nuốt chửng bởi kẻ săn mồi."
+
+msgid "CELL_BODY_AUTOMATIC_LAYOUT_CANNOT_MOVE_CELL"
+msgstr ""
+
+msgid "CELL_BODY_LAYOUT_ROTATION_MAIN_VIEW_ONLY"
+msgstr ""
+
+msgid "CELL_BODY_LAYOUT_SHIFT_NOTE"
+msgstr ""
+
+msgid "CELL_BODY_MANUAL_LAYOUT_ERROR"
+msgstr ""
+
+msgid "CELL_BODY_MANUAL_LAYOUT_ERROR_ADJACENCY_DISCONNECT"
+msgstr ""
+
+msgid "CELL_BODY_MANUAL_LAYOUT_ERROR_DISCONNECT"
+msgstr ""
+
+msgid "CELL_BODY_MANUAL_LAYOUT_ERROR_GROWTH_ORDER"
+msgstr ""
+
+msgid "CELL_BODY_MANUAL_LAYOUT_ERROR_OVERLAP"
+msgstr ""
+
+msgid "CELL_BODY_MANUAL_LAYOUT_ERROR_OVERLAP_AND_ADJACENCY_DISCONNECT"
+msgstr ""
+
+msgid "CELL_BODY_MANUAL_LAYOUT_ERROR_OVERLAP_AND_DISCONNECT"
+msgstr ""
+
+msgid "CELL_BODY_MANUAL_LAYOUT_INFO"
+msgstr ""
+
+msgid "CELL_BODY_MANUAL_LAYOUT_INSTRUCTIONS"
+msgstr ""
+
+msgid "CELL_IS_CAVITY"
+msgstr ""
+
+#, fuzzy
+msgid "CELL_IS_CAVITY_TOOLTIP"
+msgstr ""
+"Chuyên hoá một tế bào để sử dụng ít loại bào tử hơn sẽ tăng hiệu quả của tất cả các bào tử trong tế bào đó.  \n"
+"Hiệu lực hiện tại là {0}% (cường độ tối đa tăng theo kích thước tế bào cho tới {3} ô lục giác)  \n"
+"Hiệu lực hiện tại được cấp vì có {1} ô {2}.  \n"
+"Hiệu lực tăng khi đặt nhiều bào tử của loại phổ biến nhất và loại bỏ các bào tử loại khác."
+
+#, fuzzy
+msgid "CELL_LAYOUT_AVERAGE_SPECIALIZATION_TOOLTIP"
+msgstr ""
+"Trong đa bào, đây là mức thưởng chuyên môn trung bình của tất cả các tế bào, bao gồm cả thưởng kề cận.\n"
+"Thưởng hiện tại là {0}% từ {1} tế bào.\n"
+"Loại chuyên môn cao nhất là {3} với thưởng {2}%.\n"
+"Để tăng, hãy làm các loại tế bào chuyên môn hơn, thêm nhiều hơn loại tế bào chuyên môn nhất\n"
+"hoặc đặt các tế bào cùng loại sát cánh nhau."
+
+msgid "CELL_LAYOUT_IS_BEING_CALCULATED"
+msgstr ""
+
+#, fuzzy
+msgid "CELL_SIZE"
+msgstr "Tế bào"
+
+msgid "CELL_SPECIALIZATION_TOOLTIP"
+msgstr ""
+"Chuyên hoá một tế bào để sử dụng ít loại bào tử hơn sẽ tăng hiệu quả của tất cả các bào tử trong tế bào đó.  \n"
+"Hiệu lực hiện tại là {0}% (cường độ tối đa tăng theo kích thước tế bào cho tới {3} ô lục giác)  \n"
+"Hiệu lực hiện tại được cấp vì có {1} ô {2}.  \n"
+"Hiệu lực tăng khi đặt nhiều bào tử của loại phổ biến nhất và loại bỏ các bào tử loại khác."
+
+msgid "CELL_STAT_ROTATION_TOOLTIP"
+msgstr ""
+"Tốc độ quay của tế bào. Tế bào lớn quay chậm hơn, nhưng có thể thêm lông mao để bù đắp.  \n"
+"Vị trí bào tử ảnh hưởng tới tốc độ quay; bào tử càng xa trung tâm thì làm giảm tốc độ quay càng nhiều."
+
+msgid "CELL_STAT_SPEED_TOOLTIP"
+msgstr ""
+"Tốc độ tế bào. Lưu ý rằng do hạn chế của thuật toán tính toán, giá trị chỉ là ước lượng.\n"
+"Ví dụ, khi thay đổi độ dài sợi lông, các giá trị tốc độ có thể không hợp lý và không khớp với thực tế trong giai đoạn.\n"
+"Đây là vấn đề đã biết nhưng chưa được khắc phục vì có độ ưu tiên thấp hơn nhiều vấn đề và tính năng khác."
+
+msgid "CELL_STAT_STORAGE_TOOLTIP"
+msgstr ""
+"Dung lượng lưu trữ của tế bào. Lưu trữ cao cho phép chứa nhiều hợp chất hơn cùng lúc.\n"
+"Các tế bào lưu trữ cao có thể sử dụng chiến lược không di chuyển liên tục mà phải nạp lại ATP một thời gian rồi mới di chuyển.\n"
+"Lưu ý rằng lượng lưu trữ thấp có thể gây thiếu ATP ngay cả khi cân bằng ATP dương. Những vấn đề này có thể tệ hơn do độ trễ hoặc hiệu suất trò chơi kém. Thêm dung lượng lưu trữ sẽ giúp cải thiện."
+
+msgid "CELL_TYPE_NAME"
+msgstr "Tên Loại Tế Bào"
+
+#, fuzzy
+msgid "CELL_TYPE_NAME_ALREADY_EXISTS"
+msgstr "Tên Loại Tế Bào"
+
+msgid "CHANGE_DESCRIPTION_IS_TOO_LONG"
+msgstr "Ghi chú thay đổi quá dài"
+
+msgid "CHANGE_GPU_IN_LAUNCHER"
+msgstr ""
+
+msgid "CHANGE_ORGANISM_MEMBRANE_TYPE"
+msgstr ""
+
+#, fuzzy
+msgid "CHANGE_ORGANISM_MEMBRANE_TYPE_EXPLANATION"
+msgstr "(tốc độ mà loài AI đột biến)"
+
+msgid "CHANGE_ORGANISM_MEMBRANE_TYPE_EXPLANATION_NOT_ENOUGH_MP"
+msgstr ""
+
+msgid "CHANGE_THE_SYMMETRY"
+msgstr "Thay đổi đối xứng"
+
+msgid "CHANNEL_INHIBITOR_TOXIN_SYNTHESIS"
+msgstr "Ký hợp chất ức chế kênh"
+
+msgid "CHEATS"
+msgstr "Mẹo"
+
+msgid "CHEATS_USED_NOTICE"
+msgstr "Đã sử dụng cheat trong lần chơi này."
+
+msgid "CHEAT_KEYS_ENABLED"
+msgstr "Phím gian lận đã bật"
+
+msgid "CHEAT_MENU"
+msgstr "Menu gian lận"
+
+msgid "CHECK_MACROSCOPIC_REQUIREMENTS"
+msgstr ""
+
+msgid "CHEMICAL_BUTTON_MICROBE_TOOLTIP"
+msgstr "Hiển thị / ẩn quá trình tế bào"
+
+#, fuzzy
+msgid "CHEMICAL_EQUATION_SPEED_EXPLANATION"
+msgstr "(tốc độ mà loài AI đột biến)"
+
+msgid "CHEMOPLAST"
+msgstr "Cemo"
+
+msgid "CHEMOPLAST_DESCRIPTION"
+msgstr "Chemoplast là cấu trúc màng kép chứa protein có khả năng chuyển đổi [thrive:compound type=\"hydrogensulfide\"][/thrive:compound], khí [thrive:compound type=\"carbondioxide\"][/thrive:compound] và nước thành [thrive:compound type=\"glucose\"][/thrive:compound] trong quá trình gọi là [b]khổng sinh sulfua hydrogen[/b]. Tốc độ sản xuất [thrive:compound type=\"glucose\"][/thrive:compound] của nó tỉ lệ với nồng độ [thrive:compound type=\"carbondioxide\"][/thrive:compound]."
+
+msgid "CHEMOPLAST_PROCESSES_DESCRIPTION"
+msgstr "Biến [thrive:compound type=\"hydrogensulfide\"][/thrive:compound] thành [thrive:compound type=\"glucose\"][/thrive:compound]. Tốc độ tỷ lệ với nồng độ của [thrive:compound type=\"carbondioxide\"][/thrive:compound]."
+
+msgid "CHEMORECEPTOR"
+msgstr "Cảm biến hoá học"
+
+msgid "CHEMORECEPTOR_DESCRIPTION"
+msgstr "Tế bào “nhìn” bằng cảm nhận hoá học. Đây là cách tế bào thu thập thông tin môi trường. Thêm bào quan này tượng trưng cho việc tiến hoá cảm nhận hoá học tinh vi hơn. Khi người chơi có tầm nhìn ngay cả ở giai đoạn tế bào, nó được biểu thị bằng một đường chỉ ra ngoài màn hình, cho thấy các hợp chất hoặc loài lân cận mà người chơi chưa nhìn thấy."
+
+msgid "CHEMORECEPTOR_MINIMUM_AMOUNT_TOOLTIP"
+msgstr ""
+"Đặt ngưỡng phát hiện hợp chất. Giá trị thấp có thể chỉ ra vết hợp chất mỏng manh, có thể không đủ lượng hữu ích.  \n"
+"Một chiến lược ví dụ là tăng bán kính tìm kiếm và lượng tối thiểu để phát hiện đám mây dày đặc nhất gần nhất.  \n"
+"Cảm biến hoá học ngửi từng điểm riêng lẻ trong “đám mây” hợp chất, không phải toàn bộ trong một đám mây."
+
+msgid "CHEMORECEPTOR_PROCESSES_DESCRIPTION"
+msgstr "Bộ cảm biến hoá học cho phép phát hiện các hợp chất và tế bào cụ thể từ xa hơn. Sửa đổi sau khi đặt để chọn loại hợp chất hoặc loài và màu đường dẫn."
+
+msgid "CHEMORECEPTOR_SEARCH_RADIUS_TOOLTIP"
+msgstr ""
+"Đặt khoảng cách tối đa mà thụ thể hoá học này quét để tìm mục tiêu.  \n"
+"Có thể dùng để, ví dụ, ngăn các tế bào chậm chỉ vào nguồn tài nguyên có thể biến mất trước khi chúng tới bằng cách giảm khoảng cách.  \n"
+"Ngược lại, tăng khoảng cách có thể chỉ vào các mục tiêu xa hơn, nhưng chúng có thể khó đạt được trước khi biến mất."
+
+msgid "CHEMOSYNTHESIS"
+msgstr "Quang hợp sinh hoá"
+
+msgid "CHEMOSYNTHESIZING_PROTEINS"
+msgstr "Protein Tổng Hợp Hoá Học"
+
+msgid "CHEMOSYNTHESIZING_PROTEINS_DESCRIPTION"
+msgstr "Protein hóa học tổng hợp là những cụm protein nhỏ trong tế bào chất, có khả năng chuyển đổi [thrive:compound type=\"hydrogensulfide\"][/thrive:compound], khí [thrive:compound type=\"carbondioxide\"][/thrive:compound] và nước thành [thrive:compound type=\"glucose\"][/thrive:compound] qua quá trình [b]hóa học sulfua hydro nhẹ[/b]. Tốc độ sản xuất [thrive:compound type=\"glucose\"][/thrive:compound] tăng theo nồng độ [thrive:compound type=\"carbondioxide\"][/thrive:compound]. Vì các protein này treo thẳng trong tế bào chất, dịch môi trường thực hiện một phần [b]gllicolysis[/b]."
+
+msgid "CHEMOSYNTHESIZING_PROTEINS_PROCESSES_DESCRIPTION"
+msgstr "Biến [thrive:compound type=\"hydrogensulfide\"][/thrive:compound] thành [thrive:compound type=\"glucose\"][/thrive:compound]. Tốc độ tỷ lệ với nồng độ [thrive:compound type=\"carbondioxide\"][/thrive:compound]. Cũng chuyển [thrive:compound type=\"glucose\"][/thrive:compound] thành [thrive:compound type=\"atp\"][/thrive:compound]."
+
+msgid "CHEMO_SYNTHESIS"
+msgstr "Quang hợp hoá học"
+
+msgid "CHITIN"
+msgstr "Chitin"
+
+msgid "CHITINASE"
+msgstr ""
+
+msgid "CHITINASE_DESCRIPTION"
+msgstr ""
+
+msgid "CHITIN_MEMBRANE_DESCRIPTION"
+msgstr ""
+
+msgid "CHLOROPLAST"
+msgstr ""
+
+msgid "CHLOROPLAST_DESCRIPTION"
+msgstr ""
+
+msgid "CHLOROPLAST_PROCESSES_DESCRIPTION"
+msgstr ""
+
+msgid "CHOSEN_FILENAME_ALREADY_EXISTS"
+msgstr ""
+
+msgid "CHROMATIC_ABERRATION"
+msgstr ""
+
+msgid "CHROMATOPHORE_PROCESSES_DESCRIPTION"
+msgstr ""
+
+msgid "CHUNK_CELL_CORPSE_PART"
+msgstr ""
+
+msgid "CHUNK_FOOD_SOURCE"
+msgstr ""
+
+msgid "CILIA"
+msgstr ""
+
+msgid "CILIA_DESCRIPTION"
+msgstr ""
+
+msgid "CILIA_PROCESSES_DESCRIPTION"
+msgstr ""
+
+msgid "CITY_SHORT_STATISTICS"
+msgstr ""
+
+msgid "CLEAN_UP_OLD_SAVES"
+msgstr ""
+
+msgid "CLEAR_CACHE"
+msgstr ""
+
+msgid "CLICK_TO_SELECT"
+msgstr ""
+
+#, fuzzy
+msgid "CLICK_TO_SET_CELL_TYPE"
+msgstr "Một loại tế bào đang được dùng trong kế hoạch cơ thể không thể xóa được"
+
+msgid "CLIMATE_INSTABILITY"
+msgstr ""
+
+msgid "CLIMATE_INSTABILITY_EXPLANATION"
+msgstr "(ảnh hưởng đến tần suất và mức độ nghiêm trọng của các sự kiện khu vực, như băng hà toàn cầu)"
+
+msgid "CLIMATE_STABILITY_AVERAGE"
+msgstr ""
+
+msgid "CLIMATE_STABILITY_STABLE"
+msgstr ""
+
+msgid "CLIMATE_STABILITY_UNSTABLE"
+msgstr ""
+
+msgid "CLOSE"
+msgstr ""
+
+msgid "CLOSE_OPTIONS"
+msgstr "Đóng tùy chọn?"
+
+msgid "CLOSTRIDIAL_FERMENTATION"
+msgstr ""
+
+msgid "CLOUD_BENCHMARK"
+msgstr ""
+
+msgid "CLOUD_RESOLUTION_DIVISOR"
+msgstr ""
+
+msgid "CLOUD_SIMULATION_MINIMUM_INTERVAL"
+msgstr ""
+
+msgid "CLOUD_SIMULATION_MULTIPLIER"
+msgstr ""
+
+msgid "COASTAL"
+msgstr ""
+
+msgid "COLLISION_SHAPE"
+msgstr ""
+
+#, fuzzy
+msgid "COLONY_BASE_ROTATION_INCREASE"
+msgstr "Sản xuất ATP"
+
+#, fuzzy
+msgid "COLONY_BASE_SPEED_INCREASE"
+msgstr "Sản xuất ATP"
+
+#, fuzzy
+msgid "COLONY_GROWTH_ORDER_EXPLANATION"
+msgstr "(tốc độ mà loài AI đột biến)"
+
+#, fuzzy
+msgid "COLONY_ORGANELLE_ROTATION_INCREASE"
+msgstr "Sản xuất ATP"
+
+#, fuzzy
+msgid "COLONY_ORGANELLE_SPEED_INCREASE"
+msgstr "Sản xuất ATP"
+
+msgid "COLOUR"
+msgstr ""
+
+msgid "COLOURBLIND_CORRECTION"
+msgstr ""
+
+msgid "COLOUR_PICKER_ADD_PRESET"
+msgstr ""
+
+msgid "COLOUR_PICKER_A_TOOLTIP"
+msgstr ""
+
+msgid "COLOUR_PICKER_B_TOOLTIP"
+msgstr ""
+
+msgid "COLOUR_PICKER_G_TOOLTIP"
+msgstr ""
+
+msgid "COLOUR_PICKER_HSV_BUTTON_TOOLTIP"
+msgstr ""
+
+msgid "COLOUR_PICKER_H_TOOLTIP"
+msgstr ""
+
+msgid "COLOUR_PICKER_PICK_COLOUR"
+msgstr ""
+
+msgid "COLOUR_PICKER_PRESET_TOOLTIP"
+msgstr ""
+
+msgid "COLOUR_PICKER_RAW_BUTTON_TOOLTIP"
+msgstr ""
+
+msgid "COLOUR_PICKER_R_TOOLTIP"
+msgstr ""
+
+msgid "COLOUR_PICKER_S_TOOLTIP"
+msgstr ""
+
+msgid "COLOUR_PICKER_V_TOOLTIP"
+msgstr ""
+
+msgid "COMMAND_INPUT_LINE_EDIT"
+msgstr ""
+
+msgid "COMMON_ABILITIES"
+msgstr ""
+
+msgid "COMMON_EDITING_AND_STRATEGY"
+msgstr ""
+
+msgid "COMMUNITY_FORUM"
+msgstr ""
+
+msgid "COMMUNITY_FORUM_BUTTON_TOOLTIP"
+msgstr ""
+
+msgid "COMMUNITY_WIKI"
+msgstr ""
+
+msgid "COMMUNITY_WIKI_BUTTON_TOOLTIP"
+msgstr "Hãy ghé thăm trang cộng đồng wiki của chúng tôi"
+
+msgid "COMPILED_AT_COLON"
+msgstr "Được xây dựng tại:"
+
+msgid "COMPLETE_ACTION"
+msgstr "Hoàn thành"
+
+msgid "COMPOUNDS"
+msgstr "Hợp chất"
+
+msgid "COMPOUNDS_AT_EQUILIBRIUM"
+msgstr "Cân bằng ở trạng thái cân bằng"
+
+msgid "COMPOUNDS_AT_MAX_SPEED"
+msgstr "Cân bằng ở tốc độ tối đa"
+
+msgid "COMPOUNDS_BUTTON_MICROBE_TOOLTIP"
+msgstr "Hiển thị / ẩn hợp chất"
+
+msgid "COMPOUNDS_COLON"
+msgstr "Hợp chất:"
+
+msgid "COMPOUND_BALANCE_FILL_TIME"
+msgstr "(đầy kho trong {0} s)"
+
+msgid "COMPOUND_BALANCE_FILL_TIME_TOO_LONG"
+msgstr "(đầy kho trong {0} s, lâu hơn thời gian ánh sáng khả dụng {1} s)"
+
+msgid "COMPOUND_BALANCE_MODE_TOOLTIP"
+msgstr ""
+"Chế độ tính cân bằng hợp chất, ví dụ: tốc độ tối đa giả định mọi quá trình chạy ở tốc độ tối đa\n"
+"trong khi cân bằng tính khi các quá trình chỉ chạy đủ nhanh để ATP không âm."
+
+msgid "COMPOUND_BALANCE_TITLE"
+msgstr ""
+
+msgid "COMPOUND_BALANCE_TOOLTIP"
+msgstr ""
+"Phần này hiển thị tổng cân bằng (sản xuất - tiêu thụ) cho mỗi hợp chất.\n"
+"Ví dụ, để tạo tế bào thực vật cân bằng glucose cần phải dương đáng kể."
+
+msgid "COMPOUND_CLOUDS"
+msgstr "Mây hợp chất"
+
+msgid "COMPOUND_CLOUD_BENCHMARK"
+msgstr "Tiêu chuẩn Đám mây Hợp chất"
+
+msgid "COMPOUND_CLOUD_DENSITY"
+msgstr "Mật độ đám mây hợp chất"
+
+msgid "COMPOUND_CLOUD_DENSITY_EXPLANATION"
+msgstr "(mật độ mây hợp chất trong môi trường)"
+
+msgid "COMPOUND_CONCENTRATIONS_DECREASED"
+msgstr "nồng độ {0} đã giảm {1}"
+
+msgid "COMPOUND_FOOD_SOURCE"
+msgstr "Tiêu thụ {0}"
+
+msgid "COMPOUND_HANDLE_KEEP"
+msgstr "Giữ Tất Cả"
+
+msgid "COMPOUND_HANDLE_SPLIT_SISTER"
+msgstr "Tách Vùng Tế Bào Chị"
+
+msgid "COMPOUND_HANDLE_TOP_UP"
+msgstr "Luôn nạp tới mức ban đầu"
+
+msgid "COMPOUND_HANDLE_TOP_UP_ON_CHANGE"
+msgstr "Tăng cấp khi đổi bản vá"
+
+msgid "COMPOUND_LEVEL_AVERAGE"
+msgstr "Trung bình"
+
+msgid "COMPOUND_LEVEL_HIGH"
+msgstr "Cao"
+
+msgid "COMPOUND_LEVEL_LOW"
+msgstr "Thấp"
+
+#, fuzzy
+msgid "COMPOUND_LEVEL_NONE"
+msgstr "Thấp"
+
+msgid "COMPOUND_LEVEL_OPTION_EFFECT_ON_EVENTS"
+msgstr ""
+
+msgid "COMPOUND_LEVEL_OPTION_EFFECT_ON_EVENTS_FULL"
+msgstr ""
+
+msgid "COMPOUND_LEVEL_OPTION_EFFECT_ON_EVENTS_MEDIUM"
+msgstr ""
+
+msgid "COMPOUND_LEVEL_OPTION_EFFECT_ON_EVENTS_NONE"
+msgstr ""
+
+msgid "COMPOUND_LEVEL_VERY_HIGH"
+msgstr "Rất cao"
+
+msgid "COMPOUND_LEVEL_VERY_LOW"
+msgstr "Rất thấp"
+
+msgid "COMPOUND_REPRODUCTION_SOURCE"
+msgstr "{0} tiêu thụ"
+
+msgid "COMPOUND_STORAGE_AMOUNT_DOES_NOT_LAST_NIGHT"
+msgstr "(không đủ để kéo dài qua đêm, dài {0} giây)"
+
+msgid "COMPOUND_STORAGE_NOT_ENOUGH_GENERATED_DURING_DAY"
+msgstr "Chỉ {1} [thrive:compound type=\"{0}\"][/thrive:compound] có thể tạo ra vào ban ngày, nhưng để sống qua đêm cần {2}."
+
+msgid "COMPOUND_STORAGE_NOT_ENOUGH_SPACE"
+msgstr "Không đủ không gian lưu trữ cho [thrive:compound type=\"{0}\"][/thrive:compound] vì đêm kéo dài {2} giây, nhưng kho chỉ chứa {1} giây chất."
+
+msgid "COMPOUND_STORAGE_STATS_TITLE"
+msgstr "Dung lượng lưu trữ"
+
+msgid "COMPOUND_STORAGE_STATS_TOOLTIP"
+msgstr ""
+"Phần này cho biết thời gian tế bào tiêu thụ từng loại hợp chất khi bắt đầu từ kho lưu trữ đầy.\n"
+"Các số này luôn được tính như lúc ban đêm và dùng để kiểm tra liệu tế bào có đủ lưu trữ\n"
+"để sống qua cả đêm hay không. Bỏ chọn “tốn năng lượng di chuyển” sẽ đưa ra các số tối thiểu để\n"
+"sống sót khi không di chuyển suốt đêm để tiết kiệm năng lượng."
+
+msgid "COMPOUND_TO_FIND"
+msgstr "Hợp chất cần tìm:"
+
+msgid "CONCEPT_ART"
+msgstr "Nghệ thuật concept"
+
+msgid "CONFIG"
+msgstr "Cấu hình"
+
+msgid "CONFIRM_CAPITAL"
+msgstr ""
+
+msgid "CONFIRM_DELETE"
+msgstr ""
+
+msgid "CONFIRM_EXIT"
+msgstr "Xác nhận thoát"
+
+msgid "CONFIRM_FOSSILISATION_OVERWRITE"
+msgstr ""
+
+msgid "CONFIRM_MOVE_TO_ASCENSION_STAGE"
+msgstr ""
+
+msgid "CONFIRM_MOVE_TO_ASCENSION_STAGE_EXPLANATION"
+msgstr ""
+
+msgid "CONFIRM_MOVE_TO_INDUSTRIAL_STAGE"
+msgstr ""
+
+msgid "CONFIRM_MOVE_TO_INDUSTRIAL_STAGE_EXPLANATION"
+msgstr ""
+
+msgid "CONFIRM_MOVE_TO_SPACE_STAGE"
+msgstr ""
+
+msgid "CONFIRM_MOVE_TO_SPACE_STAGE_EXPLANATION"
+msgstr ""
+
+msgid "CONFIRM_NEW_GAME_BUTTON_TOOLTIP"
+msgstr "Bắt đầu trò chơi với các cài đặt này"
+
+msgid "CONFIRM_NEW_GAME_BUTTON_TOOLTIP_DISABLED"
+msgstr ""
+
+msgid "CONFIRM_RESET_ACHIEVEMENTS"
+msgstr ""
+
+msgid "CONFIRM_RESET_ACHIEVEMENTS_DESCRIPTION"
+msgstr ""
+
+msgid "CONSTRUCTION_UNIT_NAME"
+msgstr ""
+
+msgid "CONTENT_UPLOADED_FROM"
+msgstr ""
+
+msgid "CONTINUE"
+msgstr ""
+
+msgid "CONTINUE_AS_SPECIES"
+msgstr ""
+
+msgid "CONTINUE_THRIVING"
+msgstr ""
+
+msgid "CONTINUE_TO_PROTOTYPES"
+msgstr ""
+
+msgid "CONTINUE_TO_PROTOTYPES_PROMPT"
+msgstr ""
+
+msgid "CONTROLLER_ANY_DEVICE"
+msgstr ""
+
+msgid "CONTROLLER_AXIS_L2"
+msgstr ""
+
+msgid "CONTROLLER_AXIS_LEFT_TRIGGER"
+msgstr ""
+
+msgid "CONTROLLER_AXIS_LEFT_X"
+msgstr ""
+
+msgid "CONTROLLER_AXIS_LEFT_Y"
+msgstr ""
+
+msgid "CONTROLLER_AXIS_NEGATIVE_DIRECTION"
+msgstr ""
+
+msgid "CONTROLLER_AXIS_POSITIVE_DIRECTION"
+msgstr ""
+
+msgid "CONTROLLER_AXIS_R2"
+msgstr ""
+
+msgid "CONTROLLER_AXIS_RIGHT_TRIGGER"
+msgstr ""
+
+msgid "CONTROLLER_AXIS_RIGHT_X"
+msgstr ""
+
+msgid "CONTROLLER_AXIS_RIGHT_Y"
+msgstr ""
+
+msgid "CONTROLLER_AXIS_VISUALIZERS"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_DPAD_DOWN"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_DPAD_LEFT"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_DPAD_RIGHT"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_DPAD_UP"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_LEFT_SHOULDER"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_LEFT_STICK"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_MISC1"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_PADDLE1"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_PADDLE2"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_PADDLE3"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_PADDLE4"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_PS3_SELECT"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_PS3_START"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_PS_CIRCLE"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_PS_CROSS"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_PS_L1"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_PS_L3"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_PS_OPTIONS"
+msgstr "Tùy chọn"
+
+msgid "CONTROLLER_BUTTON_PS_R1"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_PS_R3"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_PS_SHARE"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_PS_SONY_BUTTON"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_PS_SQUARE"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_PS_TRIANGLE"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_RIGHT_SHOULDER"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_RIGHT_STICK"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_TOUCH_PAD"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_UNKNOWN"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_XBOX_A"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_XBOX_B"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_XBOX_BACK"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_XBOX_GUIDE"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_XBOX_START"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_XBOX_X"
+msgstr ""
+
+msgid "CONTROLLER_BUTTON_XBOX_Y"
+msgstr ""
+
+msgid "CONTROLLER_DEADZONES"
+msgstr ""
+
+msgid "CONTROLLER_DEADZONE_CALIBRATION_EXPLANATION"
+msgstr ""
+
+msgid "CONTROLLER_DEADZONE_COLON"
+msgstr ""
+
+msgid "CONTROLLER_PROMPT_TYPE_SETTING"
+msgstr ""
+
+msgid "CONTROLLER_SENSITIVITY"
+msgstr ""
+
+msgid "CONTROLLER_UNKNOWN_AXIS"
+msgstr ""
+
+msgid "COOLDOWN_NOT_ELAPSED_FOR_MATE_SPAWN"
+msgstr ""
+
+msgid "COPY_ERROR_TO_CLIPBOARD"
+msgstr ""
+
+msgid "COPY_RESULTS"
+msgstr ""
+
+msgid "CORRECTION_PROTANOPE"
+msgstr ""
+
+msgid "CORRECTION_TRITANOPE"
+msgstr ""
+
+msgid "CPU_POWER_NOT_ENOUGH_FOR_SPEED_MODE"
+msgstr ""
+
+msgid "CPU_THREADS"
+msgstr ""
+
+msgid "CRAFTING_CLEAR_INPUTS"
+msgstr ""
+
+msgid "CRAFTING_ERROR_INTERNAL_CONSUME_PROBLEM"
+msgstr ""
+
+msgid "CRAFTING_ERROR_TAKING_ITEMS"
+msgstr ""
+
+msgid "CRAFTING_FILTER_INPUTS"
+msgstr ""
+
+msgid "CRAFTING_KNOWN_ITEMS"
+msgstr ""
+
+msgid "CRAFTING_NOT_ENOUGH_MATERIAL"
+msgstr ""
+
+msgid "CRAFTING_NO_RECIPE_SELECTED"
+msgstr ""
+
+msgid "CRAFTING_NO_ROOM_TO_TAKE_CRAFTING_RESULTS"
+msgstr ""
+
+msgid "CRAFTING_RECIPE_DISPLAY"
+msgstr ""
+
+msgid "CRAFTING_RECIPE_HAND_AXE"
+msgstr ""
+
+msgid "CRAFTING_RESULTS"
+msgstr ""
+
+msgid "CRAFTING_SELECT_RECIPE_OR_ITEMS_TO_FILTER"
+msgstr ""
+
+msgid "CRAFTING_TAKE_ALL"
+msgstr ""
+
+msgid "CRAFTING_TITLE"
+msgstr ""
+
+msgid "CREATE"
+msgstr ""
+
+msgid "CREATED_AT"
+msgstr ""
+
+msgid "CREATED_ON_PLATFORM"
+msgstr ""
+
+msgid "CREATE_A_NEW_MICROBE"
+msgstr ""
+
+msgid "CREATE_NEW"
+msgstr ""
+
+msgid "CREATE_NEW_CELL_TYPE"
+msgstr ""
+
+msgid "CREATE_NEW_CELL_TYPE_DESCRIPTION"
+msgstr ""
+
+msgid "CREATE_NEW_MOD"
+msgstr ""
+
+msgid "CREATE_NEW_SAVE"
+msgstr ""
+
+msgid "CREATE_NEW_TISSUE_TYPE"
+msgstr ""
+
+msgid "CREATE_NEW_TISSUE_TYPE_DESCRIPTION"
+msgstr ""
+
+msgid "CREATING_DOT_DOT_DOT"
+msgstr ""
+
+msgid "CREATING_OBJECTS_FROM_SAVE"
+msgstr ""
+
+msgid "CREATURE_SKIN_TYPE_COLON"
+msgstr ""
+
+msgid "CREATURE_SKIN_TYPE_FEATHERS"
+msgstr ""
+
+msgid "CREATURE_SKIN_TYPE_FUR"
+msgstr ""
+
+msgid "CREATURE_SKIN_TYPE_PEPPER"
+msgstr ""
+
+msgid "CREATURE_SKIN_TYPE_PLAIN"
+msgstr ""
+
+msgid "CREATURE_SKIN_TYPE_SCALES"
+msgstr ""
+
+msgid "CREATURE_SKIN_TYPE_SKIN"
+msgstr ""
+
+msgid "CREDITS"
+msgstr ""
+
+msgid "CTRL"
+msgstr ""
+
+msgid "CURRENT_CACHE_SIZE"
+msgstr ""
+
+msgid "CURRENT_CACHE_SIZE_TOOLTIP"
+msgstr ""
+
+msgid "CURRENT_DEVELOPERS"
+msgstr ""
+
+msgid "CURRENT_DILUTION"
+msgstr ""
+
+#, fuzzy
+msgid "CURRENT_DILUTION_TOOLTIP"
+msgstr "Thoát khỏi trò chơi"
+
+msgid "CURRENT_LOCATION_CAPITAL"
+msgstr ""
+
+msgid "CURRENT_PARTICLES_ALL"
+msgstr ""
+
+msgid "CURRENT_PARTICLES_CIRCLES_ONLY"
+msgstr ""
+
+msgid "CURRENT_PARTICLES_NONE"
+msgstr ""
+
+msgid "CURRENT_RESEARCH_NONE"
+msgstr ""
+
+msgid "CURRENT_RESEARCH_PROGRESS"
+msgstr ""
+
+msgid "CURRENT_WORLD"
+msgstr ""
+
+msgid "CURRENT_WORLD_STATISTICS"
+msgstr ""
+
+msgid "CUSTOM_USERNAME"
+msgstr ""
+
+msgid "CYTOPLASM"
+msgstr ""
+
+msgid "CYTOPLASM_DESCRIPTION"
+msgstr ""
+
+msgid "CYTOPLASM_GLYCOLYSIS"
+msgstr ""
+
+msgid "CYTOPLASM_PROCESSES_DESCRIPTION"
+msgstr ""
+
+msgid "CYTOTOXIN_SYNTHESIS"
+msgstr ""
+
+msgid "DAMAGE_SOURCE_RADIATION"
+msgstr ""
+
+msgid "DAY_LENGTH"
+msgstr ""
+
+msgid "DAY_LENGTH_EXPLANATION"
+msgstr ""
+
+msgid "DAY_NIGHT_CYCLE_ENABLED"
+msgstr ""
+
+msgid "DAY_NIGHT_CYCLE_ENABLED_EXPLANATION_2"
+msgstr ""
+
+msgid "DEADZONE_CALIBRATION_FINISHED"
+msgstr ""
+
+msgid "DEADZONE_CALIBRATION_INPROGRESS"
+msgstr ""
+
+msgid "DEADZONE_CALIBRATION_IS_RESET"
+msgstr ""
+
+msgid "DEADZONE_CONFIGURATION"
+msgstr ""
+
+msgid "DEATH"
+msgstr ""
+
+msgid "DEBUG_CONSOLE"
+msgstr ""
+
+msgid "DEBUG_COORDINATES"
+msgstr ""
+
+msgid "DEBUG_DRAW_NOT_AVAILABLE"
+msgstr ""
+
+msgid "DEBUG_HEAT_AT_CURSOR"
+msgstr ""
+
+msgid "DEBUG_PANEL"
+msgstr ""
+
+msgid "DECEMBER"
+msgstr ""
+
+msgid "DECREASE_ITEM_SIZE"
+msgstr ""
+
+msgid "DEFAULT_AUDIO_OUTPUT_DEVICE"
+msgstr ""
+
+#, fuzzy
+msgid "DEFAULT_GAMETE_B_CELL_TYPE_NAME"
+msgstr "Tên Loại Tế Bào"
+
+#, fuzzy
+msgid "DEFAULT_GAMETE_CELL_TYPE_NAME"
+msgstr "Tên Loại Tế Bào"
+
+#, fuzzy
+msgid "DEFAULT_SPORE_CELL_TYPE_NAME"
+msgstr "Tên Loại Tế Bào"
+
+msgid "DELETE"
+msgstr ""
+
+msgid "DELETE_ALL_OLD_SAVE_WARNING_2"
+msgstr ""
+
+msgid "DELETE_FOSSIL_CONFIRMATION"
+msgstr ""
+
+msgid "DELETE_OLD_SAVES_PROMPT"
+msgstr ""
+
+msgid "DELETE_ORGANELLE"
+msgstr ""
+
+msgid "DELETE_SAVE_CONFIRMATION"
+msgstr ""
+
+msgid "DELETE_SELECTED"
+msgstr ""
+
+msgid "DELETE_SELECTED_SAVES_PROMPT"
+msgstr ""
+
+msgid "DELETE_SELECTED_SAVE_WARNING"
+msgstr ""
+
+msgid "DELETE_THIS_SAVE_PROMPT"
+msgstr ""
+
+msgid "DESCEND_BUTTON"
+msgstr ""
+
+msgid "DESCEND_CONFIRMATION"
+msgstr ""
+
+msgid "DESCEND_CONFIRMATION_EXPLANATION"
+msgstr ""
+
+msgid "DESCRIPTION"
+msgstr ""
+
+msgid "DESCRIPTION_COLON"
+msgstr ""
+
+msgid "DESCRIPTION_TOO_LONG"
+msgstr ""
+
+msgid "DESPAWN_ENTITIES"
+msgstr ""
+
+msgid "DETECTED_CPU_COUNT"
+msgstr "Phát hiện số CPU:"
+
+msgid "DEVBUILD_VERSION_INFO"
+msgstr ""
+"Bản phát triển {0}\n"
+"trên nhánh {1} vào lúc {2}\n"
+"{3}"
+
+msgid "DEVELOPERS"
+msgstr "Nhà phát triển"
+
+msgid "DEVELOPMENT_FORUM"
+msgstr "Diễn đàn Phát triển"
+
+msgid "DEVELOPMENT_FORUM_BUTTON_TOOLTIP"
+msgstr "Xem cập nhật phát triển trên diễn đàn của chúng tôi"
+
+msgid "DEVELOPMENT_SUPPORTED_BY"
+msgstr "Phát triển được hỗ trợ bởi Revolutionary Games Studio ry"
+
+msgid "DEVELOPMENT_WIKI"
+msgstr "Wiki phát triển"
+
+msgid "DEVELOPMENT_WIKI_BUTTON_TOOLTIP"
+msgstr "Truy cập wiki nhà phát triển"
+
+msgid "DEVOURED"
+msgstr "Đã nuốt"
+
+msgid "DEV_BUILD_PATRONS"
+msgstr "Những người ủng hộ Devbuilds"
+
+msgid "DIFFICULTY"
+msgstr "Độ khó"
+
+#, fuzzy
+msgid "DIFFICULTY_DETAILS_SIZE_COST_MULTIPLIER"
+msgstr ""
+"Cài đặt độ khó: {0}\n"
+"Hệ số chi phí đột biến: {1}\n"
+"Tốc độ đột biến AI: {2}\n"
+"Mật độ đám mây hợp chất: {3}\n"
+"Hình phạt dân số khi chết: {4}\n"
+"Giữ lại glucose môi trường: {5}\n"
+"Hệ số chi phí điều chỉnh thẩm thấu: {6}\n"
+"Đám mây glucose miễn phí khi rời trình chỉnh sửa: {7}\n"
+"Giới hạn sử dụng hợp chất tăng trưởng: {8}"
+
+msgid "DIFFICULTY_DETAILS_STRING"
+msgstr ""
+"Cài đặt độ khó: {0}\n"
+"Hệ số chi phí đột biến: {1}\n"
+"Tốc độ đột biến AI: {2}\n"
+"Mật độ đám mây hợp chất: {3}\n"
+"Hình phạt dân số khi chết: {4}\n"
+"Giữ lại glucose môi trường: {5}\n"
+"Hệ số chi phí điều chỉnh thẩm thấu: {6}\n"
+"Đám mây glucose miễn phí khi rời trình chỉnh sửa: {7}\n"
+"Giới hạn sử dụng hợp chất tăng trưởng: {8}"
+
+msgid "DIFFICULTY_PRESET"
+msgstr "Cài đặt độ khó"
+
+msgid "DIFFICULTY_PRESET_CUSTOM"
+msgstr "Tùy chỉnh"
+
+msgid "DIFFICULTY_PRESET_EASY"
+msgstr "Dễ dàng"
+
+msgid "DIFFICULTY_PRESET_HARD"
+msgstr "Khó"
+
+msgid "DIFFICULTY_PRESET_NORMAL"
+msgstr "Bình thường"
+
+msgid "DIFFICULTY_PRESET_VERY_EASY"
+msgstr "Rất Dễ"
+
+msgid "DIGESTION_EFFICIENCY"
+msgstr "Hiệu suất tiêu hoá"
+
+msgid "DIGESTION_EFFICIENCY_COLON"
+msgstr "Hiệu suất Tiêu hoá:"
+
+msgid "DIGESTION_SPEED"
+msgstr "Tốc độ tiêu hóa"
+
+msgid "DIGESTION_SPEED_COLON"
+msgstr "Tốc độ tiêu hoá:"
+
+msgid "DIGESTION_SPEED_VALUE"
+msgstr "{0}/s"
+
+msgid "DISABLED"
+msgstr "Vô hiệu hoá"
+
+msgid "DISABLE_ALL"
+msgstr "Tắt Tất Cả"
+
+msgid "DISCARD_AND_CONTINUE"
+msgstr "Bỏ và tiếp tục"
+
+msgid "DISCARD_CHANGES"
+msgstr "Bỏ thay đổi"
+
+msgid "DISCARD_MIGRATION"
+msgstr "Bãi bỏ Di cư"
+
+msgid "DISCONNECTED_CELLS"
+msgstr "Các tế bào bị ngắt kết nối"
+
+msgid "DISCONNECTED_CELLS_TEXT"
+msgstr "Một hoặc nhiều ô chưa được kết nối. Vui lòng kết nối tất cả ô đã đặt với nhau để tiếp tục."
+
+msgid "DISCONNECTED_METABALLS"
+msgstr "Mất kết nối Metaballs"
+
+msgid "DISCONNECTED_METABALLS_TEXT"
+msgstr ""
+"Có những metaball đã đặt mà không nối với phần còn lại.\n"
+"Vui lòng di chuyển tất cả các metaball đã đặt sang gần các metaball khác để tiếp tục."
+
+msgid "DISCONNECTED_ORGANELLES"
+msgstr "Bào quan bị tách rời"
+
+msgid "DISCONNECTED_ORGANELLES_TEXT"
+msgstr ""
+"Có các bào quan đã đặt nhưng chưa kết nối với phần còn lại.\n"
+"Vui lòng kết nối tất cả các bào quan đã đặt với nhau hoặc hoàn tác các thay đổi."
+
+msgid "DISCORD_TOOLTIP"
+msgstr "Tham gia máy chủ Discord cộng đồng"
+
+msgid "DISK_CACHE_TOOLTIP"
+msgstr ""
+"Khi bật, một số dữ liệu tốn công tạo sẽ được ghi lên đĩa để tải nhanh hơn khi cần lại.  \n"
+"Nếu tắt, chỉ sử dụng bộ nhớ đệm trong RAM."
+
+msgid "DISMISSED_POPUPS_COLON"
+msgstr "Cửa sổ đã đóng:"
+
+msgid "DISMISSED_POPUPS_EXPLANATION"
+msgstr ""
+"Đây là số cửa sổ bật lên đã bị người dùng tắt vĩnh viễn.  \n"
+"Nếu một số cửa sổ thực sự cần thiết bị tắt, nút bên cạnh có thể dùng để hiện lại tất cả các cửa sổ đã tắt."
+
+msgid "DISMISS_INFORMATION_PERMANENTLY"
+msgstr "Không hiển thị lại nữa"
+
+msgid "DISMISS_WARNING_PERMANENTLY"
+msgstr "Không cảnh báo lại"
+
+msgid "DISPLAY_3D_MENU_BACKGROUNDS"
+msgstr "Hiển thị nền menu 3D"
+
+msgid "DISPLAY_ABILITIES_BAR"
+msgstr "Hiển thị thanh kỹ năng"
+
+msgid "DISPLAY_BACKGROUND_DISTORTION_EFFECT"
+msgstr "Áp dụng biến dạng cho nền vi sinh vật"
+
+msgid "DISPLAY_BACKGROUND_PARTICLES"
+msgstr "Hiển thị hạt nền"
+
+msgid "DISPLAY_DRIVER_DIRECT3D"
+msgstr "DirectX"
+
+msgid "DISPLAY_DRIVER_METAL"
+msgstr "Kim loại"
+
+msgid "DISPLAY_DRIVER_OPENGL"
+msgstr "OpenGL"
+
+msgid "DISPLAY_DRIVER_VULKAN"
+msgstr "Vulkan"
+
+msgid "DISPLAY_MODE"
+msgstr "Chế độ hiển thị:"
+
+msgid "DISPLAY_PART_NAMES"
+msgstr "Hiển thị tên nút chọn bộ phận"
+
+msgid "DISPLAY_SELECTION"
+msgstr "Màn hình:"
+
+msgid "DISSOLVED_COMPOUND_FOOD_SOURCE"
+msgstr "Nguồn thức ăn môi trường đồng đều của {0}"
+
+msgid "DOES_NOT_USE_FEATURE"
+msgstr "Không"
+
+msgid "DONATIONS"
+msgstr "Ủng hộ"
+
+msgid "DOT_DOT_DOT"
+msgstr "..."
+
+msgid "DOUBLE"
+msgstr "Gấp đôi"
+
+msgid "DOUBLE_CLICK_TO_VIEW_IN_FULLSCREEN"
+msgstr "Nhấp đúp để xem toàn màn hình"
+
+msgid "DOUBLE_MEMBRANE_DESCRIPTION"
+msgstr "Màng hai lớp, chịu đựng hư hại tốt hơn, đặc biệt là chất độc. Tuy nhiên, nó làm chậm tế bào và giảm tốc độ hấp thụ tài nguyên."
+
+msgid "DRAG_TO_REORDER_ITEMS_WITH_MOUSE"
+msgstr "Kéo để sắp xếp lại mục bằng chuột"
+
+msgid "DUMP_SCENE_TREE"
+msgstr "Xuất SceneTree"
+
+msgid "DUPLICATE_TYPE"
+msgstr "Nhân bản Kiểu"
+
+msgid "EASTEREGG_MESSAGE_1"
+msgstr "Thông tin thú vị: Didinium và Paramecium là ví dụ điển hình về mối quan hệ ăn‑thức ăn đã được nghiên cứu trong nhiều thập kỷ. Bạn là Didinium hay Paramecium? Kẻ săn mồi hay con mồi?"
+
+msgid "EASTEREGG_MESSAGE_10"
+msgstr "ĐỒNG VẬT RỖ RẠN!!"
+
+msgid "EASTEREGG_MESSAGE_11"
+msgstr "Smeltal kim loại."
+
+msgid "EASTEREGG_MESSAGE_12"
+msgstr "Những tế bào xanh đó."
+
+msgid "EASTEREGG_MESSAGE_13"
+msgstr ""
+
+msgid "EASTEREGG_MESSAGE_14"
+msgstr ""
+
+msgid "EASTEREGG_MESSAGE_15"
+msgstr ""
+
+msgid "EASTEREGG_MESSAGE_16"
+msgstr ""
+
+msgid "EASTEREGG_MESSAGE_17"
+msgstr ""
+
+msgid "EASTEREGG_MESSAGE_18"
+msgstr ""
+
+msgid "EASTEREGG_MESSAGE_2"
+msgstr ""
+
+msgid "EASTEREGG_MESSAGE_3"
+msgstr ""
+
+msgid "EASTEREGG_MESSAGE_4"
+msgstr ""
+
+msgid "EASTEREGG_MESSAGE_5"
+msgstr ""
+
+msgid "EASTEREGG_MESSAGE_6"
+msgstr ""
+
+msgid "EASTEREGG_MESSAGE_7"
+msgstr ""
+
+msgid "EASTEREGG_MESSAGE_8"
+msgstr ""
+
+msgid "EASTEREGG_MESSAGE_9"
+msgstr ""
+
+msgid "EASTER_EGGS"
+msgstr ""
+
+msgid "EASTER_EGGS_EXPLANATION"
+msgstr ""
+
+msgid "EASTER_EGG_BANANA_BIOME"
+msgstr ""
+
+msgid "EDGE_PAN_SPEED"
+msgstr ""
+
+msgid "EDITING_TITLE"
+msgstr ""
+
+msgid "EDITOR"
+msgstr "Biên tập viên"
+
+msgid "EDITORS_AND_MUTATIONS_BUTTON"
+msgstr "Biên tập và Đột biến"
+
+msgid "EDITOR_BUTTON_TOOLTIP"
+msgstr "Vào trình chỉnh sửa và thay đổi loài của bạn"
+
+msgid "EDITOR_SPECIES_DATA_ERROR"
+msgstr ""
+
+#, fuzzy
+msgid "EDITOR_SPECIES_DATA_ERROR_EXPLANATION"
+msgstr "Nếu vi sinh vật hiện tại của bạn không thể sống sót trong môi trường này, bạn có thể quay lại lần trước khi ở trong trình chỉnh sửa và thử một hướng khác."
+
+msgid "EDITOR_TUTORIAL_EARLY_GOAL"
+msgstr ""
+"Vi sinh vật của bạn đã sinh sản thành công, tiến thêm một bước để trở thành một dạng sống tiên tiến hơn.\n"
+"\n"
+"Mục tiêu [b]giai đoạn đầu của trò chơi[/b] là tìm một [u]miếng môi trường[/u] thích hợp để sống và có nguồn thức ăn đáng tin cậy tại đó.\n"
+"\n"
+"Sau này bạn có thể bắt đầu nghĩ đến việc thêm [b]nhân tế bào[/b], là cách để tiến hóa trong trò chơi, nhưng đừng thêm quá sớm vì đây là một bào quan rất tốn kém.\n"
+"\n"
+"Nhấn nút \"tiếp theo\" để tiếp tục đến [b]Bản đồ Miếng môi trường[/b]."
+
+msgid "EDITOR_TUTORIAL_EDITOR_TEXT"
+msgstr ""
+"Chào mừng trở lại Trình chỉnh sửa Vi sinh vật. Bạn sẽ quay lại đây mỗi khi sinh sản.\n"
+"\n"
+"Màn hình Báo cáo cung cấp cho bạn danh sách các thay đổi trong khu vực bạn đang chiếm giữ. Hãy thử khám phá các công cụ khác nhau mà bạn có để tìm hiểu thêm về các sự kiện trong thế giới của bạn!\n"
+"\n"
+"Sau khi xem xét những gì đã xảy ra, bạn có thể [b]thực hiện các thay đổi[/b] để thích nghi với loài của mình.\n"
+"\n"
+"Khi sẵn sàng, nhấn nút \"tiếp theo\" ở góc dưới bên phải để tiếp tục."
+
+msgid "EDITOR_TUTORIAL_MICROBE_EDITOR_BINDING_AGENTS"
+msgstr ""
+"Để trở thành đa bào, bạn sẽ cần cuối cùng đặt [b]chất kết dính[/b].\n"
+"\n"
+"[b]Chất kết dính[/b] là chìa khóa để trở thành đa bào, cho phép bạn gắn kết với các tế bào khác và tạo thành các định cư.\n"
+"\n"
+"Tuy nhiên, chất kết dính là một bào quan phải được [u]mở khóa[/u] bằng cách duy trì dư thừa [thrive:compound type=\"atp\"].\n"
+"\n"
+"Hãy kiểm tra xem bạn đã mở khóa [b]chất kết dính[/b] chưa. Nếu rồi, hãy thử đặt chúng ngay."
+
+msgid "EDITOR_TUTORIAL_MICROBE_EDITOR_NUCLEUS"
+msgstr ""
+
+#, fuzzy
+msgid "EDITOR_TUTORIAL_MICROBE_EDITOR_SPECIALIZATION"
+msgstr ""
+"Chào mừng trở lại Trình chỉnh sửa Vi sinh vật. Bạn sẽ quay lại đây mỗi khi sinh sản.\n"
+"\n"
+"Màn hình Báo cáo cung cấp cho bạn danh sách các thay đổi trong khu vực bạn đang chiếm giữ. Hãy thử khám phá các công cụ khác nhau mà bạn có để tìm hiểu thêm về các sự kiện trong thế giới của bạn!\n"
+"\n"
+"Sau khi xem xét những gì đã xảy ra, bạn có thể [b]thực hiện các thay đổi[/b] để thích nghi với loài của mình.\n"
+"\n"
+"Khi sẵn sàng, nhấn nút \"tiếp theo\" ở góc dưới bên phải để tiếp tục."
+
+#, fuzzy
+msgid "EDITOR_TUTORIAL_MULTICELLULAR_ACTOMYOSIN"
+msgstr ""
+"Chào mừng trở lại Trình chỉnh sửa Vi sinh vật. Bạn sẽ quay lại đây mỗi khi sinh sản.\n"
+"\n"
+"Màn hình Báo cáo cung cấp cho bạn danh sách các thay đổi trong khu vực bạn đang chiếm giữ. Hãy thử khám phá các công cụ khác nhau mà bạn có để tìm hiểu thêm về các sự kiện trong thế giới của bạn!\n"
+"\n"
+"Sau khi xem xét những gì đã xảy ra, bạn có thể [b]thực hiện các thay đổi[/b] để thích nghi với loài của mình.\n"
+"\n"
+"Khi sẵn sàng, nhấn nút \"tiếp theo\" ở góc dưới bên phải để tiếp tục."
+
+#, fuzzy
+msgid "EDITOR_TUTORIAL_MULTICELLULAR_BODY_PLAN_LAYOUT"
+msgstr ""
+"Chào mừng trở lại Trình chỉnh sửa Vi sinh vật. Bạn sẽ quay lại đây mỗi khi sinh sản.\n"
+"\n"
+"Màn hình Báo cáo cung cấp cho bạn danh sách các thay đổi trong khu vực bạn đang chiếm giữ. Hãy thử khám phá các công cụ khác nhau mà bạn có để tìm hiểu thêm về các sự kiện trong thế giới của bạn!\n"
+"\n"
+"Sau khi xem xét những gì đã xảy ra, bạn có thể [b]thực hiện các thay đổi[/b] để thích nghi với loài của mình.\n"
+"\n"
+"Khi sẵn sàng, nhấn nút \"tiếp theo\" ở góc dưới bên phải để tiếp tục."
+
+#, fuzzy
+msgid "EDITOR_TUTORIAL_MULTICELLULAR_CELL_CAVITY"
+msgstr ""
+"Chào mừng trở lại Trình chỉnh sửa Vi sinh vật. Bạn sẽ quay lại đây mỗi khi sinh sản.\n"
+"\n"
+"Màn hình Báo cáo cung cấp cho bạn danh sách các thay đổi trong khu vực bạn đang chiếm giữ. Hãy thử khám phá các công cụ khác nhau mà bạn có để tìm hiểu thêm về các sự kiện trong thế giới của bạn!\n"
+"\n"
+"Sau khi xem xét những gì đã xảy ra, bạn có thể [b]thực hiện các thay đổi[/b] để thích nghi với loài của mình.\n"
+"\n"
+"Khi sẵn sàng, nhấn nút \"tiếp theo\" ở góc dưới bên phải để tiếp tục."
+
+#, fuzzy
+msgid "EDITOR_TUTORIAL_MULTICELLULAR_CELL_DUPLICATION"
+msgstr ""
+"Chào mừng trở lại Trình chỉnh sửa Vi sinh vật. Bạn sẽ quay lại đây mỗi khi sinh sản.\n"
+"\n"
+"Màn hình Báo cáo cung cấp cho bạn danh sách các thay đổi trong khu vực bạn đang chiếm giữ. Hãy thử khám phá các công cụ khác nhau mà bạn có để tìm hiểu thêm về các sự kiện trong thế giới của bạn!\n"
+"\n"
+"Sau khi xem xét những gì đã xảy ra, bạn có thể [b]thực hiện các thay đổi[/b] để thích nghi với loài của mình.\n"
+"\n"
+"Khi sẵn sàng, nhấn nút \"tiếp theo\" ở góc dưới bên phải để tiếp tục."
+
+#, fuzzy
+msgid "EDITOR_TUTORIAL_MULTICELLULAR_EDITOR_CELL_EDITOR"
+msgstr ""
+"Chào mừng trở lại Trình chỉnh sửa Vi sinh vật. Bạn sẽ quay lại đây mỗi khi sinh sản.\n"
+"\n"
+"Màn hình Báo cáo cung cấp cho bạn danh sách các thay đổi trong khu vực bạn đang chiếm giữ. Hãy thử khám phá các công cụ khác nhau mà bạn có để tìm hiểu thêm về các sự kiện trong thế giới của bạn!\n"
+"\n"
+"Sau khi xem xét những gì đã xảy ra, bạn có thể [b]thực hiện các thay đổi[/b] để thích nghi với loài của mình.\n"
+"\n"
+"Khi sẵn sàng, nhấn nút \"tiếp theo\" ở góc dưới bên phải để tiếp tục."
+
+#, fuzzy
+msgid "EDITOR_TUTORIAL_MULTICELLULAR_EDITOR_INTRO"
+msgstr ""
+"Chào mừng trở lại Trình chỉnh sửa Vi sinh vật. Bạn sẽ quay lại đây mỗi khi sinh sản.\n"
+"\n"
+"Màn hình Báo cáo cung cấp cho bạn danh sách các thay đổi trong khu vực bạn đang chiếm giữ. Hãy thử khám phá các công cụ khác nhau mà bạn có để tìm hiểu thêm về các sự kiện trong thế giới của bạn!\n"
+"\n"
+"Sau khi xem xét những gì đã xảy ra, bạn có thể [b]thực hiện các thay đổi[/b] để thích nghi với loài của mình.\n"
+"\n"
+"Khi sẵn sàng, nhấn nút \"tiếp theo\" ở góc dưới bên phải để tiếp tục."
+
+#, fuzzy
+msgid "EDITOR_TUTORIAL_MULTICELLULAR_EDITOR_SPECIALIZATION"
+msgstr ""
+"Chào mừng trở lại Trình chỉnh sửa Vi sinh vật. Bạn sẽ quay lại đây mỗi khi sinh sản.\n"
+"\n"
+"Màn hình Báo cáo cung cấp cho bạn danh sách các thay đổi trong khu vực bạn đang chiếm giữ. Hãy thử khám phá các công cụ khác nhau mà bạn có để tìm hiểu thêm về các sự kiện trong thế giới của bạn!\n"
+"\n"
+"Sau khi xem xét những gì đã xảy ra, bạn có thể [b]thực hiện các thay đổi[/b] để thích nghi với loài của mình.\n"
+"\n"
+"Khi sẵn sàng, nhấn nút \"tiếp theo\" ở góc dưới bên phải để tiếp tục."
+
+#, fuzzy
+msgid "EDITOR_TUTORIAL_MULTICELLULAR_MACROSCOPIC_REQUIREMENTS"
+msgstr ""
+"Chào mừng trở lại Trình chỉnh sửa Vi sinh vật. Bạn sẽ quay lại đây mỗi khi sinh sản.\n"
+"\n"
+"Màn hình Báo cáo cung cấp cho bạn danh sách các thay đổi trong khu vực bạn đang chiếm giữ. Hãy thử khám phá các công cụ khác nhau mà bạn có để tìm hiểu thêm về các sự kiện trong thế giới của bạn!\n"
+"\n"
+"Sau khi xem xét những gì đã xảy ra, bạn có thể [b]thực hiện các thay đổi[/b] để thích nghi với loài của mình.\n"
+"\n"
+"Khi sẵn sàng, nhấn nút \"tiếp theo\" ở góc dưới bên phải để tiếp tục."
+
+#, fuzzy
+msgid "EDITOR_TUTORIAL_MULTICELLULAR_SPECIALIZATION_TIPS"
+msgstr ""
+"Chào mừng trở lại Trình chỉnh sửa Vi sinh vật. Bạn sẽ quay lại đây mỗi khi sinh sản.\n"
+"\n"
+"Màn hình Báo cáo cung cấp cho bạn danh sách các thay đổi trong khu vực bạn đang chiếm giữ. Hãy thử khám phá các công cụ khác nhau mà bạn có để tìm hiểu thêm về các sự kiện trong thế giới của bạn!\n"
+"\n"
+"Sau khi xem xét những gì đã xảy ra, bạn có thể [b]thực hiện các thay đổi[/b] để thích nghi với loài của mình.\n"
+"\n"
+"Khi sẵn sàng, nhấn nút \"tiếp theo\" ở góc dưới bên phải để tiếp tục."
+
+msgid "EDIT_MICROBE_FIRST_TIME"
+msgstr ""
+
+msgid "EFFECTIVE_VALUE"
+msgstr ""
+
+msgid "EIGHT_TIMES"
+msgstr ""
+
+msgid "EJECT_ENGULFED"
+msgstr ""
+
+msgid "EJECT_ENGULFED_TOOLTIP"
+msgstr ""
+
+msgid "EMITTERS_COUNT"
+msgstr ""
+
+msgid "ENABLED_MODS"
+msgstr ""
+
+msgid "ENABLE_ALL_COMPATIBLE"
+msgstr ""
+
+msgid "ENABLE_EDITOR"
+msgstr ""
+
+msgid "ENABLE_GUI_LIGHT_EFFECTS"
+msgstr ""
+
+msgid "ENDOSYMBIONT_ENGULFED_ALREADY_DONE"
+msgstr ""
+
+msgid "ENDOSYMBIONT_ENGULFED_PROGRESS"
+msgstr ""
+
+msgid "ENDOSYMBIONT_TYPE_ALREADY_PRESENT"
+msgstr ""
+
+msgid "ENDOSYMBIOSIS_AVAILABLE_ORGANELLES"
+msgstr ""
+
+msgid "ENDOSYMBIOSIS_BUTTON"
+msgstr ""
+
+msgid "ENDOSYMBIOSIS_CANCEL_TOOLTIP"
+msgstr ""
+
+msgid "ENDOSYMBIOSIS_COMPLETE_TOOLTIP"
+msgstr ""
+
+msgid "ENDOSYMBIOSIS_EXPLANATION"
+msgstr ""
+
+msgid "ENDOSYMBIOSIS_NOTHING_ENGULFED"
+msgstr ""
+
+msgid "ENDOSYMBIOSIS_NO_CANDIDATE_ORGANELLES"
+msgstr ""
+
+msgid "ENDOSYMBIOSIS_PROGRESSING_EXPLANATION"
+msgstr ""
+
+msgid "ENDOSYMBIOSIS_PROGRESSING_EXPLANATION_MULTICELLULAR"
+msgstr ""
+
+msgid "ENDOSYMBIOSIS_PROKARYOTIC_LIMIT_EXPLANATION"
+msgstr ""
+
+msgid "ENDOSYMBIOSIS_SINGLE_SPECIES_PROGRESS_DESCRIPTION"
+msgstr ""
+
+msgid "ENDOSYMBIOSIS_START_TOOLTIP"
+msgstr ""
+
+msgid "ENDOSYMBIOSIS_TITLE"
+msgstr ""
+
+msgid "ENERGY_BALANCE_REQUIRED_COMPOUND_LINE"
+msgstr ""
+
+msgid "ENERGY_BALANCE_TOOLTIP_CONSUMPTION"
+msgstr ""
+
+msgid "ENERGY_BALANCE_TOOLTIP_PRODUCTION"
+msgstr ""
+
+msgid "ENERGY_CONSUMPTION_PRESSURE"
+msgstr ""
+
+#, fuzzy
+msgid "ENERGY_COST_MULTIPLIER"
+msgstr "Sức mạnh auto-evo tác động lên người chơi"
+
+#, fuzzy
+msgid "ENERGY_COST_MULTIPLIER_EXPLANATION"
+msgstr "Nếu vi sinh vật hiện tại của bạn không thể sống sót trong môi trường này, bạn có thể quay lại lần trước khi ở trong trình chỉnh sửa và thử một hướng khác."
+
+msgid "ENERGY_IN_PATCH_FOR"
+msgstr ""
+
+msgid "ENERGY_IN_PATCH_SHORT"
+msgstr ""
+
+msgid "ENERGY_SOURCES"
+msgstr ""
+
+msgid "ENERGY_SUMMARY_LINE"
+msgstr ""
+
+msgid "ENGULF_CELL_OR_CHUNK"
+msgstr ""
+
+msgid "ENGULF_NO_ATP_DAMAGE_MESSAGE"
+msgstr ""
+
+msgid "ENTER_EXISTING_ID"
+msgstr ""
+
+msgid "ENTER_EXISTING_WORKSHOP_ID"
+msgstr ""
+
+msgid "ENTITY_LABEL"
+msgstr ""
+
+msgid "ENVIRONMENT"
+msgstr ""
+
+msgid "ENVIRONMENTAL_CONDITIONS_BUTTON"
+msgstr ""
+
+msgid "ENVIRONMENTAL_GLUCOSE_RETENTION"
+msgstr ""
+
+msgid "ENVIRONMENTAL_GLUCOSE_RETENTION_EXPLANATION"
+msgstr ""
+
+msgid "ENVIRONMENT_BUTTON_MICROBE_TOOLTIP"
+msgstr ""
+
+msgid "ENVIRONMENT_TOLERANCE"
+msgstr ""
+
+msgid "EPIPELAGIC"
+msgstr ""
+
+msgid "EQUIPMENT_TYPE_AXE"
+msgstr ""
+
+msgid "ERROR"
+msgstr ""
+
+msgid "ERROR_CREATING_FOLDER"
+msgstr ""
+
+msgid "ERROR_CREATING_INFO_FILE"
+msgstr ""
+
+msgid "ERROR_FAILED_TO_SAVE_NEW_SETTINGS"
+msgstr ""
+
+msgid "ERROR_FETCHING_EXPLANATION"
+msgstr ""
+
+msgid "ERROR_FETCHING_NEWS"
+msgstr ""
+
+msgid "ERROR_LOADING"
+msgstr ""
+
+msgid "ERROR_REQUIRED_AT_LEAST_TWO_CELLS_FOR_SEXUAL_REPRODUCTION"
+msgstr ""
+
+msgid "ERROR_REQUIRED_AT_LEAST_X_CELLS_FOR_MASS_BUDDING"
+msgstr ""
+
+msgid "ERROR_SAVING"
+msgstr ""
+
+msgid "ERROR_UPLOADING_EXCEPTION"
+msgstr ""
+
+msgid "ESCAPE"
+msgstr ""
+
+msgid "ESCAPE_ENGULFING"
+msgstr ""
+
+msgid "ESTUARY"
+msgstr ""
+
+msgid "EVENT_ERUPTION_TOOLTIP"
+msgstr ""
+
+msgid "EVENT_METEOR_GLUCOSE"
+msgstr ""
+
+msgid "EVENT_METEOR_IRON"
+msgstr ""
+
+msgid "EVENT_METEOR_PHOSPHATES"
+msgstr ""
+
+msgid "EVENT_METEOR_PLAIN"
+msgstr ""
+
+msgid "EVENT_METEOR_RADIOACTIVE"
+msgstr ""
+
+msgid "EVENT_METEOR_SULFUR"
+msgstr ""
+
+#, fuzzy
+msgid "EVENT_RUNOFF_TOOLTIP"
+msgstr "Thoát khỏi trò chơi"
+
+#, fuzzy
+msgid "EVENT_UPWELLING_TOOLTIP"
+msgstr "Thoát khỏi trò chơi"
+
+msgid "EVOLUTIONARY_TREE"
+msgstr ""
+
+msgid "EVOLUTIONARY_TREE_BUILD_FAILED"
+msgstr ""
+
+msgid "EXACT_VERSION_COLON"
+msgstr ""
+
+msgid "EXACT_VERSION_TOOLTIP"
+msgstr ""
+
+msgid "EXCEPTION_HAPPENED_PROCESSING_SAVE"
+msgstr ""
+
+msgid "EXCEPTION_HAPPENED_PROCESSING_SAVE_JUKEBOX"
+msgstr ""
+
+msgid "EXCEPTION_HAPPENED_WHILE_LOADING"
+msgstr ""
+
+msgid "EXCLUSIVE_FULLSCREEN"
+msgstr ""
+
+msgid "EXISTING_BUILDINGS"
+msgstr ""
+
+msgid "EXIT"
+msgstr "Thoát"
+
+msgid "EXIT_EDITOR"
+msgstr "Thoát trình chỉnh sửa"
+
+msgid "EXIT_TO_LAUNCHER"
+msgstr "Thoát về Launcher"
+
+msgid "EXPERIMENTAL_FEATURES"
+msgstr ""
+
+msgid "EXPERIMENTAL_FEATURES_EXPLANATION"
+msgstr ""
+
+msgid "EXPERIMENTAL_FEATURES_WARNING"
+msgstr ""
+
+msgid "EXPORT_ALL_WORLDS"
+msgstr ""
+
+msgid "EXPORT_ALL_WORLDS_TOOLTIP"
+msgstr ""
+
+msgid "EXPORT_SUCCESS"
+msgstr ""
+
+msgid "EXTERNAL"
+msgstr ""
+
+msgid "EXTERNAL_EFFECTS"
+msgstr ""
+
+msgid "EXTINCTION_BOX_TEXT"
+msgstr ""
+
+msgid "EXTINCTION_CAPITAL"
+msgstr ""
+
+msgid "EXTINCT_FROM_PATCH"
+msgstr ""
+
+msgid "EXTINCT_FROM_THE_PLANET"
+msgstr ""
+
+msgid "EXTINCT_IN_PATCH"
+msgstr ""
+
+msgid "EXTINCT_SPECIES"
+msgstr ""
+
+msgid "EXTRAS"
+msgstr ""
+
+msgid "EXTRA_OPTIONS"
+msgstr "Tùy chọn thêm"
+
+msgid "FACEBOOK_TOOLTIP"
+msgstr ""
+
+msgid "FAILED"
+msgstr ""
+
+msgid "FAILED_ONE_OR_MORE_SAVE_DELETION_DESCRIPTION"
+msgstr ""
+
+msgid "FAILED_SAVE_DELETION"
+msgstr ""
+
+msgid "FAILED_SAVE_DELETION_DESCRIPTION"
+msgstr ""
+
+msgid "FEARFUL"
+msgstr ""
+
+msgid "FEAR_EXPLANATION"
+msgstr ""
+
+msgid "FEATURE_DISABLED"
+msgstr ""
+
+msgid "FEATURE_ENABLED"
+msgstr ""
+
+msgid "FEBRUARY"
+msgstr ""
+
+msgid "FEED_ITEM_CONTENT_PARSING_FAILED"
+msgstr ""
+
+msgid "FEED_ITEM_MISSING_CONTENT"
+msgstr ""
+
+msgid "FEED_ITEM_PUBLISHED_AT"
+msgstr ""
+
+msgid "FEED_ITEM_TRUNCATED_NOTICE"
+msgstr ""
+
+msgid "FERROPLAST"
+msgstr ""
+
+msgid "FERROPLAST_DESCRIPTION"
+msgstr ""
+
+msgid "FERROPLAST_PROCESSES_DESCRIPTION"
+msgstr ""
+
+msgid "FILTER_ITEMS_BY_CATEGORY_COLON"
+msgstr ""
+
+msgid "FIND_CURRENT_PATCH"
+msgstr ""
+
+msgid "FINISHED_DOT"
+msgstr ""
+
+msgid "FINISH_EDITING_AND_RETURN_TO_ENVIRONMENT"
+msgstr "Hoàn tất chỉnh sửa và quay lại môi trường"
+
+msgid "FINISH_ONE_GENERATION"
+msgstr ""
+
+msgid "FINISH_X_GENERATIONS"
+msgstr ""
+
+msgid "FIRE_TOXIN"
+msgstr ""
+
+msgid "FIRE_TOXIN_TOOLTIP"
+msgstr ""
+
+msgid "FIRST_CELL_CANNOT_BE_CAVITY"
+msgstr ""
+
+msgid "FLAGELLUM"
+msgstr ""
+
+msgid "FLAGELLUM_DESCRIPTION"
+msgstr ""
+
+msgid "FLAGELLUM_LENGTH_DESCRIPTION"
+msgstr ""
+
+msgid "FLAGELLUM_PROCESSES_DESCRIPTION"
+msgstr ""
+
+msgid "FLEET_NAME_FROM_PLACE"
+msgstr ""
+
+msgid "FLEET_UNITS"
+msgstr ""
+
+msgid "FLOATING_CHUNKS_COLON"
+msgstr ""
+
+msgid "FLOATING_HAZARD"
+msgstr ""
+
+msgid "FLUID"
+msgstr ""
+
+msgid "FLUIDITY_RIGIDITY"
+msgstr ""
+
+msgid "FOCUSED"
+msgstr ""
+
+msgid "FOCUS_EXPLANATION"
+msgstr ""
+
+msgid "FOG_OF_WAR_DISABLED"
+msgstr ""
+
+msgid "FOG_OF_WAR_DISABLED_DESCRIPTION"
+msgstr ""
+
+msgid "FOG_OF_WAR_INTENSE"
+msgstr ""
+
+msgid "FOG_OF_WAR_INTENSE_DESCRIPTION"
+msgstr ""
+
+msgid "FOG_OF_WAR_MODE"
+msgstr ""
+
+msgid "FOG_OF_WAR_REGULAR"
+msgstr ""
+
+msgid "FOG_OF_WAR_REGULAR_DESCRIPTION"
+msgstr ""
+
+msgid "FOOD_CHAIN"
+msgstr ""
+
+msgid "FOOD_SOURCE_ENERGY_INFO"
+msgstr ""
+
+msgid "FORGET_MOD_DETAILS"
+msgstr ""
+
+msgid "FORGET_MOD_DETAILS_TOOLTIP"
+msgstr ""
+
+msgid "FORM_CELL_COLONY"
+msgstr ""
+
+msgid "FORM_ERROR_MESSAGE"
+msgstr ""
+
+msgid "FOSSILISATION"
+msgstr ""
+
+msgid "FOSSILISATION_EXPLANATION"
+msgstr ""
+
+msgid "FOSSILISATION_FAILED"
+msgstr ""
+
+msgid "FOSSILISATION_FAILED_DESCRIPTION"
+msgstr ""
+
+msgid "FOSSILISATION_HINT"
+msgstr ""
+
+msgid "FOSSILISATION_HINT_ALREADY_FOSSILISED"
+msgstr ""
+
+msgid "FOSSILISE"
+msgstr ""
+
+msgid "FOSSIL_DATA_LOAD_FAILED"
+msgstr ""
+
+msgid "FOSSIL_DATA_LOAD_FAILED_DESCRIPTION"
+msgstr ""
+
+msgid "FOSSIL_DELETION_FAILED"
+msgstr ""
+
+msgid "FOSSIL_DELETION_FAILED_DESCRIPTION"
+msgstr ""
+
+msgid "FOUR_TIMES"
+msgstr ""
+
+msgid "FPS"
+msgstr ""
+
+msgid "FPS_DISPLAY"
+msgstr ""
+
+msgid "FRAME_DURATION"
+msgstr ""
+
+msgid "FREEBUILDING"
+msgstr ""
+
+msgid "FREE_GLUCOSE_CLOUD"
+msgstr ""
+
+msgid "FREE_GLUCOSE_CLOUD_EXPLANATION"
+msgstr ""
+
+msgid "FULLSCREEN"
+msgstr ""
+
+msgid "FULL_MOD_INFO"
+msgstr ""
+
+msgid "GALLERY_VIEWER"
+msgstr ""
+
+msgid "GAMEPLAY_BASICS_TITLE"
+msgstr ""
+
+#, fuzzy
+msgid "GAMETE_CELL_ENTITY_NAME"
+msgstr "Tên Loại Tế Bào"
+
+#, fuzzy
+msgid "GAMETE_CELL_TYPE"
+msgstr "Một loại tế bào đang được dùng trong kế hoạch cơ thể không thể xóa được"
+
+#, fuzzy
+msgid "GAMETE_CELL_TYPE_A"
+msgstr "Tên Loại Tế Bào"
+
+#, fuzzy
+msgid "GAMETE_CELL_TYPE_B"
+msgstr "Tên Loại Tế Bào"
+
+#, fuzzy
+msgid "GAMETE_PRODUCED"
+msgstr "sinh sản"
+
+#, fuzzy
+msgid "GAMETE_TYPE_A"
+msgstr "Tên Loại Tế Bào"
+
+#, fuzzy
+msgid "GAMETE_TYPE_ALL"
+msgstr "Tên Loại Tế Bào"
+
+#, fuzzy
+msgid "GAMETE_TYPE_B"
+msgstr "Tên Loại Tế Bào"
+
+#, fuzzy
+msgid "GAMETE_TYPE_USED_BY_PLAYER_TOOLTIP"
+msgstr ""
+"Phần này hiển thị cân bằng ATP (năng lượng) tổng của tế bào hiện tại.\n"
+"Để tồn tại, cân bằng này cần là dương. Với các tế bào cố định, cân bằng có thể được coi là dương nếu loại trừ hoạt động di chuyển.\n"
+"Danh sách thả xuống bên dưới có thể được dùng để kiểm tra điều gì sẽ xảy ra nếu tế bào không có một số nguồn nguyên liệu cần thiết để tạo ATP.\n"
+"Ví dụ, một số tế bào chỉ có thể duy trì cân bằng ATP dương khi chúng có nhiều loại hợp chất cùng lúc để tạo ATP.\n"
+"Những loại tế bào này khó chơi hơn vì chúng yêu cầu có nhiều loại hợp chất trong kho cùng lúc để tồn tại."
+
+msgid "GAME_DESIGN_TEAM"
+msgstr ""
+
+#, fuzzy
+msgid "GAME_PHYSICS_PERFORMANCE_LOW_WARNING"
+msgstr "Lưu ý: bạn có thể thay đổi các tùy chọn hiệu năng bất kỳ lúc nào trong [color=#3796e1][url=thrive://GUI/OptionsMenu/Performance]menu tùy chọn[/url][/color] để cải thiện hiệu suất trò chơi"
+
+msgid "GAME_SYSTEMS_TITLE"
+msgstr ""
+
+msgid "GATHERED_ENERGY_TOOLTIP"
+msgstr ""
+
+msgid "GENERAL"
+msgstr ""
+
+msgid "GENERAL_LOADING_TIP_1"
+msgstr ""
+
+msgid "GENERAL_LOADING_TIP_2"
+msgstr ""
+
+msgid "GENERAL_LOADING_TIP_3"
+msgstr ""
+
+msgid "GENERAL_LOADING_TIP_4"
+msgstr ""
+
+msgid "GENERAL_LOADING_TIP_5"
+msgstr ""
+
+msgid "GENERAL_LOADING_TIP_6"
+msgstr ""
+
+msgid "GENERAL_LOADING_TIP_7"
+msgstr ""
+
+msgid "GENERATE_POSITIVE_GLUCOSE_PHOTOSYNTHESIS"
+msgstr ""
+
+msgid "GENERATIONS"
+msgstr ""
+
+msgid "GENERATION_COLON"
+msgstr ""
+
+msgid "GEOLOGICAL_ACTIVITY"
+msgstr ""
+
+msgid "GEOLOGICAL_ACTIVITY_ACTIVE"
+msgstr ""
+
+msgid "GEOLOGICAL_ACTIVITY_AVERAGE"
+msgstr ""
+
+msgid "GEOLOGICAL_ACTIVITY_DORMANT"
+msgstr ""
+
+msgid "GEOLOGICAL_ACTIVITY_EXPLANATION"
+msgstr "(ảnh hưởng đến tần suất và mức độ nghiêm trọng của các sự kiện như va chạm thiên thạch và phun trào núi lửa)"
+
+#, fuzzy
+msgid "GERMINATE_SPORE"
+msgstr "Thoát khỏi trò chơi"
+
+#, fuzzy
+msgid "GERMINATE_SPORE_ACTION_TOOLTIP"
+msgstr "Thoát khỏi trò chơi"
+
+msgid "GITHUB_TOOLTIP"
+msgstr ""
+
+msgid "GLES3"
+msgstr ""
+
+msgid "GLOBAL_GLACIATION_END_EVENT_LOG"
+msgstr ""
+
+msgid "GLOBAL_GLACIATION_EVENT"
+msgstr ""
+
+msgid "GLOBAL_GLACIATION_EVENT_TOOLTIP"
+msgstr ""
+
+msgid "GLOBAL_GLACIATION_EVENT_WARNING_LOG_PLURAL"
+msgstr ""
+
+msgid "GLOBAL_GLACIATION_EVENT_WARNING_LOG_SINGULAR"
+msgstr ""
+
+msgid "GLOBAL_GLACIATION_START_EVENT_LOG"
+msgstr ""
+
+msgid "GLOBAL_INITIAL_LETTER"
+msgstr ""
+
+msgid "GLOBAL_POPULATION_COLON"
+msgstr ""
+
+msgid "GLOBAL_TIMELINE_SPECIES_MIGRATED_TO"
+msgstr ""
+
+msgid "GLUCOSE"
+msgstr ""
+
+msgid "GLUCOSE_CONCENTRATIONS_DRASTICALLY_DROPPED"
+msgstr ""
+
+msgid "GLUCOSE_LEVEL"
+msgstr ""
+
+msgid "GLYCOLYSIS"
+msgstr ""
+
+msgid "GODMODE"
+msgstr ""
+
+msgid "GOD_TOOLS_TITLE"
+msgstr ""
+
+msgid "GOING_NUCLEAR"
+msgstr ""
+
+msgid "GOOGLY_EYE_CELL"
+msgstr ""
+
+msgid "GOT_IT"
+msgstr ""
+
+msgid "GPL_LICENSE_HEADING"
+msgstr ""
+
+msgid "GPU_NAME"
+msgstr ""
+
+msgid "GRAPHICS"
+msgstr ""
+
+msgid "GRAPHICS_PRESET"
+msgstr ""
+
+msgid "GRAPHICS_TEAM"
+msgstr ""
+
+msgid "GROWTH_ORDER"
+msgstr ""
+
+msgid "GUI"
+msgstr ""
+
+msgid "GUI_LIGHT_EFFECTS_OPTION_DESCRIPTION"
+msgstr ""
+"Bật hiệu ứng nhấp nháy ánh sáng trên giao diện (ví dụ nút chỉnh sửa nhấp nháy).\n"
+"\n"
+"Nếu bạn gặp lỗi một phần nút chỉnh sửa biến mất,\n"
+"có thể tắt tính năng này để kiểm tra xem vấn đề có được giải quyết không."
+
+msgid "GUI_SCALE_INCREASED_SIZE_NOTE"
+msgstr ""
+
+msgid "GUI_SCALE_OPTION"
+msgstr "Hệ số tỷ lệ:"
+
+msgid "GUI_TAB_NAVIGATION"
+msgstr ""
+
+msgid "GUI_VOLUME"
+msgstr ""
+
+msgid "HEALTH"
+msgstr ""
+
+msgid "HEALTH_MODIFIER"
+msgstr ""
+
+msgid "HEAT_ACCUMULATION_BAR_TOOLTIP"
+msgstr ""
+
+msgid "HELP"
+msgstr "Trợ giúp"
+
+msgid "HELP_BUTTON_TOOLTIP"
+msgstr ""
+
+msgid "HIGHER_VALUES_INCREASE_PERFORMANCE"
+msgstr ""
+
+msgid "HIGHER_VALUES_WORSEN_PERFORMANCE"
+msgstr ""
+
+msgid "HOLD_FOR_PAN_OR_ROTATE_MODE"
+msgstr ""
+
+msgid "HOLD_FOR_PAN_WITH_MOUSE"
+msgstr ""
+
+msgid "HOLD_PACK_COMMANDS_MENU"
+msgstr ""
+
+msgid "HOLD_TO_SHOW_CURSOR"
+msgstr ""
+
+msgid "HOLD_TO_SHOW_CURSOR_ADVICE_TEXT"
+msgstr ""
+
+msgid "HOLD_TO_SKIP_CREDITS"
+msgstr ""
+
+msgid "HOME"
+msgstr ""
+
+msgid "HORIZONTAL_COLON"
+msgstr ""
+
+msgid "HORIZONTAL_WITH_AXIS_NAME_COLON"
+msgstr ""
+
+msgid "HP_COLON"
+msgstr ""
+
+msgid "HSV"
+msgstr ""
+
+msgid "HUD_MESSAGE_MULTIPLE"
+msgstr ""
+
+msgid "HYDROGENASE"
+msgstr ""
+
+msgid "HYDROGENASE_DESCRIPTION"
+msgstr ""
+
+msgid "HYDROGENASE_PROCESSES_DESCRIPTION"
+msgstr ""
+
+msgid "HYDROGENOSOME"
+msgstr "Hydrogenosome"
+
+msgid "HYDROGENOSOME_DESCRIPTION"
+msgstr ""
+
+msgid "HYDROGENOSOME_PROCESSES_DESCRIPTION"
+msgstr ""
+
+msgid "HYDROGEN_SULFIDE"
+msgstr ""
+
+msgid "HYDROGEN_SULFIDE_LEVELS"
+msgstr ""
+
+msgid "ICESHARD"
+msgstr ""
+
+msgid "ICESHELF"
+msgstr ""
+
+msgid "ICE_CHUNK_BIG"
+msgstr ""
+
+msgid "ICE_CHUNK_SMALL"
+msgstr ""
+
+msgid "ICE_SNOWFLAKE_BIG"
+msgstr ""
+
+msgid "ID_IS_NOT_A_NUMBER"
+msgstr ""
+
+msgid "ID_NUMBER"
+msgstr ""
+
+msgid "IF_FALLBACK_RENDERER_USED_ALL_NOT_AVAILABLE"
+msgstr ""
+
+msgid "IGNORE_FURTHER_ERRORS"
+msgstr ""
+
+msgid "IMAGE_FILE_TYPES"
+msgstr ""
+
+msgid "INCOMPATIBLE_MEMBRANE_LIST"
+msgstr ""
+
+msgid "INCOMPATIBLE_ORGANELLE_LIST"
+msgstr ""
+
+msgid "INCOMPATIBLE_STAGE_LIST"
+msgstr ""
+
+msgid "INCREASE_ITEM_SIZE"
+msgstr ""
+
+msgid "INDICATOR_SPECIES_IS_NEW"
+msgstr ""
+
+msgid "INDICATOR_SPECIES_MUTATED"
+msgstr ""
+
+msgid "INDUSTRIAL_STAGE"
+msgstr ""
+
+msgid "INFINITE_COMPOUNDS"
+msgstr ""
+
+msgid "INFINITE_MP"
+msgstr ""
+
+msgid "INFO_BOX_COST"
+msgstr ""
+
+msgid "INFO_BOX_EDITORS"
+msgstr ""
+
+msgid "INFO_BOX_ENZYMES"
+msgstr ""
+
+msgid "INFO_BOX_GAMEPLAY_TYPE"
+msgstr ""
+
+msgid "INFO_BOX_INTERNAL_NAME"
+msgstr ""
+
+msgid "INFO_BOX_MASS"
+msgstr ""
+
+msgid "INFO_BOX_NEXT_STAGE"
+msgstr ""
+
+msgid "INFO_BOX_OSMOREGULATION_COST"
+msgstr ""
+
+msgid "INFO_BOX_PREVIOUS_STAGE"
+msgstr ""
+
+msgid "INFO_BOX_PROCESSES"
+msgstr ""
+
+msgid "INFO_BOX_REQUIRES_NUCLEUS"
+msgstr ""
+
+msgid "INFO_BOX_SIZE"
+msgstr ""
+
+msgid "INFO_BOX_SIZE_PLAIN"
+msgstr ""
+
+msgid "INFO_BOX_STAGE"
+msgstr ""
+
+msgid "INFO_BOX_STORAGE"
+msgstr ""
+
+msgid "INFO_BOX_UNIQUE"
+msgstr ""
+
+msgid "INFO_BOX_UPGRADES"
+msgstr ""
+
+msgid "INGESTED_MATTER"
+msgstr ""
+
+msgid "INIT_NEW_WORLD_TOOLTIP"
+msgstr ""
+
+msgid "INPUTS"
+msgstr ""
+
+msgid "INPUT_NAME_BUILD_STRUCTURE"
+msgstr ""
+
+msgid "INPUT_NAME_INTERACTION"
+msgstr ""
+
+msgid "INPUT_NAME_OPEN_INVENTORY"
+msgstr ""
+
+msgid "INSPECT"
+msgstr ""
+
+msgid "INSPECTOR"
+msgstr ""
+
+msgid "INSTAGRAM_TOOLTIP"
+msgstr ""
+
+msgid "INSTANT_KILL_PROTECTION"
+msgstr ""
+
+#, fuzzy
+msgid "INSTANT_KILL_PROTECTION_EXPLANATION"
+msgstr "(tốc độ mà loài AI đột biến)"
+
+msgid "INTERACTION_ACTIVATE_ASCENSION"
+msgstr ""
+
+msgid "INTERACTION_ACTIVATE_ASCENSION_MISSING_ENERGY"
+msgstr ""
+
+msgid "INTERACTION_CONSTRUCT"
+msgstr ""
+
+msgid "INTERACTION_CONSTRUCT_MISSING_DEPOSITED_MATERIALS"
+msgstr ""
+
+msgid "INTERACTION_CRAFT"
+msgstr ""
+
+msgid "INTERACTION_DEPOSIT_RESOURCES"
+msgstr ""
+
+msgid "INTERACTION_DEPOSIT_RESOURCES_NO_SUITABLE_RESOURCES"
+msgstr ""
+
+msgid "INTERACTION_DESTROY"
+msgstr ""
+
+msgid "INTERACTION_FOUND_SETTLEMENT"
+msgstr ""
+
+msgid "INTERACTION_HARVEST"
+msgstr ""
+
+msgid "INTERACTION_HARVEST_CANNOT_MISSING_TOOL"
+msgstr ""
+
+msgid "INTERACTION_PICK_UP"
+msgstr ""
+
+msgid "INTERACTION_PICK_UP_CANNOT_FULL"
+msgstr ""
+
+msgid "INTERNALS"
+msgstr ""
+
+msgid "INTERNAL_NAME_IN_USE"
+msgstr ""
+
+msgid "INTERNAL_NAME_REQUIRED"
+msgstr ""
+
+msgid "INTERNAL_NAME_REQUIRES_CAPITAL"
+msgstr ""
+
+msgid "INVALID_DATA_TO_PLOT"
+msgstr ""
+
+msgid "INVALID_ICON_PATH"
+msgstr ""
+
+msgid "INVALID_SAVE_NAME_POPUP"
+msgstr ""
+
+msgid "INVALID_SPECIES_NAME_POPUP"
+msgstr ""
+
+msgid "INVALID_TAG"
+msgstr ""
+
+msgid "INVALID_URL_FORMAT"
+msgstr ""
+
+msgid "INVALID_URL_SCHEME"
+msgstr ""
+
+msgid "INVENTORY_ITEMS_ON_GROUND"
+msgstr ""
+
+msgid "INVENTORY_TITLE"
+msgstr ""
+
+msgid "INVENTORY_TOGGLE_CRAFTING"
+msgstr ""
+
+msgid "INVENTORY_TOGGLE_GROUND"
+msgstr ""
+
+msgid "INVERTED"
+msgstr ""
+
+msgid "IN_LOOK_OF_A_HOME"
+msgstr ""
+
+#, fuzzy
+msgid "IN_LOOK_OF_A_HOME_DESCRIPTION"
+msgstr "Mod tuyệt vời của tôi"
+
+#, fuzzy
+msgid "IN_LOOK_OF_A_HOME_PROGRESS"
+msgstr "Mod tuyệt vời của tôi"
+
+msgid "IN_PROTOTYPE"
+msgstr ""
+
+msgid "IRON"
+msgstr ""
+
+msgid "IRON_LEVELS"
+msgstr ""
+
+msgid "IRON_OXIDATION"
+msgstr ""
+
+msgid "ITCH_TOOLTIP"
+msgstr ""
+
+msgid "ITEM_AT_2D_COORDINATES"
+msgstr ""
+
+msgid "ITEM_NAME_SEPARATOR"
+msgstr ""
+
+msgid "JANUARY"
+msgstr ""
+
+msgid "JULY"
+msgstr ""
+
+msgid "JUNE"
+msgstr ""
+
+msgid "JUST_A_FLESH_WOUND"
+msgstr ""
+
+#, fuzzy
+msgid "JUST_A_FLESH_WOUND_DESCRIPTION"
+msgstr ""
+"Bật hiệu ứng nhấp nháy ánh sáng trên giao diện (ví dụ nút chỉnh sửa nhấp nháy).\n"
+"\n"
+"Nếu bạn gặp lỗi một phần nút chỉnh sửa biến mất,\n"
+"có thể tắt tính năng này để kiểm tra xem vấn đề có được giải quyết không."
+
+msgid "KEEP_MIGRATION"
+msgstr ""
+
+msgid "KEY_BACK"
+msgstr ""
+
+msgid "KEY_BACKTAB"
+msgstr ""
+
+msgid "KEY_BINDING_CHANGE_CONFLICT"
+msgstr ""
+
+msgid "KEY_BRING_UP_KEYBOARD"
+msgstr ""
+
+msgid "KEY_CLEAR"
+msgstr ""
+
+msgid "KEY_DELETE"
+msgstr ""
+
+msgid "KEY_DOWN"
+msgstr ""
+
+msgid "KEY_END"
+msgstr ""
+
+msgid "KEY_ENTER"
+msgstr ""
+
+msgid "KEY_FAVORITES"
+msgstr ""
+
+msgid "KEY_FORWARD"
+msgstr ""
+
+msgid "KEY_GLOBE"
+msgstr ""
+
+msgid "KEY_HELP"
+msgstr ""
+
+msgid "KEY_HOME"
+msgstr ""
+
+msgid "KEY_HOMEPAGE"
+msgstr ""
+
+msgid "KEY_HYPER"
+msgstr ""
+
+msgid "KEY_INSERT"
+msgstr ""
+
+msgid "KEY_JIS_EISU"
+msgstr ""
+
+msgid "KEY_JIS_KANA"
+msgstr ""
+
+msgid "KEY_LEFT"
+msgstr ""
+
+msgid "KEY_MENU"
+msgstr ""
+
+msgid "KEY_META"
+msgstr ""
+
+msgid "KEY_OPENURL"
+msgstr ""
+
+msgid "KEY_PAUSE"
+msgstr ""
+
+msgid "KEY_PRINT"
+msgstr ""
+
+msgid "KEY_REFRESH"
+msgstr ""
+
+msgid "KEY_RIGHT"
+msgstr ""
+
+msgid "KEY_SEARCH"
+msgstr ""
+
+msgid "KEY_STANDBY"
+msgstr ""
+
+msgid "KEY_STOP"
+msgstr ""
+
+msgid "KEY_TAB"
+msgstr ""
+
+msgid "KEY_UP"
+msgstr ""
+
+msgid "KILL_50_MICROBES"
+msgstr ""
+
+msgid "KILL_MICROBES_PROGRESS"
+msgstr ""
+
+msgid "KILO_ABBREVIATION"
+msgstr ""
+
+msgid "KP0"
+msgstr ""
+
+msgid "KP1"
+msgstr ""
+
+msgid "KP2"
+msgstr ""
+
+msgid "KP3"
+msgstr ""
+
+msgid "KP4"
+msgstr ""
+
+msgid "KP5"
+msgstr ""
+
+msgid "KP6"
+msgstr ""
+
+msgid "KP7"
+msgstr ""
+
+msgid "KP8"
+msgstr ""
+
+msgid "KP9"
+msgstr ""
+
+msgid "KPADD"
+msgstr ""
+
+msgid "KPDIVIDE"
+msgstr ""
+
+msgid "KPENTER"
+msgstr ""
+
+msgid "KPMULTIPLY"
+msgstr ""
+
+msgid "KPPERIOD"
+msgstr ""
+
+msgid "KPSUBTRACT"
+msgstr ""
+
+msgid "LANGUAGE"
+msgstr ""
+
+msgid "LANGUAGE_TRANSLATION_PROGRESS"
+msgstr ""
+
+msgid "LANGUAGE_TRANSLATION_PROGRESS_LOW"
+msgstr ""
+
+msgid "LANGUAGE_TRANSLATION_PROGRESS_REALLY_LOW"
+msgstr ""
+
+msgid "LARGE_SULFUR_CHUNK"
+msgstr ""
+
+msgid "LAST_ORGANELLE_DELETE_OPTION_DISABLED_TOOLTIP"
+msgstr "Không thể xóa bào quan cuối cùng"
+
+msgid "LAUNCH0"
+msgstr ""
+
+msgid "LAUNCH1"
+msgstr ""
+
+msgid "LAUNCH2"
+msgstr ""
+
+msgid "LAUNCH3"
+msgstr ""
+
+msgid "LAUNCH4"
+msgstr ""
+
+msgid "LAUNCH5"
+msgstr ""
+
+msgid "LAUNCH6"
+msgstr ""
+
+msgid "LAUNCH7"
+msgstr ""
+
+msgid "LAUNCH8"
+msgstr ""
+
+msgid "LAUNCH9"
+msgstr ""
+
+msgid "LAUNCHA"
+msgstr ""
+
+msgid "LAUNCHB"
+msgstr ""
+
+msgid "LAUNCHC"
+msgstr ""
+
+msgid "LAUNCHD"
+msgstr ""
+
+msgid "LAUNCHE"
+msgstr ""
+
+msgid "LAUNCHF"
+msgstr ""
+
+msgid "LAUNCHMAIL"
+msgstr ""
+
+msgid "LAUNCHMEDIA"
+msgstr ""
+
+msgid "LAWK_ONLY"
+msgstr ""
+
+msgid "LAWK_ONLY_EXPLANATION"
+msgstr ""
+
+msgid "LAYOUT_TAB"
+msgstr ""
+
+msgid "LEAD_ARTIST"
+msgstr ""
+
+msgid "LEAD_ARTISTS"
+msgstr ""
+
+msgid "LEAD_DEVELOPERS"
+msgstr ""
+
+msgid "LEAD_GAME_DESIGNER"
+msgstr ""
+
+msgid "LEAD_GAME_DESIGNERS"
+msgstr ""
+
+msgid "LEAD_OUTREACH_PEOPLE"
+msgstr ""
+
+msgid "LEAD_OUTREACH_PERSON"
+msgstr ""
+
+msgid "LEAD_PROGRAMMER"
+msgstr ""
+
+msgid "LEAD_PROGRAMMERS"
+msgstr ""
+
+msgid "LEAD_PROJECT_MANAGER"
+msgstr ""
+
+msgid "LEAD_PROJECT_MANAGERS"
+msgstr ""
+
+msgid "LEAD_TESTER"
+msgstr ""
+
+msgid "LEAD_TESTERS"
+msgstr ""
+
+msgid "LEAD_THEORIST"
+msgstr ""
+
+msgid "LEAD_THEORISTS"
+msgstr ""
+
+msgid "LEFT_ARROW"
+msgstr ""
+
+msgid "LEFT_MOUSE"
+msgstr ""
+
+msgid "LICENSES"
+msgstr ""
+
+msgid "LICENSES_COVERING_THRIVE"
+msgstr ""
+
+msgid "LIFE_ORIGIN"
+msgstr ""
+
+msgid "LIFE_ORIGIN_EXPLANATION"
+msgstr ""
+
+msgid "LIFE_ORIGIN_PANSPERMIA"
+msgstr ""
+
+msgid "LIFE_ORIGIN_POND"
+msgstr ""
+
+msgid "LIFE_ORIGIN_TOOLTIP"
+msgstr "Một số tùy chọn có thể bị vô hiệu hoá nếu chỉ bật LAWK"
+
+msgid "LIFE_ORIGIN_VENTS"
+msgstr ""
+
+msgid "LIGHT"
+msgstr ""
+
+msgid "LIGHT_LEVEL_AVERAGE"
+msgstr ""
+
+msgid "LIGHT_LEVEL_CURRENT"
+msgstr ""
+
+msgid "LIGHT_LEVEL_DAY"
+msgstr ""
+
+msgid "LIGHT_LEVEL_LABEL_AT_NOON"
+msgstr ""
+
+msgid "LIGHT_LEVEL_NIGHT"
+msgstr ""
+
+msgid "LIGHT_MAX"
+msgstr ""
+
+msgid "LIMIT_EXTREME"
+msgstr ""
+
+msgid "LIMIT_GROWTH_RATE"
+msgstr ""
+
+msgid "LIMIT_GROWTH_RATE_EXPLANATION"
+msgstr ""
+
+msgid "LIMIT_HUGE"
+msgstr ""
+
+msgid "LIMIT_LARGE"
+msgstr ""
+
+msgid "LIMIT_NORMAL"
+msgstr ""
+
+msgid "LIMIT_SMALL"
+msgstr ""
+
+msgid "LIMIT_TINY"
+msgstr ""
+
+msgid "LIMIT_VERY_LARGE"
+msgstr ""
+
+msgid "LIMIT_VERY_SMALL"
+msgstr ""
+
+msgid "LINE_COLOUR"
+msgstr ""
+
+msgid "LINKS_TITLE"
+msgstr ""
+
+msgid "LIPASE"
+msgstr ""
+
+msgid "LIPASE_DESCRIPTION"
+msgstr ""
+
+msgid "LOAD"
+msgstr ""
+
+msgid "LOADING"
+msgstr ""
+
+msgid "LOADING_DOT_DOT_DOT"
+msgstr ""
+
+msgid "LOADING_GAME"
+msgstr ""
+
+msgid "LOADING_GRAPHICS_SHADERS"
+msgstr ""
+
+msgid "LOADING_MACROSCOPIC_EDITOR"
+msgstr ""
+
+msgid "LOADING_MICROBE_EDITOR"
+msgstr ""
+
+msgid "LOADING_MICROBE_STAGE"
+msgstr ""
+
+msgid "LOADING_MULTICELLULAR_EDITOR"
+msgstr ""
+
+msgid "LOADING_MULTICELLULAR_STAGE"
+msgstr ""
+
+msgid "LOADING_STAGE"
+msgstr ""
+
+msgid "LOADING_STAGE_ASSETS"
+msgstr ""
+
+msgid "LOAD_FINISHED"
+msgstr ""
+
+msgid "LOAD_GAME"
+msgstr "Tải trò chơi"
+
+msgid "LOAD_GAME_BUTTON_TOOLTIP"
+msgstr ""
+
+msgid "LOAD_INCOMPATIBLE_PROTOTYPE_WARNING"
+msgstr ""
+
+msgid "LOAD_INCOMPATIBLE_SAVE_PROMPT"
+msgstr ""
+
+msgid "LOAD_INCOMPATIBLE_SAVE_WARNING"
+msgstr ""
+
+msgid "LOAD_INVALID_SAVE_PROMPT"
+msgstr ""
+
+msgid "LOAD_INVALID_SAVE_WARNING"
+msgstr ""
+
+#, fuzzy
+msgid "LOAD_SAVE"
+msgstr "Tải trò chơi"
+
+msgid "LOCAL_INITIAL_LETTER"
+msgstr ""
+
+msgid "LOCK_DAY_NIGHT_CYCLE"
+msgstr ""
+
+msgid "LOOK_LEFT"
+msgstr ""
+
+msgid "LOOK_RIGHT"
+msgstr ""
+
+msgid "LOOK_SCREEN_DOWN_OR_3D_TOWARDS_UP"
+msgstr ""
+
+msgid "LOOK_SCREEN_UP_OR_3D_TOWARDS_DOWN"
+msgstr ""
+
+msgid "LOWER_SCALE_INCREASES_PERFORMANCE"
+msgstr ""
+
+msgid "LOWER_VALUE_MAKES_SHARPER_IMAGE"
+msgstr ""
+
+msgid "LOW_MENU_PERFORMANCE"
+msgstr ""
+
+msgid "LOW_MENU_PERFORMANCE_DESCRIPTION"
+msgstr ""
+"Tốc độ khung trung bình của bạn rất thấp. \n"
+"Nền menu 3D đang bật, có thể tiêu tốn nhiều tài nguyên hệ thống. Tắt tùy chọn này có thể tăng hiệu năng đáng kể.\n"
+"Bạn có muốn tắt ngay bây giờ không?"
+
+msgid "LOW_QUALITY_BACKGROUND_BLUR"
+msgstr ""
+
+msgid "LOW_QUALITY_BACKGROUND_BLUR_TOOLTIP"
+msgstr ""
+
+msgid "LUCIFERASE"
+msgstr ""
+
+msgid "LUCIFERASE_SYNTHESIS"
+msgstr ""
+
+msgid "LYSOSOME"
+msgstr ""
+
+msgid "LYSOSOME_DESCRIPTION"
+msgstr ""
+
+msgid "LYSOSOME_PROCESSES_DESCRIPTION"
+msgstr ""
+
+msgid "MACROLIDE_SYNTHESIS"
+msgstr ""
+
+msgid "MACROSCOPIC"
+msgstr ""
+
+msgid "MACROSCOPIC_CANNOT_CHANGE_MEMBRANE_TYPE"
+msgstr ""
+
+msgid "MACROSCOPIC_CONDITIONS_ALL_SUCCEEDED"
+msgstr ""
+
+msgid "MACROSCOPIC_CONDITIONS_INTRO"
+msgstr ""
+
+msgid "MACROSCOPIC_CONDITIONS_READY_TITLE"
+msgstr ""
+
+msgid "MACROSCOPIC_CONDITIONS_TITLE"
+msgstr ""
+
+msgid "MACROSCOPIC_CONDITION_AVERAGE_ADJACENCY"
+msgstr ""
+
+msgid "MACROSCOPIC_CONDITION_CELL_COUNT"
+msgstr ""
+
+msgid "MACROSCOPIC_CONDITION_CELL_TYPE_COUNT"
+msgstr ""
+
+#, fuzzy
+msgid "MACROSCOPIC_CONDITION_REPRODUCTION_METHOD"
+msgstr "(tốc độ mà loài AI đột biến)"
+
+#, fuzzy
+msgid "MACROSCOPIC_CONDITION_SPECIALIZATION"
+msgstr ""
+"Chào mừng trở lại Trình chỉnh sửa Vi sinh vật. Bạn sẽ quay lại đây mỗi khi sinh sản.\n"
+"\n"
+"Màn hình Báo cáo cung cấp cho bạn danh sách các thay đổi trong khu vực bạn đang chiếm giữ. Hãy thử khám phá các công cụ khác nhau mà bạn có để tìm hiểu thêm về các sự kiện trong thế giới của bạn!\n"
+"\n"
+"Sau khi xem xét những gì đã xảy ra, bạn có thể [b]thực hiện các thay đổi[/b] để thích nghi với loài của mình.\n"
+"\n"
+"Khi sẵn sàng, nhấn nút \"tiếp theo\" ở góc dưới bên phải để tiếp tục."
+
+msgid "MACROSCOPIC_EDITOR"
+msgstr ""
+
+msgid "MACROSCOPIC_STAGE"
+msgstr ""
+
+msgid "MAKE_CELL_THAT_EATS_RADIATION"
+msgstr ""
+
+msgid "MAKE_CELL_USE_CHEMOSYNTHESIS"
+msgstr ""
+
+msgid "MAKE_NO_CHANGES_IN_EDITOR"
+msgstr ""
+
+msgid "MANUALLY_SET_TIME"
+msgstr ""
+
+msgid "MAP"
+msgstr ""
+
+msgid "MARCH"
+msgstr ""
+
+msgid "MARINE_SNOW"
+msgstr ""
+
+msgid "MASS_BUDDING_CELL_COUNT"
+msgstr ""
+
+#, fuzzy
+msgid "MASS_BUDDING_MINIMUM_SIZE_EXPLANATION"
+msgstr "(tốc độ mà loài AI đột biến)"
+
+#, fuzzy
+msgid "MASS_BUDDING_REPRODUCTION_METHOD_EXPLANATION"
+msgstr "(tốc độ mà loài AI đột biến)"
+
+msgid "MASTER_VOLUME"
+msgstr ""
+
+msgid "MASTODON_TOOLTIP"
+msgstr ""
+
+msgid "MATE_SPAWNED_DUE_TO_CALLING_FOR_ONE"
+msgstr ""
+
+msgid "MAX_CACHE_SIZE_TOOLTIP"
+msgstr ""
+
+msgid "MAX_FPS"
+msgstr ""
+
+msgid "MAX_FPS_NO_LIMIT"
+msgstr ""
+
+msgid "MAX_SIZE_COLON"
+msgstr ""
+
+msgid "MAX_SPAWNED_ENTITIES"
+msgstr ""
+
+msgid "MAX_VISIBLE_DATASET_WARNING"
+msgstr ""
+
+msgid "MAY"
+msgstr ""
+
+msgid "MECHANICS_BUTTON"
+msgstr ""
+
+msgid "MEDIANEXT"
+msgstr ""
+
+msgid "MEDIAPLAY"
+msgstr ""
+
+msgid "MEDIAPREVIOUS"
+msgstr ""
+
+msgid "MEDIARECORD"
+msgstr ""
+
+msgid "MEDIASTOP"
+msgstr ""
+
+msgid "MEDIUM_SULFUR_CHUNK"
+msgstr ""
+
+msgid "MEGA_YEARS"
+msgstr ""
+
+msgid "MELANOSOME"
+msgstr ""
+
+msgid "MELANOSOME_DESCRIPTION"
+msgstr ""
+
+msgid "MELANOSOME_PROCESSES_DESCRIPTION"
+msgstr ""
+
+msgid "MEMBRANE"
+msgstr ""
+
+msgid "MEMBRANE_RIGIDITY"
+msgstr ""
+
+msgid "MEMBRANE_TYPES"
+msgstr ""
+
+msgid "MENU"
+msgstr ""
+
+msgid "MESOPELAGIC"
+msgstr ""
+
+msgid "METABOLOSOMES"
+msgstr ""
+
+msgid "METABOLOSOMES_DESCRIPTION"
+msgstr ""
+
+msgid "METABOLOSOMES_PROCESSES_DESCRIPTION"
+msgstr ""
+
+msgid "META_THREADS_TOOLTIP"
+msgstr ""
+
+msgid "METEOR_IMPACT_EVENT"
+msgstr ""
+
+msgid "METEOR_STRIKE_START_EVENT_LOG_PLURAL"
+msgstr ""
+
+msgid "METEOR_STRIKE_START_EVENT_LOG_SINGULAR"
+msgstr ""
+
+msgid "METRICS"
+msgstr ""
+
+msgid "METRICS_CONTENT"
+msgstr ""
+
+msgid "MIB_VALUE"
+msgstr ""
+
+msgid "MICHE"
+msgstr ""
+
+msgid "MICHES_FOR_PATCH"
+msgstr ""
+
+msgid "MICHE_AVOID_PREDATION_SELECTION_PRESSURE"
+msgstr ""
+
+msgid "MICHE_CHUNK_PRESSURE"
+msgstr ""
+
+msgid "MICHE_COMPOUND_CLOUD_PRESSURE"
+msgstr ""
+
+msgid "MICHE_COMPOUND_EFFICIENCY_PRESSURE"
+msgstr ""
+
+msgid "MICHE_DETAIL_TEXT"
+msgstr ""
+
+msgid "MICHE_ENDOSYMBIOSIS_SELECTION_PRESSURE"
+msgstr ""
+
+msgid "MICHE_ENVIRONMENTAL_COMPOUND_PRESSURE"
+msgstr ""
+
+msgid "MICHE_ENVIRONMENTAL_TOLERANCE"
+msgstr ""
+
+msgid "MICHE_MAINTAIN_COMPOUND_PRESSURE"
+msgstr ""
+
+msgid "MICHE_METABOLIC_STABILITY_PRESSURE"
+msgstr ""
+
+msgid "MICHE_NO_OP_PRESSURE"
+msgstr ""
+
+msgid "MICHE_PREDATION_EFFECTIVENESS_PRESSURE"
+msgstr ""
+
+msgid "MICHE_PREDATOR_ROOT_PRESSURE"
+msgstr ""
+
+msgid "MICHE_REPRODUCTION_COMPOUND_USAGE"
+msgstr ""
+
+msgid "MICHE_ROOT_PRESSURE"
+msgstr ""
+
+msgid "MICHE_TEMPERATURE_SESSILITY_PRESSURE"
+msgstr ""
+
+msgid "MICHE_TREE"
+msgstr ""
+
+msgid "MICROBE"
+msgstr ""
+
+msgid "MICROBES_COUNT"
+msgstr ""
+
+msgid "MICROBE_BENCHMARK"
+msgstr ""
+
+msgid "MICROBE_CAMERA_TILT_EFFECT"
+msgstr ""
+
+msgid "MICROBE_CURRENT_PARTICLES"
+msgstr ""
+
+msgid "MICROBE_EDITOR"
+msgstr ""
+
+msgid "MICROBE_ENZYME_STATISTICS"
+msgstr ""
+
+msgid "MICROBE_FREEBUILD_EDITOR"
+msgstr ""
+
+msgid "MICROBE_LOADING_TIP_1"
+msgstr ""
+
+msgid "MICROBE_LOADING_TIP_10"
+msgstr ""
+
+msgid "MICROBE_LOADING_TIP_11"
+msgstr ""
+
+msgid "MICROBE_LOADING_TIP_12"
+msgstr ""
+
+msgid "MICROBE_LOADING_TIP_13"
+msgstr ""
+
+msgid "MICROBE_LOADING_TIP_14"
+msgstr ""
+
+msgid "MICROBE_LOADING_TIP_15"
+msgstr ""
+
+msgid "MICROBE_LOADING_TIP_16"
+msgstr ""
+
+msgid "MICROBE_LOADING_TIP_17"
+msgstr ""
+
+msgid "MICROBE_LOADING_TIP_18"
+msgstr ""
+
+msgid "MICROBE_LOADING_TIP_19"
+msgstr ""
+
+msgid "MICROBE_LOADING_TIP_2"
+msgstr ""
+
+msgid "MICROBE_LOADING_TIP_20"
+msgstr ""
+
+msgid "MICROBE_LOADING_TIP_21"
+msgstr ""
+
+msgid "MICROBE_LOADING_TIP_22"
+msgstr ""
+
+#, fuzzy
+msgid "MICROBE_LOADING_TIP_23"
+msgstr "Tất cả các hướng dẫn sẽ được hiển thị lại. Khi tùy chọn này tắt, chỉ những hướng dẫn chưa từng xuất hiện mới được hiển thị. Việc tắt tùy chọn này vẫn an toàn ngay cả khi bạn chơi lần đầu."
+
+msgid "MICROBE_LOADING_TIP_3"
+msgstr ""
+
+msgid "MICROBE_LOADING_TIP_4"
+msgstr ""
+
+msgid "MICROBE_LOADING_TIP_5"
+msgstr ""
+
+msgid "MICROBE_LOADING_TIP_6"
+msgstr ""
+
+msgid "MICROBE_LOADING_TIP_7"
+msgstr ""
+
+msgid "MICROBE_LOADING_TIP_8"
+msgstr ""
+
+msgid "MICROBE_LOADING_TIP_9"
+msgstr ""
+
+msgid "MICROBE_MEMBRANE_PERCENTAGE_STATISTICS"
+msgstr ""
+
+msgid "MICROBE_MEMBRANE_STATISTICS"
+msgstr ""
+
+msgid "MICROBE_ORGANELLE_STATISTICS"
+msgstr ""
+
+msgid "MICROBE_ORGANELLE_UPGRADES_STATISTICS"
+msgstr ""
+
+msgid "MICROBE_RIPPLE_EFFECT"
+msgstr ""
+
+msgid "MICROBE_SPECIES_DETAIL_TEXT"
+msgstr ""
+
+msgid "MICROBE_STAGE"
+msgstr ""
+
+msgid "MICROBE_STAGE_BECOME_MULTICELLULAR_TEXT"
+msgstr ""
+
+#, fuzzy
+msgid "MICROBE_STAGE_COLLECT_SEARCH_TEXT"
+msgstr ""
+"Để điều khiển tế bào, dùng các phím hiển thị gần tế bào (giữa màn hình) để di chuyển và chuột để điều chỉnh hướng.\n"
+"\n"
+"[b]Bạn có thể đổi chế độ di chuyển trong mục cài đặt.[/b]\n"
+"\n"
+"Hãy thử mọi phím trong vài giây để tiếp tục."
+
+msgid "MICROBE_STAGE_COLLECT_TEXT"
+msgstr ""
+
+msgid "MICROBE_STAGE_CONTROL_TEXT"
+msgstr ""
+"Để điều khiển tế bào, dùng các phím hiển thị gần tế bào (giữa màn hình) để di chuyển và chuột để điều chỉnh hướng.\n"
+"\n"
+"[b]Bạn có thể đổi chế độ di chuyển trong mục cài đặt.[/b]\n"
+"\n"
+"Hãy thử mọi phím trong vài giây để tiếp tục."
+
+msgid "MICROBE_STAGE_CONTROL_TEXT_CONTROLLER"
+msgstr ""
+
+msgid "MICROBE_STAGE_HEALTH_TEXT"
+msgstr ""
+
+msgid "MICROBE_STAGE_INITIAL"
+msgstr ""
+
+msgid "MICROBE_STAGE_INITIAL_PANSPERMIA"
+msgstr ""
+
+msgid "MICROBE_STAGE_INITIAL_POND"
+msgstr ""
+
+msgid "MICROBE_STAGE_ORGANELLE_DIVISION"
+msgstr ""
+
+msgid "MICROBIAL_MASSACRE"
+msgstr ""
+
+msgid "MICROSCOPIC_BIRDS_AND_BEES"
+msgstr ""
+
+#, fuzzy
+msgid "MICROSCOPIC_BIRDS_AND_BEES_DESCRIPTION"
+msgstr "Màng này có tường ngăn, giúp bảo vệ tốt hơn trước sát thương chung và đặc biệt là sát thương vật lý. Nó cũng tiêu tốn ít năng lượng hơn để duy trì hình dạng, nhưng không thể hấp thụ tài nguyên nhanh và di chuyển chậm hơn. [b]Cellulase có thể tiêu hoại tường này[/b] khiến nó dễ bị nuốt chửng bởi kẻ săn mồi."
+
+msgid "MICRO_BORG"
+msgstr ""
+
+msgid "MIDDLE_MOUSE"
+msgstr ""
+
+msgid "MIGRATION_FAILED_TO_ADD"
+msgstr ""
+
+msgid "MIGRATION_MANAGER"
+msgstr ""
+
+msgid "MIGRATION_STATUS_DESTINATION_NOT_SELECTED"
+msgstr ""
+
+msgid "MIGRATION_STATUS_TEXT"
+msgstr ""
+
+msgid "MIGRATION_STEP_DESTINATION_EXPLANATION"
+msgstr ""
+
+msgid "MIGRATION_STEP_ONLY_ONE_ALLOWED"
+msgstr ""
+
+msgid "MIGRATION_STEP_POPULATION_EXPLANATION"
+msgstr ""
+
+msgid "MIGRATION_STEP_SOURCE_EXPLANATION"
+msgstr ""
+
+msgid "MIGRATION_TOOLTIP"
+msgstr ""
+
+msgid "MILLION_ABBREVIATION"
+msgstr ""
+
+msgid "MINIMUM_AMOUNT_TO_FIND"
+msgstr ""
+
+msgid "MINIMUM_VERSION"
+msgstr ""
+
+#, fuzzy
+msgid "MINUS_FROM_SPECIALIZATION_VALUE"
+msgstr ""
+"Chuyên hoá một tế bào để sử dụng ít loại bào tử hơn sẽ tăng hiệu quả của tất cả các bào tử trong tế bào đó.  \n"
+"Hiệu lực hiện tại là {0}% (cường độ tối đa tăng theo kích thước tế bào cho tới {3} ô lục giác)  \n"
+"Hiệu lực hiện tại được cấp vì có {1} ô {2}.  \n"
+"Hiệu lực tăng khi đặt nhiều bào tử của loại phổ biến nhất và loại bỏ các bào tử loại khác."
+
+#, fuzzy
+msgid "MINUS_FROM_SPECIALIZATION_VALUE_INDENTED"
+msgstr ""
+"Chuyên hoá một tế bào để sử dụng ít loại bào tử hơn sẽ tăng hiệu quả của tất cả các bào tử trong tế bào đó.  \n"
+"Hiệu lực hiện tại là {0}% (cường độ tối đa tăng theo kích thước tế bào cho tới {3} ô lục giác)  \n"
+"Hiệu lực hiện tại được cấp vì có {1} ô {2}.  \n"
+"Hiệu lực tăng khi đặt nhiều bào tử của loại phổ biến nhất và loại bỏ các bào tử loại khác."
+
+msgid "MIN_VISIBLE_DATASET_WARNING"
+msgstr ""
+
+msgid "MISC"
+msgstr ""
+
+msgid "MISCELLANEOUS"
+msgstr ""
+
+msgid "MISCELLANEOUS_3D_STAGE"
+msgstr ""
+
+msgid "MISC_FUN"
+msgstr ""
+
+msgid "MISSING_DESCRIPTION"
+msgstr ""
+
+msgid "MISSING_OR_INVALID_REQUIRED_FIELD"
+msgstr ""
+
+msgid "MISSING_TITLE"
+msgstr ""
+
+msgid "MITOCHONDRION"
+msgstr ""
+
+msgid "MITOCHONDRION_DESCRIPTION"
+msgstr ""
+
+msgid "MITOCHONDRION_PROCESSES_DESCRIPTION"
+msgstr ""
+
+msgid "MIXED_DOT_DOT_DOT"
+msgstr ""
+
+msgid "MODDING_INSTRUCTIONS_ON"
+msgstr ""
+
+msgid "MODELS"
+msgstr ""
+
+msgid "MODE_CAN_BE_CHANGED_IN_OPTIONS"
+msgstr "Chế độ di chuyển 2D có thể thay đổi trong menu tùy chọn bất cứ lúc nào."
+
+msgid "MODIFY"
+msgstr ""
+
+msgid "MODIFY_ORGANELLE"
+msgstr ""
+
+msgid "MODIFY_TYPE"
+msgstr ""
+
+msgid "MODS"
+msgstr ""
+
+msgid "MODS_ARE_ENABLED"
+msgstr ""
+
+msgid "MODS_INSTALLED_BUT_NOT_ENABLED"
+msgstr ""
+
+msgid "MOD_ASSEMBLY"
+msgstr ""
+
+msgid "MOD_ASSEMBLY_CLASS"
+msgstr ""
+
+msgid "MOD_ASSEMBLY_CLASS_CREATION_FAILED"
+msgstr ""
+
+msgid "MOD_ASSEMBLY_CLASS_NOT_FOUND"
+msgstr ""
+
+msgid "MOD_ASSEMBLY_CLASS_TOOLTIP"
+msgstr ""
+
+msgid "MOD_ASSEMBLY_INIT_CALL_FAILED"
+msgstr ""
+
+msgid "MOD_ASSEMBLY_LOAD_CALL_FAILED_EXCEPTION"
+msgstr ""
+
+msgid "MOD_ASSEMBLY_LOAD_EXCEPTION"
+msgstr ""
+
+msgid "MOD_ASSEMBLY_TOOLTIP"
+msgstr ""
+
+msgid "MOD_ASSEMBLY_UNLOAD_CALL_FAILED"
+msgstr ""
+
+msgid "MOD_ASSEMBLY_UNLOAD_CALL_FAILED_EXCEPTION"
+msgstr ""
+
+msgid "MOD_AUTHOR"
+msgstr ""
+
+msgid "MOD_AUTHOR_TOOLTIP"
+msgstr ""
+
+msgid "MOD_CONTAINS_CODE_TITLE"
+msgstr ""
+
+msgid "MOD_CONTAINS_CODE_WARNING"
+msgstr ""
+
+msgid "MOD_CREATION_FAILED"
+msgstr ""
+
+msgid "MOD_DESCRIPTION"
+msgstr ""
+
+msgid "MOD_DESCRIPTION_TOOLTIP"
+msgstr ""
+
+msgid "MOD_EXTENDED_DESCRIPTION"
+msgstr ""
+
+msgid "MOD_EXTENDED_DESCRIPTION_TOOLTIP"
+msgstr ""
+
+msgid "MOD_FILE_NAME_CASE_MISMATCH"
+msgstr ""
+
+msgid "MOD_HARMONY_LOAD_FAILED_EXCEPTION"
+msgstr ""
+
+msgid "MOD_HARMONY_UNLOAD_FAILED_EXCEPTION"
+msgstr ""
+
+msgid "MOD_HAS_NO_LOADABLE_RESOURCES"
+msgstr ""
+
+msgid "MOD_ICON_FILE"
+msgstr ""
+
+msgid "MOD_ICON_FILE_TOOLTIP"
+msgstr ""
+
+msgid "MOD_INCOMPATIBLE_WITH_THRIVE_VERSION"
+msgstr ""
+
+msgid "MOD_INFO_URL"
+msgstr ""
+
+msgid "MOD_INFO_URL_TOOLTIP"
+msgstr ""
+
+msgid "MOD_INTERNAL_NAME"
+msgstr ""
+
+msgid "MOD_INTERNAL_NAME_TOOLTIP"
+msgstr ""
+
+msgid "MOD_LICENSE"
+msgstr ""
+
+msgid "MOD_LICENSE_TOOLTIP"
+msgstr ""
+
+msgid "MOD_LOAD_ERRORS"
+msgstr ""
+
+msgid "MOD_LOAD_ERRORS_OCCURRED"
+msgstr ""
+
+msgid "MOD_LOAD_OR_UNLOAD_ERRORS_OCCURRED"
+msgstr ""
+
+msgid "MOD_LOAD_UNLOAD_CAVEATS"
+msgstr ""
+
+msgid "MOD_LOAD_UNLOAD_RESTART"
+msgstr ""
+
+msgid "MOD_MAXIMUM_THRIVE"
+msgstr ""
+
+msgid "MOD_MAXIMUM_THRIVE_TOOLTIP"
+msgstr ""
+
+msgid "MOD_MINIMUM_THRIVE"
+msgstr ""
+
+msgid "MOD_MINIMUM_THRIVE_TOOLTIP"
+msgstr ""
+
+msgid "MOD_NAME"
+msgstr ""
+
+msgid "MOD_NAME_TOOLTIP"
+msgstr ""
+
+msgid "MOD_PCK_NAME"
+msgstr ""
+
+msgid "MOD_PCK_NAME_TOOLTIP"
+msgstr ""
+
+msgid "MOD_RECOMMENDED_THRIVE"
+msgstr ""
+
+msgid "MOD_RECOMMENDED_THRIVE_TOOLTIP"
+msgstr ""
+
+msgid "MOD_TO_UPLOAD"
+msgstr ""
+
+msgid "MOD_UPLOADER"
+msgstr ""
+
+msgid "MOD_VERSION"
+msgstr ""
+
+msgid "MOD_VERSION_TOOLTIP"
+msgstr ""
+
+msgid "MONITOR_AUTO"
+msgstr ""
+
+msgid "MONITOR_IDENTIFIER"
+msgstr ""
+
+msgid "MORE_INFO"
+msgstr ""
+
+msgid "MORE_INFO_PROMPT"
+msgstr ""
+
+msgid "MOUSE_EDGE_PANNING_OPTION"
+msgstr "Góc nhìn chiến lược khi con trỏ ở cạnh màn hình"
+
+msgid "MOUSE_LOOK_SENSITIVITY"
+msgstr ""
+
+msgid "MOUSE_SENSITIVITY_WINDOW_SIZE_ADJUSTMENT"
+msgstr ""
+
+msgid "MOVE"
+msgstr ""
+
+msgid "MOVEMENT"
+msgstr ""
+
+msgid "MOVE_ATTEMPTS_PER_SPECIES"
+msgstr ""
+
+msgid "MOVE_BACKWARDS"
+msgstr ""
+
+msgid "MOVE_DOWN_OR_CROUCH"
+msgstr ""
+
+msgid "MOVE_FORWARD"
+msgstr ""
+
+msgid "MOVE_ITEM_DOWN"
+msgstr ""
+
+msgid "MOVE_ITEM_UP"
+msgstr ""
+
+msgid "MOVE_LEFT"
+msgstr ""
+
+msgid "MOVE_ORGANELLE"
+msgstr ""
+
+msgid "MOVE_RIGHT"
+msgstr ""
+
+msgid "MOVE_TO_ANY_PATCH"
+msgstr ""
+
+msgid "MOVE_TO_LAND"
+msgstr ""
+
+#, fuzzy
+msgid "MOVE_TO_MACROSCOPIC_TOOLTIP"
+msgstr "Trở thành Vĩ mô ({0}/{1})"
+
+#, fuzzy
+msgid "MOVE_TO_MACROSCOPIC_TOOLTIP_MISSING_REQUIREMENTS"
+msgstr "Trở thành Vĩ mô ({0}/{1})"
+
+msgid "MOVE_TO_MULTICELLULAR_STAGE_TOOLTIP"
+msgstr ""
+
+msgid "MOVE_TO_THIS_PATCH"
+msgstr ""
+
+msgid "MOVE_UP_OR_JUMP"
+msgstr ""
+
+msgid "MOVING_TO_AWAKENING_PROTOTYPE"
+msgstr ""
+
+msgid "MOVING_TO_AWAKENING_PROTOTYPE_TITLE"
+msgstr ""
+
+msgid "MOVING_TO_LAND_PROTOTYPE"
+msgstr ""
+
+msgid "MOVING_TO_LAND_PROTOTYPE_TITLE"
+msgstr ""
+
+msgid "MOVING_TO_SOCIETY_STAGE"
+msgstr ""
+
+msgid "MP_COST"
+msgstr ""
+
+msgid "MUCILAGE"
+msgstr ""
+
+msgid "MUCILAGE_SYNTHESIS"
+msgstr ""
+
+msgid "MUCOCYST_ACTION_TOOLTIP"
+msgstr ""
+
+msgid "MULTICELLULAR"
+msgstr ""
+
+msgid "MULTICELLULAR_EDITOR"
+msgstr ""
+
+msgid "MULTICELLULAR_FREEBUILD_EDITOR"
+msgstr ""
+
+msgid "MULTICELLULAR_LOADING_TIP_1"
+msgstr ""
+
+#, fuzzy
+msgid "MULTICELLULAR_LOADING_TIP_2"
+msgstr "Tất cả các hướng dẫn sẽ được hiển thị lại. Khi tùy chọn này tắt, chỉ những hướng dẫn chưa từng xuất hiện mới được hiển thị. Việc tắt tùy chọn này vẫn an toàn ngay cả khi bạn chơi lần đầu."
+
+#, fuzzy
+msgid "MULTICELLULAR_LOADING_TIP_3"
+msgstr "Tất cả các hướng dẫn sẽ được hiển thị lại. Khi tùy chọn này tắt, chỉ những hướng dẫn chưa từng xuất hiện mới được hiển thị. Việc tắt tùy chọn này vẫn an toàn ngay cả khi bạn chơi lần đầu."
+
+#, fuzzy
+msgid "MULTICELLULAR_LOADING_TIP_4"
+msgstr "Tất cả các hướng dẫn sẽ được hiển thị lại. Khi tùy chọn này tắt, chỉ những hướng dẫn chưa từng xuất hiện mới được hiển thị. Việc tắt tùy chọn này vẫn an toàn ngay cả khi bạn chơi lần đầu."
+
+#, fuzzy
+msgid "MULTICELLULAR_LOADING_TIP_5"
+msgstr "Tất cả các hướng dẫn sẽ được hiển thị lại. Khi tùy chọn này tắt, chỉ những hướng dẫn chưa từng xuất hiện mới được hiển thị. Việc tắt tùy chọn này vẫn an toàn ngay cả khi bạn chơi lần đầu."
+
+#, fuzzy
+msgid "MULTICELLULAR_LOADING_TIP_6"
+msgstr "Tất cả các hướng dẫn sẽ được hiển thị lại. Khi tùy chọn này tắt, chỉ những hướng dẫn chưa từng xuất hiện mới được hiển thị. Việc tắt tùy chọn này vẫn an toàn ngay cả khi bạn chơi lần đầu."
+
+#, fuzzy
+msgid "MULTICELLULAR_LOADING_TIP_7"
+msgstr "Tất cả các hướng dẫn sẽ được hiển thị lại. Khi tùy chọn này tắt, chỉ những hướng dẫn chưa từng xuất hiện mới được hiển thị. Việc tắt tùy chọn này vẫn an toàn ngay cả khi bạn chơi lần đầu."
+
+#, fuzzy
+msgid "MULTICELLULAR_PROCESS_PANEL_EXPLANATION"
+msgstr "Tất cả các hướng dẫn sẽ được hiển thị lại. Khi tùy chọn này tắt, chỉ những hướng dẫn chưa từng xuất hiện mới được hiển thị. Việc tắt tùy chọn này vẫn an toàn ngay cả khi bạn chơi lần đầu."
+
+#, fuzzy
+msgid "MULTICELLULAR_SPECIES_DETAIL_TEXT"
+msgstr "Tất cả các hướng dẫn sẽ được hiển thị lại. Khi tùy chọn này tắt, chỉ những hướng dẫn chưa từng xuất hiện mới được hiển thị. Việc tắt tùy chọn này vẫn an toàn ngay cả khi bạn chơi lần đầu."
+
+msgid "MULTICELLULAR_STAGE"
+msgstr ""
+
+msgid "MULTIPLE_CELLS"
+msgstr ""
+
+msgid "MULTIPLE_METABALLS"
+msgstr ""
+
+msgid "MULTIPLE_ORGANELLES"
+msgstr ""
+
+msgid "MULTISAMPLE_ANTI_ALIASING"
+msgstr ""
+
+msgid "MULTITHREADED_SIMULATION_ENABLED"
+msgstr ""
+
+msgid "MULTITHREADED_SIMULATION_EXPLANATION"
+msgstr ""
+
+msgid "MUSEUM_WELCOME_TEXT"
+msgstr ""
+
+msgid "MUSIC"
+msgstr ""
+
+msgid "MUSIC_VOLUME"
+msgstr ""
+
+msgid "MUTATIONS_PER_SPECIES"
+msgstr ""
+
+msgid "MUTATION_COST_MULTIPLIER"
+msgstr ""
+
+msgid "MUTATION_COST_MULTIPLIER_EXPLANATION"
+msgstr ""
+
+msgid "MUTATION_POINTS"
+msgstr ""
+
+msgid "MUTE"
+msgstr ""
+
+msgid "NAME"
+msgstr ""
+
+msgid "NAME_LABEL_CITY"
+msgstr ""
+
+msgid "NAME_LABEL_FLEET"
+msgstr ""
+
+msgid "NAME_LABEL_STRUCTURE_UNFINISHED"
+msgstr ""
+
+msgid "NATIVE_THREAD_ADVICE_TOOLTIP"
+msgstr ""
+
+msgid "NEGATIVE_ATP_BALANCE"
+msgstr ""
+
+msgid "NEGATIVE_ATP_BALANCE_TEXT"
+msgstr ""
+
+msgid "NEW"
+msgstr ""
+
+msgid "NEWER"
+msgstr ""
+
+msgid "NEWER_VERSION_LOADING_WARNING"
+msgstr ""
+
+msgid "NEWS"
+msgstr ""
+
+msgid "NEW_GAME"
+msgstr "Trò chơi mới"
+
+msgid "NEW_GAME_BUTTON_TOOLTIP"
+msgstr "Bắt đầu trò chơi mới"
+
+msgid "NEW_GAME_SETTINGS_PERFORMANCE_OPTIONS_INFO"
+msgstr "Lưu ý: bạn có thể thay đổi các tùy chọn hiệu năng bất kỳ lúc nào trong [color=#3796e1][url=thrive://GUI/OptionsMenu/Performance]menu tùy chọn[/url][/color] để cải thiện hiệu suất trò chơi"
+
+msgid "NEW_MOD_DEFAULT_DESCRIPTION"
+msgstr "Mod tuyệt vời của tôi"
+
+msgid "NEW_NAME"
+msgstr "Tên Mới"
+
+msgid "NEW_NAME_COLON"
+msgstr "Tên mới:"
+
+msgid "NEXT_CAPITAL"
+msgstr "TIẾP"
+
+msgid "NEXT_EDITOR_TAB"
+msgstr "Chuyển tới tab biên tập tiếp theo"
+
+msgid "NITROGEN"
+msgstr "Nitơ"
+
+msgid "NITROGENASE"
+msgstr "Nitrogenase"
+
+msgid "NITROGENASE_DESCRIPTION"
+msgstr "Nitrogenase là một protein có khả năng sử dụng khí [thrive:compound type=\"nitrogen\"][/thrive:compound] và năng lượng tế bào dưới dạng [thrive:compound type=\"atp\"][/thrive:compound] để tạo ra [thrive:compound type=\"ammonia\"][/thrive:compound], một dưỡng chất quan trọng cho sự phát triển của tế bào. Đây là quá trình được gọi là [b]cố định nitơ kỵ khí[/b]. Vì nitrogenase được treo trực tiếp trong bào tương, chất lỏng xung quanh thực hiện một số [b]gllycolysis[/b]."
+
+msgid "NITROGENASE_PROCESSES_DESCRIPTION"
+msgstr "Biến đổi [thrive:compound type=\"atp\"][/thrive:compound] thành [thrive:compound type=\"ammonia\"][/thrive:compound]. Tốc độ tăng lên theo nồng độ của [thrive:compound type=\"nitrogen\"][/thrive:compound]."
+
+#, fuzzy
+msgid "NITROGEN_FIXATION"
+msgstr "Cố định đạm hiếu khí"
+
+msgid "NITROPLAST"
+msgstr "Nitroplast"
+
+msgid "NITROPLAST_DESCRIPTION"
+msgstr "Nitroplast là một bào tử liên quan tới màng, có thể sử dụng khí [thrive:compound type=\"nitrogen\"][/thrive:compound] và [thrive:compound type=\"atp\"][/thrive:compound] để tạo ra [thrive:compound type=\"ammonia\"][/thrive:compound], một chất dinh dưỡng thiết yếu cho sự phát triển của tế bào. Đây là quá trình được gọi là [b]cố định nitrogen[/b]."
+
+msgid "NITROPLAST_PROCESSES_DESCRIPTION"
+msgstr "Chuyển đổi [thrive:compound type=\"atp\"][/thrive:compound] thành [thrive:compound type=\"ammonia\"][/thrive:compound]. Tốc độ tỷ lệ với nồng độ của [thrive:compound type=\"nitrogen\"][/thrive:compound]."
+
+msgid "NONE"
+msgstr "Không có"
+
+msgid "NORMAL"
+msgstr "Bình thường"
+
+msgid "NORMAL_MEMBRANE_DESCRIPTION"
+msgstr "Màng cơ bản nhất, ít bảo vệ trước tổn thương và cần nhiều năng lượng để không biến dạng. Ưu điểm: giúp tế bào di chuyển và hấp thu chất dinh dưỡng nhanh chóng."
+
+msgid "NOTHING_HERE"
+msgstr "Không có gì ở đây"
+
+msgid "NOTHING_TO_INTERACT_WITH"
+msgstr "Không có gì để tương tác"
+
+msgid "NOTICE_BINDING_OUT_OF_ATP"
+msgstr "Thoát chế độ gán phím do hết ATP"
+
+msgid "NOTICE_DAMAGED_BY_NO_ATP"
+msgstr ""
+
+msgid "NOTICE_ENGULFING_OUT_OF_ATP"
+msgstr ""
+
+msgid "NOTICE_ENGULF_DAMAGE_FROM_TOXIN"
+msgstr ""
+
+msgid "NOTICE_ENGULF_MISSING_ENZYME"
+msgstr ""
+
+msgid "NOTICE_ENGULF_SIZE_TOO_SMALL"
+msgstr ""
+
+msgid "NOTICE_ENGULF_STORAGE_FULL"
+msgstr ""
+
+msgid "NOTICE_HIT_BY_ATP_TOXIN"
+msgstr ""
+
+msgid "NOTICE_HIT_BY_BASE_MOVEMENT_TOXIN"
+msgstr ""
+
+msgid "NOTICE_HYDROGEN_SULFIDE_DAMAGE"
+msgstr ""
+
+msgid "NOTICE_NOT_ENOUGH_MUCILAGE"
+msgstr ""
+
+msgid "NOTICE_RADIATION_DAMAGE"
+msgstr ""
+
+msgid "NOTICE_READY_TO_EDIT"
+msgstr ""
+
+msgid "NOTICE_READY_TO_SHOOT_GAMETE"
+msgstr ""
+
+msgid "NOT_ADAPTED_TO_CURRENT_PATCH"
+msgstr ""
+
+msgid "NOT_ENOUGH_MUTATION_POINTS"
+msgstr ""
+
+msgid "NOT_STARTED_DOT"
+msgstr ""
+
+msgid "NOVEMBER"
+msgstr ""
+
+msgid "NO_AI"
+msgstr ""
+
+msgid "NO_COMPATIBLE_MODS_TO_ENABLE"
+msgstr ""
+
+msgid "NO_DATA_TO_SHOW"
+msgstr ""
+
+msgid "NO_EVENTS_RECORDED"
+msgstr ""
+
+msgid "NO_FOSSIL_DIRECTORY"
+msgstr ""
+
+#, fuzzy
+msgid "NO_GAMETE_CELL_TYPE_SET"
+msgstr "Tên Loại Tế Bào"
+
+#, fuzzy
+msgid "NO_GAMETE_CELL_TYPE_SET_TITLE"
+msgstr "Không thể xóa Loại Ô đã dùng"
+
+msgid "NO_LONGER_ELIGIBLE_FOR_ACHIEVEMENTS"
+msgstr ""
+
+msgid "NO_MODS_ENABLED"
+msgstr ""
+
+msgid "NO_ORGANELLE_PROCESSES"
+msgstr ""
+
+msgid "NO_SAVEGAMES_FOUND"
+msgstr ""
+
+msgid "NO_SAVE_DIRECTORY"
+msgstr ""
+
+msgid "NO_SCREENSHOT_DIRECTORY"
+msgstr ""
+
+msgid "NO_SELECTED_MOD"
+msgstr ""
+
+#, fuzzy
+msgid "NO_SPORE_CELL_TYPE_SET"
+msgstr "Tên Loại Tế Bào"
+
+#, fuzzy
+msgid "NO_SPORE_CELL_TYPE_SET_TITLE"
+msgstr "Không thể xóa Loại Ô đã dùng"
+
+msgid "NO_SUGGESTION"
+msgstr ""
+
+msgid "NO_UNBLOCKED_POSITION_FOUND_FOR_MATE_SPAWNED_ANYWAY"
+msgstr ""
+
+msgid "NUCLEUS"
+msgstr ""
+
+msgid "NUCLEUS_DELETE_OPTION_DISABLED_TOOLTIP"
+msgstr ""
+"Không thể xóa hạt nhân vì đây là tiến hóa không đảo ngược.\n"
+"Tuy nhiên nếu được đặt trong phiên hiện tại, vẫn cho phép hoàn tác hoặc làm lại."
+
+msgid "NUCLEUS_DESCRIPTION"
+msgstr ""
+
+msgid "NUCLEUS_SMALL_DESCRIPTION"
+msgstr ""
+
+msgid "NUMLOCK"
+msgstr ""
+
+msgid "NUTRIENT_COST_TOOLTIP"
+msgstr ""
+
+msgid "N_A"
+msgstr ""
+
+msgid "N_A_MP"
+msgstr ""
+
+msgid "N_TIMES"
+msgstr ""
+
+msgid "OCTOBER"
+msgstr ""
+
+msgid "OFF"
+msgstr ""
+
+msgid "OFFICIAL_WEBSITE"
+msgstr ""
+
+msgid "OFFICIAL_WEBSITE_BUTTON_TOOLTIP"
+msgstr ""
+
+msgid "OK"
+msgstr ""
+
+msgid "OLDER"
+msgstr ""
+
+msgid "OLDER_VERSION_LOADING_WARNING"
+msgstr ""
+
+msgid "OPENGL_MODE_WARNING"
+msgstr ""
+
+msgid "OPENGL_MODE_WARNING_EXPLANATION"
+msgstr ""
+
+msgid "OPEN_EVOLUTIONARY_TREE"
+msgstr ""
+
+msgid "OPEN_FOLDER"
+msgstr ""
+
+msgid "OPEN_FOSSIL_FOLDER"
+msgstr ""
+
+msgid "OPEN_FOSSIL_IN_FREEBUILD_WARNING"
+msgstr ""
+
+msgid "OPEN_GOD_TOOLS"
+msgstr ""
+
+msgid "OPEN_HELP_SCREEN"
+msgstr ""
+
+msgid "OPEN_IN_FREEBUILD"
+msgstr ""
+
+msgid "OPEN_LOGS_FOLDER"
+msgstr ""
+
+msgid "OPEN_MOD_URL"
+msgstr ""
+
+msgid "OPEN_ORGANELLES_PAGE"
+msgstr ""
+
+msgid "OPEN_ORGANELLE_MENU"
+msgstr ""
+
+msgid "OPEN_RESEARCH_SCREEN"
+msgstr ""
+
+msgid "OPEN_SAVE_DIRECTORY"
+msgstr ""
+
+msgid "OPEN_SCIENCE_MENU"
+msgstr ""
+
+msgid "OPEN_SCREENSHOT_FOLDER"
+msgstr ""
+
+msgid "OPEN_THE_MENU"
+msgstr ""
+
+msgid "OPEN_TRANSLATION_SITE"
+msgstr ""
+
+msgid "OPERATION_PAUSED_DOT"
+msgstr ""
+
+msgid "OPPORTUNISM_EXPLANATION"
+msgstr ""
+
+msgid "OPPORTUNISTIC"
+msgstr ""
+
+msgid "OPTIONS"
+msgstr "Tùy chọn"
+
+msgid "OPTIONS_BUTTON_TOOLTIP"
+msgstr "Thay đổi cài đặt"
+
+msgid "OPTION_USED_FOR_PLAYER"
+msgstr ""
+
+msgid "ORGANELLES"
+msgstr ""
+
+msgid "ORGANELLES_BUTTON"
+msgstr ""
+
+msgid "ORGANELLES_WILL_BE_UNLOCKED_NEXT_GENERATION"
+msgstr ""
+
+msgid "ORGANELLE_AXON"
+msgstr ""
+
+msgid "ORGANELLE_AXON_DESCRIPTION"
+msgstr ""
+
+#, fuzzy
+msgid "ORGANELLE_AXON_PROCESSES_DESCRIPTION"
+msgstr "Bộ cảm biến hoá học cho phép phát hiện các hợp chất và tế bào cụ thể từ xa hơn. Sửa đổi sau khi đặt để chọn loại hợp chất hoặc loài và màu đường dẫn."
+
+msgid "ORGANELLE_CATEGORY_MACROSCOPIC"
+msgstr ""
+
+msgid "ORGANELLE_CATEGORY_MULTICELLULAR"
+msgstr ""
+
+msgid "ORGANELLE_GROWTH_ORDER_EXPLANATION"
+msgstr ""
+
+msgid "ORGANELLE_MYOFIBRIL"
+msgstr ""
+
+msgid "ORGANELLE_MYOFIBRIL_DESCRIPTION"
+msgstr ""
+
+msgid "ORGANELLE_PILUS"
+msgstr ""
+
+msgid "ORGANELLE_PILUS_DESCRIPTION"
+msgstr ""
+
+msgid "ORGANELLE_PILUS_PROCESSES_DESCRIPTION"
+msgstr ""
+
+msgid "ORGANELLE_PLURAL"
+msgstr ""
+
+msgid "ORGANELLE_SINGULAR"
+msgstr ""
+
+msgid "ORGANELLE_SUGGESTION_COLON"
+msgstr ""
+
+msgid "ORGANELLE_SUGGESTION_TOOLTIP"
+msgstr ""
+
+msgid "ORGANELLE_UNLOCKS_ENABLED"
+msgstr ""
+
+msgid "ORGANELLE_UNLOCKS_ENABLED_EXPLANATION"
+msgstr ""
+
+#, fuzzy
+msgid "ORGANISM_SIZE_PENALTY_TOOLTIP"
+msgstr "Giá trị dùng để tạo thế giới, phải là số nguyên dương"
+
+msgid "ORGANISM_STATISTICS"
+msgstr ""
+
+msgid "ORGANISM_STATISTICS_MICROBE"
+msgstr ""
+
+msgid "OR_UNLOCK_CONDITION"
+msgstr ""
+
+msgid "OSMOREGULATION"
+msgstr ""
+
+msgid "OSMOREGULATION_COST"
+msgstr ""
+
+msgid "OTHER_COMPOUNDS"
+msgstr ""
+
+msgid "OUR_WIKI"
+msgstr ""
+
+msgid "OUTDATED_ITEM"
+msgstr ""
+
+msgid "OUTDATED_NOTICE"
+msgstr ""
+
+msgid "OUTREACH_TEAM"
+msgstr ""
+
+msgid "OUTSIDE_CONTRIBUTORS"
+msgstr ""
+
+msgid "OVERWRITE_EXISTING_SAVE"
+msgstr ""
+
+msgid "OVERWRITE_EXISTING_SAVE_PROMPT"
+msgstr ""
+
+msgid "OVERWRITE_SPECIES_NAME_CONFIRMATION"
+msgstr ""
+
+msgid "OXYGEN"
+msgstr ""
+
+msgid "OXYGEN_INHIBITOR_SYNTHESIS"
+msgstr ""
+
+msgid "OXYGEN_RESISTANCE"
+msgstr ""
+
+#, fuzzy
+msgid "OXYGEN_RESISTANCE_NEEDS_ORGANELLES"
+msgstr "Bào quan bị tách rời"
+
+msgid "OXYGEN_TOLERANCE_TOOLTIP"
+msgstr ""
+
+msgid "OXYTOXISOME_PROCESSES_DESCRIPTION"
+msgstr ""
+
+msgid "OXYTOXY_NT"
+msgstr ""
+
+msgid "OXYTOXY_SYNTHESIS"
+msgstr ""
+
+msgid "PAGEDOWN"
+msgstr ""
+
+msgid "PAGEUP"
+msgstr ""
+
+msgid "PAGE_BACK"
+msgstr ""
+
+msgid "PAGE_FORWARD"
+msgstr ""
+
+msgid "PAGE_PINNED"
+msgstr ""
+
+msgid "PAGE_TITLE"
+msgstr ""
+
+msgid "PAN_CAMERA_DOWN"
+msgstr ""
+
+msgid "PAN_CAMERA_LEFT"
+msgstr ""
+
+msgid "PAN_CAMERA_RESET"
+msgstr ""
+
+msgid "PAN_CAMERA_RIGHT"
+msgstr ""
+
+msgid "PAN_CAMERA_UP"
+msgstr ""
+
+msgid "PAST_DEVELOPERS"
+msgstr ""
+
+msgid "PATCHES_NUMBER"
+msgstr ""
+
+msgid "PATCH_COLON"
+msgstr ""
+
+msgid "PATCH_EXTINCTION_BOX_TEXT"
+msgstr ""
+
+msgid "PATCH_EXTINCTION_CAPITAL"
+msgstr ""
+
+msgid "PATCH_MAP"
+msgstr ""
+
+msgid "PATCH_MAP_NAVIGATION_TOOLTIP"
+msgstr ""
+
+msgid "PATCH_NAME"
+msgstr ""
+
+msgid "PATCH_NOTES_LAST_PLAYED_INFO"
+msgstr ""
+
+msgid "PATCH_NOTES_LAST_PLAYED_INFO_PLURAL"
+msgstr ""
+
+msgid "PATCH_NOTES_RECENT_BOUNDARY"
+msgstr ""
+
+msgid "PATCH_NOTES_TITLE"
+msgstr ""
+
+msgid "PATCH_NOTE_BULLET_POINT"
+msgstr ""
+
+msgid "PATCH_NOTE_CHANGES_HEADING"
+msgstr ""
+
+msgid "PATCH_NOTE_LINK_VISIT_TEXT"
+msgstr ""
+
+msgid "PATREON_TOOLTIP"
+msgstr ""
+
+msgid "PATRONS"
+msgstr ""
+
+msgid "PAUSED"
+msgstr ""
+
+msgid "PAUSE_MENU_RESUME_TOOLTIP"
+msgstr ""
+
+msgid "PAUSE_PROMPT"
+msgstr ""
+
+msgid "PAUSE_TOOLTIP"
+msgstr ""
+
+msgid "PCK_LOAD_FAILED"
+msgstr ""
+
+msgid "PCK_LOAD_FAILED_DOES_NOT_EXIST"
+msgstr ""
+
+msgid "PEACEFUL"
+msgstr ""
+
+msgid "PENDING_ENDOSYMBIOSIS_EXPLANATION"
+msgstr ""
+
+msgid "PENDING_ENDOSYMBIOSIS_EXPLANATION_MULTICELLULAR"
+msgstr ""
+
+msgid "PENDING_ENDOSYMBIOSIS_TITLE"
+msgstr ""
+
+msgid "PERCENTAGE_VALUE"
+msgstr ""
+
+msgid "PERFECTLY_PACKED"
+msgstr ""
+
+#, fuzzy
+msgid "PERFECTLY_PACKED_DESCRIPTION"
+msgstr "Bộ cảm biến hoá học cho phép phát hiện các hợp chất và tế bào cụ thể từ xa hơn. Sửa đổi sau khi đặt để chọn loại hợp chất hoặc loài và màu đường dẫn."
+
+msgid "PERFECT_ADAPTATION_DESCRIPTION"
+msgstr ""
+
+msgid "PERFORMANCE"
+msgstr ""
+
+msgid "PERFORM_UNBINDING"
+msgstr ""
+
+msgid "PER_SECOND_ABBREVIATION"
+msgstr ""
+
+msgid "PER_SECOND_SLASH"
+msgstr ""
+
+msgid "PHOSPHATE"
+msgstr ""
+
+msgid "PHOSPHATES_COST"
+msgstr ""
+
+msgid "PHOSPHATES_LEVELS"
+msgstr ""
+
+msgid "PHOTOSYNTHESIS"
+msgstr ""
+
+msgid "PHYSICAL_CONDITIONS"
+msgstr ""
+
+msgid "PHYSICAL_RESISTANCE"
+msgstr ""
+
+#, fuzzy
+msgid "PIN_BUTTON_TOOLTIP"
+msgstr "Thoát khỏi trò chơi"
+
+msgid "PLACEMENT_BLOCKED_BECAUSE_INCOMPATIBLE_MEMBRANE"
+msgstr ""
+
+msgid "PLACE_ORGANELLE"
+msgstr ""
+
+msgid "PLANET"
+msgstr ""
+
+msgid "PLANET_CUSTOMIZER"
+msgstr ""
+
+msgid "PLANET_DETAILS_STRING"
+msgstr ""
+
+msgid "PLANET_RANDOM_SEED"
+msgstr ""
+
+#, fuzzy
+msgid "PLANET_STATISTICS"
+msgstr "Thống kê tổng quát của tất cả thế giới"
+
+msgid "PLAYER"
+msgstr ""
+
+msgid "PLAYER_DEATH_POPULATION_PENALTY"
+msgstr ""
+
+msgid "PLAYER_DEATH_POPULATION_PENALTY_EXPLANATION"
+msgstr ""
+
+msgid "PLAYER_DIED"
+msgstr ""
+
+msgid "PLAYER_DUPLICATE"
+msgstr ""
+
+msgid "PLAYER_EXTINCT"
+msgstr ""
+
+msgid "PLAYER_NAME_CANNOT_BE_EMPTY"
+msgstr ""
+
+msgid "PLAYER_NAME_HAS_INVALID_NODE_CHARACTERS"
+msgstr ""
+
+msgid "PLAYER_NAME_REQUIREMENTS"
+msgstr ""
+
+#, fuzzy
+msgid "PLAYER_NAME_TOO_LONG"
+msgstr "Tên mới:"
+
+msgid "PLAYER_RELATIVE_MOVEMENT"
+msgstr ""
+
+msgid "PLAYER_RELATIVE_MOVEMENT_TOOLTIP"
+msgstr ""
+
+msgid "PLAYER_REPRODUCED"
+msgstr ""
+
+msgid "PLAYER_SPEED"
+msgstr ""
+
+msgid "PLAYSTATION_3"
+msgstr ""
+
+msgid "PLAYSTATION_4"
+msgstr ""
+
+msgid "PLAYSTATION_5"
+msgstr ""
+
+msgid "PLAY_INTRO_VIDEO"
+msgstr ""
+
+msgid "PLAY_MICROBE_INTRO_ON_NEW_GAME"
+msgstr ""
+
+msgid "PLAY_WITH_CURRENT_SETTING"
+msgstr ""
+
+msgid "PLUS_FROM_BASE_VALUE"
+msgstr ""
+
+msgid "PLUS_FROM_BASE_VALUE_INDENTED"
+msgstr ""
+
+#, fuzzy
+msgid "PLUS_FROM_SPECIALIZATION_VALUE"
+msgstr ""
+"Chuyên hoá một tế bào để sử dụng ít loại bào tử hơn sẽ tăng hiệu quả của tất cả các bào tử trong tế bào đó.  \n"
+"Hiệu lực hiện tại là {0}% (cường độ tối đa tăng theo kích thước tế bào cho tới {3} ô lục giác)  \n"
+"Hiệu lực hiện tại được cấp vì có {1} ô {2}.  \n"
+"Hiệu lực tăng khi đặt nhiều bào tử của loại phổ biến nhất và loại bỏ các bào tử loại khác."
+
+msgid "PLUS_FROM_SPECIALIZATION_VALUE_INDENTED"
+msgstr ""
+
+msgid "POPULATION_CAPITAL"
+msgstr ""
+
+msgid "POPULATION_COLON"
+msgstr ""
+
+msgid "POPULATION_IN_PATCHES"
+msgstr ""
+
+msgid "POPULATION_IN_PATCH_SHORT"
+msgstr ""
+
+msgid "POSITION_NUMBER"
+msgstr ""
+
+msgid "PREDATION_FOOD_SOURCE"
+msgstr ""
+
+msgid "PREDICTION_DETAILS_OPEN_TOOLTIP"
+msgstr ""
+
+msgid "PRESET_CUSTOM"
+msgstr ""
+
+msgid "PRESET_HIGH"
+msgstr ""
+
+msgid "PRESET_LOW"
+msgstr ""
+
+msgid "PRESET_MEDIUM"
+msgstr ""
+
+msgid "PRESET_VERY_HIGH"
+msgstr ""
+
+msgid "PRESET_VERY_LOW"
+msgstr ""
+
+msgid "PRESSURE"
+msgstr ""
+
+msgid "PRESSURE_SHORT"
+msgstr ""
+
+msgid "PRESSURE_TOLERANCE"
+msgstr ""
+
+msgid "PRESSURE_TOLERANCE_TOOLTIP"
+msgstr ""
+
+msgid "PRESSURE_UNIT_KPA"
+msgstr ""
+
+msgid "PRESS_KEY_DOT_DOT_DOT"
+msgstr ""
+
+msgid "PREVIEW_IMAGE_DOES_NOT_EXIST"
+msgstr ""
+
+msgid "PREVIEW_IMAGE_IS_TOO_LARGE"
+msgstr ""
+
+msgid "PREVIOUS_COLON"
+msgstr ""
+
+msgid "PROCESSES_SPEED_MODIFIER"
+msgstr ""
+
+msgid "PROCESSING_LOADED_OBJECTS"
+msgstr ""
+
+msgid "PROCESS_ENVIRONMENT_SEPARATOR"
+msgstr ""
+
+msgid "PROCESS_INACTIVE"
+msgstr ""
+
+#, fuzzy
+msgid "PROCESS_PANEL_EXPLANATION"
+msgstr ""
+"Vi sinh vật hung hăng sẽ rượt đuổi con mồi từ khoảng cách xa hơn\n"
+"và có xu hướng chống trả kẻ săn mồi khi bị tấn công.\n"
+"Vi sinh vật hiền hòa sẽ không chủ động tiếp cận các sinh vật khác từ xa\n"
+"và ít có khả năng sử dụng độc tố để chống lại kẻ săn mồi."
+
+#, fuzzy
+msgid "PROCESS_PANEL_EXPLANATION_TITLE"
+msgstr ""
+"Vi sinh vật hung hăng sẽ rượt đuổi con mồi từ khoảng cách xa hơn\n"
+"và có xu hướng chống trả kẻ săn mồi khi bị tấn công.\n"
+"Vi sinh vật hiền hòa sẽ không chủ động tiếp cận các sinh vật khác từ xa\n"
+"và ít có khả năng sử dụng độc tố để chống lại kẻ săn mồi."
+
+msgid "PROCESS_PANEL_TITLE"
+msgstr ""
+
+msgid "PROCESS_PANEL_TITLE_MICROBE"
+msgstr ""
+
+msgid "PROCESS_SPEED_MODIFIER"
+msgstr ""
+
+msgid "PROGRAMMING_TEAM"
+msgstr ""
+
+msgid "PROJECT_MANAGEMENT_TEAM"
+msgstr ""
+
+msgid "PROTEINS"
+msgstr ""
+
+msgid "PULL_REQUESTS_PROGRAMMING"
+msgstr ""
+
+msgid "QUADRILLION_ABBREVIATION"
+msgstr ""
+
+msgid "QUICK_LOAD"
+msgstr ""
+
+msgid "QUICK_SAVE"
+msgstr ""
+
+msgid "QUIT"
+msgstr "Thoát"
+
+msgid "QUIT_BUTTON_TOOLTIP"
+msgstr "Thoát khỏi trò chơi"
+
+msgid "QUIT_GAME_WARNING"
+msgstr ""
+"Bạn có chắc muốn thoát trò chơi không?\n"
+"Bạn sẽ mất mọi tiến trình chưa lưu."
+
+msgid "RADIATION"
+msgstr "Phóng xạ"
+
+#, fuzzy
+msgid "RADIATION_LEVELS"
+msgstr "Xóa"
+
+msgid "RADIOACTIVE_CHUNK"
+msgstr "Khối Đá Phóng Xạ"
+
+msgid "RADIOACTIVE_CHUNK_BANANA"
+msgstr "Miếng Chuối Phóng Xạ"
+
+msgid "RADIOSYNTHESIS"
+msgstr "Tổng hợp phóng xạ"
+
+msgid "RANDOMIZE_SPECIES_NAME"
+msgstr "Ngẫu nhiên tên loài"
+
+msgid "RANDOM_SEED_TOOLTIP"
+msgstr "Giá trị dùng để tạo thế giới, phải là số nguyên dương"
+
+msgid "RAW"
+msgstr "Thô"
+
+msgid "RAW_VALUE_COLON"
+msgstr "Thô:"
+
+msgid "REACH_GENERATION_15_WITH_A_SPECIES"
+msgstr "Đạt thế hệ 15 với một loài duy nhất, độ khó ít nhất là bình thường"
+
+msgid "REACH_GENERATION_15_WITH_A_SPECIES_PROGRESS"
+msgstr "Đạt thế hệ {0}/{1} với một loài duy nhất, độ khó ít nhất bình thường"
+
+#, fuzzy
+msgid "REACH_MACROSCOPIC_STAGE"
+msgstr "Trở thành Vĩ mô ({0}/{1})"
+
+msgid "REACH_MULTICELLULAR_STAGE"
+msgstr "Đạt giai đoạn đa bào"
+
+msgid "READING_SAVE_DATA"
+msgstr "Đang đọc dữ liệu lưu"
+
+msgid "READY"
+msgstr "Sẵn sàng"
+
+msgid "REAPPLY_AUTOMATIC_LAYOUT"
+msgstr ""
+
+#, fuzzy
+msgid "REAPPLY_AUTOMATIC_LAYOUT_TOOLTIP"
+msgstr ""
+"Tốc độ quay của tế bào. Tế bào lớn quay chậm hơn, nhưng có thể thêm lông mao để bù đắp.  \n"
+"Vị trí bào tử ảnh hưởng tới tốc độ quay; bào tử càng xa trung tâm thì làm giảm tốc độ quay càng nhiều."
+
+msgid "RECOMMENDED_THRIVE_VERSION"
+msgstr "Khuyên dùng Thrive:"
+
+msgid "REDDIT_TOOLTIP"
+msgstr "Thăm subreddit của chúng tôi"
+
+msgid "REDO"
+msgstr "Hoàn tác"
+
+msgid "REDO_THE_LAST_ACTION"
+msgstr "Làm lại hành động cuối cùng"
+
+msgid "REFRESH"
+msgstr "Làm mới"
+
+msgid "REGENERATE_BUTTON"
+msgstr "Tái tạo Thế giới"
+
+msgid "REGIONS_NUMBER"
+msgstr "Số khu vực:"
+
+msgid "RENDER_SCALE"
+msgstr "Tỷ lệ độ phân giải"
+
+msgid "REPORT"
+msgstr "Báo cáo"
+
+msgid "REPORT_BUG"
+msgstr "Báo cáo Lỗi"
+
+#, fuzzy
+msgid "REPRODUCE"
+msgstr "sinh sản"
+
+msgid "REPRODUCED"
+msgstr "sinh sản"
+
+msgid "REPRODUCTION"
+msgstr "Sinh sản"
+
+msgid "REPRODUCTION_ASEXUAL"
+msgstr "Vô tính"
+
+msgid "REPRODUCTION_BUDDING"
+msgstr "Mầm"
+
+msgid "REPRODUCTION_COMPOUNDS_MODE"
+msgstr "Hợp chất khi thoát trình chỉnh sửa:"
+
+msgid "REPRODUCTION_COMPOUNDS_MODE_EXPLANATION"
+msgstr "(cách xử lý các hợp chất đã lưu khi quay lại màn chơi từ trình chỉnh sửa)"
+
+msgid "REPRODUCTION_COMPOUND_HANDLING_TOOLTIP"
+msgstr ""
+"Cấu hình những gì xảy ra với các hợp chất đã lưu khi vào trình chỉnh sửa.  \n"
+"Phân chia với tế bào chị sẽ chuyển một nửa các hợp chất đã lưu cho chúng khi thoát trình chỉnh sửa.  \n"
+"Giữ toàn bộ là tùy chọn ích kỷ, giữ lại mọi hợp chất như hiện tại.  \n"
+"Luôn bổ sung sẽ nạp đầy bất kỳ hợp chất nào lên mức ban đầu khi tế bào sinh ra.  \n"
+"Bổ sung khi thay vùng sẽ nạp lên mức ban đầu nhưng chỉ khi vùng đã thay đổi."
+
+#, fuzzy
+msgid "REPRODUCTION_MASS_BUDDING"
+msgstr "Sản xuất ATP"
+
+msgid "REPRODUCTION_METHOD"
+msgstr "Sinh sản:"
+
+#, fuzzy
+msgid "REPRODUCTION_SEXUAL"
+msgstr "Vô tính"
+
+#, fuzzy
+msgid "REPRODUCTION_SEXUAL_ANISOGAMY"
+msgstr "Vô tính"
+
+#, fuzzy
+msgid "REPRODUCTION_SEXUAL_ISOGAMY"
+msgstr "Vô tính"
+
+#, fuzzy
+msgid "REPRODUCTION_SPORE"
+msgstr "Sản xuất ATP"
+
+msgid "REQUIRES_NUCLEUS"
+msgstr "Yêu cầu nhân"
+
+msgid "RESEARCH"
+msgstr "Nghiên cứu"
+
+msgid "RESET"
+msgstr "Đặt lại"
+
+msgid "RESET_ACHIEVEMENTS"
+msgstr "Đặt lại thành tựu"
+
+msgid "RESET_DEADZONES"
+msgstr "Đặt lại vùng chết"
+
+msgid "RESET_DISMISSED_POPUPS"
+msgstr "Đặt lại các popup đã tắt"
+
+msgid "RESET_INPUTS_TO_DEFAULTS"
+msgstr "Đặt lại các đầu vào về mặc định?"
+
+msgid "RESET_ITEM_ORDER_TO_DEFAULT"
+msgstr "Đặt lại thứ tự mục về mặc định"
+
+msgid "RESET_KEYBINDINGS"
+msgstr "Đặt lại phím tắt"
+
+msgid "RESET_SETTINGS_TO_DEFAULTS"
+msgstr "Mặc định"
+
+msgid "RESET_SHOWN_TUTORIALS"
+msgstr "Đặt lại các hướng dẫn đã xem"
+
+msgid "RESET_SHOWN_TUTORIALS_TOOLTIP"
+msgstr "Đánh dấu tất cả hướng dẫn chưa được xem. Điều này sẽ hiển thị lại mọi hướng dẫn."
+
+msgid "RESET_TO_DEFAULTS"
+msgstr "Đặt lại về mặc định?"
+
+msgid "RESISTANT_TO_BASIC_ENGULFMENT"
+msgstr "Kháng ăn trầm cơ bản"
+
+msgid "RESIZE_METABALL_TOOLTIP"
+msgstr "Đặt kích thước metaball sẽ đặt. Hoặc thay đổi bằng phím tắt."
+
+msgid "RESOLUTION"
+msgstr "Độ phân giải:"
+
+msgid "RESOURCE_ABSORBTION_SPEED"
+msgstr "Tốc độ hấp thụ tài nguyên"
+
+msgid "RESOURCE_AMOUNT_SHORT"
+msgstr "{0}: {1}"
+
+msgid "RESOURCE_ENERGY"
+msgstr "Năng lượng"
+
+msgid "RESOURCE_FOOD"
+msgstr "Thức ăn"
+
+msgid "RESOURCE_ROCK"
+msgstr "Đá"
+
+msgid "RESOURCE_WOOD"
+msgstr "Gỗ"
+
+msgid "RESPIRATION"
+msgstr "Hô hấp hiếu khí"
+
+msgid "RESPONSIVE"
+msgstr "Phản hồi"
+
+msgid "RESTART_REQUIRED"
+msgstr "Cần Khởi Động Lại"
+
+msgid "RESUME"
+msgstr "Tiếp tục"
+
+msgid "RESUME_TOOLTIP"
+msgstr "Tiếp tục trò chơi"
+
+msgid "RETURN_TO_MENU"
+msgstr "Quay lại Menu"
+
+msgid "RETURN_TO_MENU_TOOLTIP"
+msgstr "Thoát về menu chính"
+
+msgid "RETURN_TO_MENU_WARNING"
+msgstr ""
+"Bạn có chắc muốn quay lại menu chính?\n"
+"Bạn sẽ mất mọi tiến độ chưa lưu."
+
+msgid "REVEAL_ALL_PATCHES"
+msgstr "Hiện tất cả các bản vá"
+
+msgid "REVERT_TO_EDITOR"
+msgstr "Quay lại Trình chỉnh sửa"
+
+msgid "REVERT_TO_EDITOR_EXPLANATION"
+msgstr "Nếu vi sinh vật hiện tại của bạn không thể sống sót trong môi trường này, bạn có thể quay lại lần trước khi ở trong trình chỉnh sửa và thử một hướng khác."
+
+msgid "REVERT_TO_EDITOR_PROMPT"
+msgstr "Quay lại Trình chỉnh sửa?"
+
+msgid "REVOLUTIONARY_GAMES_SOCIAL_TOOLTIP"
+msgstr "Thăm các trang chính thức của Revolutionary Games"
+
+msgid "RIGHT_ARROW"
+msgstr "→"
+
+msgid "RIGHT_MOUSE"
+msgstr "Nhấn chuột phải"
+
+msgid "RIGID"
+msgstr "Cứng"
+
+msgid "RIGIDITY_MEMBRANE_DESCRIPTION"
+msgstr "Màng tế bào cứng hơn chống hư hại tốt hơn, nhưng khiến tế bào di chuyển khó khăn hơn."
+
+msgid "ROTATE_LEFT"
+msgstr "Xoay trái"
+
+msgid "ROTATE_RIGHT"
+msgstr "Xoay sang phải"
+
+#, fuzzy
+msgid "ROTATE_TOOL_BUTTON_TOOLTIP"
+msgstr "Vào trình chỉnh sửa và thay đổi loài của bạn"
+
+msgid "ROTATION_COLON"
+msgstr "Xoay:"
+
+#, fuzzy
+msgid "ROTATION_FORCE"
+msgstr "Sản xuất ATP"
+
+msgid "RUNOFF_EVENT"
+msgstr "Sự kiện chảy tràn"
+
+msgid "RUN_AUTO_EVO_DURING_GAMEPLAY"
+msgstr "Chạy auto-evo trong lúc chơi"
+
+msgid "RUN_AUTO_EVO_DURING_GAMEPLAY_TOOLTIP"
+msgstr ""
+"Khi bật, auto‑evo sẽ bắt đầu trong khi chơi để giảm thời gian tải.  \n"
+"Điều này có thể gây lag thêm trên máy có ít lõi CPU.  \n"
+"Nếu tắt, auto‑evo chỉ chạy trong màn hình tải, nhưng vẫn sẽ hoạt động.  \n"
+"Không thể tắt hoàn toàn auto‑evo vì nó là phần cốt lõi của trò chơi."
+
+msgid "RUN_ONE_STEP"
+msgstr "Chạy một bước"
+
+msgid "RUN_RESULT_BY_SENDING_POPULATION"
+msgstr ""
+
+msgid "RUN_RESULT_GENE_CODE"
+msgstr ""
+
+msgid "RUN_RESULT_NICHE_FILL"
+msgstr ""
+
+msgid "RUN_RESULT_SELECTION_PRESSURE_SPLIT"
+msgstr ""
+
+msgid "RUN_RESULT_SPLIT_FROM"
+msgstr ""
+
+msgid "RUN_RESULT_SPLIT_OFF_TO"
+msgstr ""
+
+msgid "RUN_X_WORLDS"
+msgstr ""
+
+msgid "RUN_X_WORLDS_TOOLTIP"
+msgstr ""
+
+msgid "RUSTICYANIN"
+msgstr ""
+
+msgid "RUSTICYANIN_DESCRIPTION"
+msgstr ""
+
+msgid "RUSTICYANIN_PROCESSES_DESCRIPTION"
+msgstr ""
+
+msgid "SAFE_MODE_EXPLANATION"
+msgstr ""
+"Thrive đã khởi động ở chế độ an toàn do lỗi khởi động trước đó.\n"
+"\n"
+"Nguyên nhân có thể là một mod hoặc trình phát video. Để đề phòng, việc tải mod có thể đã bị bỏ qua và/hoặc video có thể đã bị tắt. Điều này sẽ kéo dài cho đến khi Thrive được khởi động lại.\n"
+"\n"
+"Trước khi khởi động lại, vui lòng tắt bất kỳ mod nào có thể gây vấn đề hoặc không tương thích với phiên bản hiện tại của Thrive (bạn có thể xem log của lần khởi động trước để xác định mod gây ra lỗi).\n"
+"Đối với các vấn đề liên quan tới trình phát video, hãy dùng tùy chọn trong launcher để buộc tắt video.\n"
+"\n"
+"Nếu không khắc phục nguyên nhân gây lỗi khởi động, bạn sẽ phải khởi động lại và để Thrive bị treo nhiều lần để quay lại chế độ an toàn."
+
+msgid "SAFE_MODE_TITLE"
+msgstr ""
+
+msgid "SAVE"
+msgstr ""
+
+msgid "SAVE_AND_CONTINUE"
+msgstr ""
+
+msgid "SAVE_AUTOSAVE"
+msgstr ""
+
+msgid "SAVE_CHEATS_USED"
+msgstr ""
+
+msgid "SAVE_DELETE_WARNING"
+msgstr ""
+
+msgid "SAVE_FAILED"
+msgstr ""
+
+msgid "SAVE_GAME"
+msgstr "Lưu trò chơi"
+
+msgid "SAVE_GAME_BUTTON_TOOLTIP"
+msgstr ""
+
+msgid "SAVE_HAS_DIFFERENT_VERSION"
+msgstr ""
+
+msgid "SAVE_HAS_DIFFERENT_VERSION_TEXT"
+msgstr ""
+
+msgid "SAVE_HAS_INVALID_GAME_STATE"
+msgstr ""
+
+msgid "SAVE_INVALID"
+msgstr ""
+
+msgid "SAVE_IS_CORRUPT_WHILE_LOADING"
+msgstr ""
+
+msgid "SAVE_IS_INVALID"
+msgstr ""
+
+msgid "SAVE_IS_UPGRADEABLE_DESCRIPTION"
+msgstr ""
+
+msgid "SAVE_LOAD_ALREADY_LOADED_FREE_FAILURE"
+msgstr ""
+
+msgid "SAVE_MANUAL"
+msgstr ""
+
+msgid "SAVE_QUICKSAVE"
+msgstr ""
+
+msgid "SAVE_SPACE_USED"
+msgstr ""
+
+msgid "SAVE_UPGRADE_FAILED"
+msgstr ""
+
+msgid "SAVE_UPGRADE_FAILED_DESCRIPTION"
+msgstr ""
+
+msgid "SAVING_DATA_FAILED_DUE_TO"
+msgstr ""
+
+msgid "SAVING_DOT_DOT_DOT"
+msgstr ""
+
+msgid "SAVING_FAILED_WITH_EXCEPTION"
+msgstr ""
+
+msgid "SAVING_NOT_POSSIBLE"
+msgstr ""
+
+msgid "SAVING_SUCCEEDED"
+msgstr ""
+
+msgid "SCALING_NONE"
+msgstr ""
+
+msgid "SCALING_ON"
+msgstr ""
+
+msgid "SCALING_ON_INVERSE"
+msgstr ""
+
+msgid "SCREENSHOT_SAVED"
+msgstr ""
+
+#, fuzzy
+msgid "SCREENSHOT_SAVE_FAILED"
+msgstr "Thành tựu {0} / {1}"
+
+msgid "SCREEN_EFFECT"
+msgstr ""
+
+msgid "SCREEN_EFFECT_GAMEBOY"
+msgstr ""
+
+msgid "SCREEN_EFFECT_GAMEBOY_COLOR"
+msgstr ""
+
+msgid "SCREEN_EFFECT_GREYSCALE"
+msgstr ""
+
+msgid "SCREEN_EFFECT_NONE"
+msgstr ""
+
+msgid "SCREEN_RELATIVE_MOVEMENT"
+msgstr ""
+
+msgid "SCREEN_RELATIVE_MOVEMENT_TOOLTIP"
+msgstr ""
+
+msgid "SCROLLLOCK"
+msgstr ""
+
+msgid "SEARCH_DOT_DOT_DOT"
+msgstr ""
+
+msgid "SEARCH_PLACEHOLDER"
+msgstr ""
+
+msgid "SEARCH_RADIUS"
+msgstr ""
+
+msgid "SEA_FLOOR"
+msgstr ""
+
+msgid "SECRETE_SLIME"
+msgstr ""
+
+msgid "SECRETE_SLIME_TOOLTIP"
+msgstr ""
+
+msgid "SEED_LABEL"
+msgstr ""
+
+msgid "SELECTED"
+msgstr ""
+
+msgid "SELECTED_COLON"
+msgstr ""
+
+msgid "SELECTED_MOD"
+msgstr ""
+
+msgid "SELECTED_SAVE_IS_INCOMPATIBLE_PROMPT"
+msgstr ""
+
+msgid "SELECTED_SAVE_IS_INCOMPATIBLE_PROTOTYPE_PROMPT"
+msgstr ""
+
+msgid "SELECTED_SAVE_IS_UPGRADEABLE_PROMPT"
+msgstr ""
+
+msgid "SELECT_A_GENERATION"
+msgstr ""
+
+msgid "SELECT_A_PATCH"
+msgstr ""
+
+msgid "SELECT_A_SPECIES"
+msgstr ""
+
+msgid "SELECT_A_TECHNOLOGY"
+msgstr ""
+
+msgid "SELECT_CELL_TYPE_FROM_EDITOR"
+msgstr ""
+
+msgid "SELECT_ENZYME"
+msgstr ""
+
+msgid "SELECT_MOVEMENT_MODE_TITLE"
+msgstr ""
+
+msgid "SELECT_OPTION"
+msgstr "Chọn một tùy chọn"
+
+msgid "SELECT_PREVIEW_IMAGE"
+msgstr ""
+
+msgid "SELECT_SPACE_STRUCTURE_TITLE"
+msgstr ""
+
+msgid "SELECT_STRUCTURE_POPUP_TITLE"
+msgstr ""
+
+msgid "SELECT_TISSUE_TYPE_FROM_EDITOR"
+msgstr ""
+
+msgid "SELECT_VACUOLE_COMPOUND_COLON"
+msgstr ""
+
+msgid "SEPTEMBER"
+msgstr ""
+
+msgid "SESSILE"
+msgstr ""
+
+msgid "SETTING_ONLY_APPLIES_TO_NEW_GAMES"
+msgstr "Giá trị này chỉ áp dụng cho các trò chơi mới bắt đầu sau khi thay đổi tùy chọn này"
+
+#, fuzzy
+msgid "SEXUAL_REPRODUCTION_ANISOGAMY_METHOD_EXPLANATION"
+msgstr "Nếu vi sinh vật hiện tại của bạn không thể sống sót trong môi trường này, bạn có thể quay lại lần trước khi ở trong trình chỉnh sửa và thử một hướng khác."
+
+#, fuzzy
+msgid "SEXUAL_REPRODUCTION_BENEFITS_EXPLANATION"
+msgstr "Nếu vi sinh vật hiện tại của bạn không thể sống sót trong môi trường này, bạn có thể quay lại lần trước khi ở trong trình chỉnh sửa và thử một hướng khác."
+
+#, fuzzy
+msgid "SEXUAL_REPRODUCTION_BENEFITS_EXPLANATION_ACTIVE"
+msgstr "Nếu vi sinh vật hiện tại của bạn không thể sống sót trong môi trường này, bạn có thể quay lại lần trước khi ở trong trình chỉnh sửa và thử một hướng khác."
+
+#, fuzzy
+msgid "SEXUAL_REPRODUCTION_METHOD_EXPLANATION"
+msgstr "Nếu vi sinh vật hiện tại của bạn không thể sống sót trong môi trường này, bạn có thể quay lại lần trước khi ở trong trình chỉnh sửa và thử một hướng khác."
+
+msgid "SEXUAL_REPRODUCTION_UPGRADE_ANISOGAMY"
+msgstr ""
+
+msgid "SFX_VOLUME"
+msgstr ""
+
+#, fuzzy
+msgid "SHADOW_FILTERING"
+msgstr "Lọc bất đẳng hướng:"
+
+msgid "SHADOW_FILTERING_OPTION_HARD"
+msgstr ""
+
+#, fuzzy
+msgid "SHADOW_FILTERING_OPTION_SOFT_HIGH"
+msgstr ""
+"Hiển thị hoặc tắt hoàn toàn hướng dẫn. Không khuyến nghị tắt tính năng này.\n"
+"Thay vào đó, khi bắt đầu trò chơi mới, tắt tất cả hướng dẫn sẽ chỉ hiển thị những hướng dẫn bạn chưa từng xem.\n"
+"Cách này rất được đề xuất vì các hướng dẫn mới được thêm thường xuyên, nếu không sẽ bị người chơi đã từng chơi Thrive bỏ lỡ."
+
+msgid "SHADOW_FILTERING_OPTION_SOFT_LOW"
+msgstr ""
+
+msgid "SHADOW_FILTERING_OPTION_SOFT_MEDIUM"
+msgstr ""
+
+#, fuzzy
+msgid "SHADOW_FILTERING_OPTION_SOFT_ULTRA"
+msgstr ""
+"Hiển thị hoặc tắt hoàn toàn hướng dẫn. Không khuyến nghị tắt tính năng này.\n"
+"Thay vào đó, khi bắt đầu trò chơi mới, tắt tất cả hướng dẫn sẽ chỉ hiển thị những hướng dẫn bạn chưa từng xem.\n"
+"Cách này rất được đề xuất vì các hướng dẫn mới được thêm thường xuyên, nếu không sẽ bị người chơi đã từng chơi Thrive bỏ lỡ."
+
+msgid "SHADOW_FILTERING_OPTION_SOFT_VERY_LOW"
+msgstr ""
+
+#, fuzzy
+msgid "SHADOW_RESOLUTION"
+msgstr "Tự động ({0}x{1})"
+
+msgid "SHIFT"
+msgstr ""
+
+msgid "SHOW_ALL_TUTORIALS"
+msgstr ""
+
+msgid "SHOW_ALL_TUTORIALS_TOOLTIP"
+msgstr ""
+
+msgid "SHOW_DAMAGE_EFFECT"
+msgstr ""
+
+msgid "SHOW_HELP"
+msgstr ""
+
+msgid "SHOW_ITEM_COORDINATES"
+msgstr ""
+
+msgid "SHOW_MAP"
+msgstr ""
+
+msgid "SHOW_MATE_POSITION"
+msgstr ""
+
+#, fuzzy
+msgid "SHOW_MATE_POSITION_EXPLANATION"
+msgstr ""
+"Vi sinh vật hung hăng sẽ rượt đuổi con mồi từ khoảng cách xa hơn\n"
+"và có xu hướng chống trả kẻ săn mồi khi bị tấn công.\n"
+"Vi sinh vật hiền hòa sẽ không chủ động tiếp cận các sinh vật khác từ xa\n"
+"và ít có khả năng sử dụng độc tố để chống lại kẻ săn mồi."
+
+msgid "SHOW_NEW_PATCH_NOTES"
+msgstr ""
+
+msgid "SHOW_NEW_PATCH_NOTES_TOOLTIP"
+msgstr ""
+
+msgid "SHOW_TUTORIALS_IN_NEW_CURRENT_OPTION"
+msgstr "Hiển thị hướng dẫn (trong trò chơi hiện tại)"
+
+msgid "SHOW_TUTORIALS_IN_NEW_GAMES_OPTION"
+msgstr "Hiển thị hướng dẫn (trong trò mới)"
+
+msgid "SHOW_TUTORIALS_OPTION_TOOLTIP"
+msgstr ""
+"Hiển thị hoặc tắt hoàn toàn hướng dẫn. Không khuyến nghị tắt tính năng này.\n"
+"Thay vào đó, khi bắt đầu trò chơi mới, tắt tất cả hướng dẫn sẽ chỉ hiển thị những hướng dẫn bạn chưa từng xem.\n"
+"Cách này rất được đề xuất vì các hướng dẫn mới được thêm thường xuyên, nếu không sẽ bị người chơi đã từng chơi Thrive bỏ lỡ."
+
+msgid "SHOW_UNSAVED_PROGRESS_WARNING"
+msgstr ""
+
+msgid "SHOW_UNSAVED_PROGRESS_WARNING_TOOLTIP"
+msgstr ""
+
+msgid "SHOW_WEB_NEWS_FEED"
+msgstr ""
+
+msgid "SIDEROPHORE_ACTION_TOOLTIP"
+msgstr ""
+
+msgid "SIGNALING_AGENT"
+msgstr ""
+
+msgid "SIGNALING_AGENTS_ACTION_TOOLTIP"
+msgstr ""
+
+msgid "SIGNALING_AGENT_DESCRIPTION"
+msgstr ""
+
+msgid "SIGNALING_AGENT_PROCESSES_DESCRIPTION"
+msgstr ""
+
+msgid "SIGNAL_COMMAND_AGGRESSION"
+msgstr ""
+
+msgid "SIGNAL_COMMAND_CALL_MATE"
+msgstr ""
+
+msgid "SIGNAL_COMMAND_FIRE_GAMETES"
+msgstr ""
+
+msgid "SIGNAL_COMMAND_FLEE"
+msgstr ""
+
+msgid "SIGNAL_COMMAND_FOLLOW"
+msgstr ""
+
+msgid "SIGNAL_COMMAND_NONE"
+msgstr ""
+
+msgid "SIGNAL_COMMAND_TO_ME"
+msgstr ""
+
+msgid "SIGNAL_TO_EMIT"
+msgstr ""
+
+msgid "SILICA"
+msgstr ""
+
+msgid "SILICA_MEMBRANE_DESCRIPTION"
+msgstr ""
+
+msgid "SIMULATION_CONFIG"
+msgstr ""
+
+#, fuzzy
+msgid "SIMULATION_FACTOR"
+msgstr "Tỷ lệ đột biến của AI"
+
+msgid "SIXTEEN_TIMES"
+msgstr ""
+
+msgid "SIZE_COLON"
+msgstr ""
+
+#, fuzzy
+msgid "SIZE_COST_MULTIPLIER"
+msgstr "Sức mạnh auto-evo tác động lên người chơi"
+
+#, fuzzy
+msgid "SIZE_COST_MULTIPLIER_EXPLANATION"
+msgstr "Nếu vi sinh vật hiện tại của bạn không thể sống sót trong môi trường này, bạn có thể quay lại lần trước khi ở trong trình chỉnh sửa và thử một hướng khác."
+
+#, fuzzy
+msgid "SIZE_PENALTY_COLON"
+msgstr "Bản vá tốt nhất:"
+
+msgid "SLIDESHOW"
+msgstr ""
+
+msgid "SLIME_JET"
+msgstr ""
+
+msgid "SLIME_JET_DESCRIPTION"
+msgstr ""
+
+msgid "SLIME_JET_PROCESSES_DESCRIPTION"
+msgstr ""
+
+msgid "SMALL_IRON_CHUNK"
+msgstr ""
+
+msgid "SMALL_IRON_CHUNK_BANANA"
+msgstr ""
+
+msgid "SMALL_PHOSPHATE_CHUNK"
+msgstr ""
+
+msgid "SMALL_PHOSPHATE_CHUNK_BANANA"
+msgstr ""
+
+msgid "SMALL_SULFUR_CHUNK"
+msgstr ""
+
+msgid "SNOWFLAKE"
+msgstr ""
+
+msgid "SOCIETY_STAGE"
+msgstr ""
+
+msgid "SOUND"
+msgstr ""
+
+msgid "SOUND_TEAM"
+msgstr ""
+
+msgid "SOUND_TEAM_LEAD"
+msgstr ""
+
+msgid "SOUND_TEAM_LEADS"
+msgstr ""
+
+msgid "SPACE"
+msgstr ""
+
+msgid "SPACE_STAGE"
+msgstr ""
+
+msgid "SPACE_STRUCTURE_HAS_RESOURCES"
+msgstr ""
+
+msgid "SPACE_STRUCTURE_NO_EXTRA_DESCRIPTION"
+msgstr ""
+
+msgid "SPACE_STRUCTURE_WAITING_CONSTRUCTION"
+msgstr ""
+
+msgid "SPAWN_AMMONIA"
+msgstr ""
+
+msgid "SPAWN_ENEMY"
+msgstr ""
+
+msgid "SPAWN_ENEMY_CHEAT_FAIL"
+msgstr ""
+
+msgid "SPAWN_GLUCOSE"
+msgstr ""
+
+msgid "SPAWN_MATE_ON_CALL"
+msgstr ""
+
+#, fuzzy
+msgid "SPAWN_MATE_ON_CALL_EXPLANATION"
+msgstr "(tốc độ mà loài AI đột biến)"
+
+msgid "SPAWN_PHOSPHATES"
+msgstr ""
+
+msgid "SPECIALIZATION_COLON"
+msgstr ""
+
+#, fuzzy
+msgid "SPECIALIZATION_SPECIALIST"
+msgstr ""
+"Chuyên hoá một tế bào để sử dụng ít loại bào tử hơn sẽ tăng hiệu quả của tất cả các bào tử trong tế bào đó.  \n"
+"Hiệu lực hiện tại là {0}% (cường độ tối đa tăng theo kích thước tế bào cho tới {3} ô lục giác)  \n"
+"Hiệu lực hiện tại được cấp vì có {1} ô {2}.  \n"
+"Hiệu lực tăng khi đặt nhiều bào tử của loại phổ biến nhất và loại bỏ các bào tử loại khác."
+
+#, fuzzy
+msgid "SPECIALIZATION_SPECIALIST_DESCRIPTION"
+msgstr "Nitroplast là một bào tử liên quan tới màng, có thể sử dụng khí [thrive:compound type=\"nitrogen\"][/thrive:compound] và [thrive:compound type=\"atp\"][/thrive:compound] để tạo ra [thrive:compound type=\"ammonia\"][/thrive:compound], một chất dinh dưỡng thiết yếu cho sự phát triển của tế bào. Đây là quá trình được gọi là [b]cố định nitrogen[/b]."
+
+#, fuzzy
+msgid "SPECIALIZATION_SPECIALIST_PROGRESS"
+msgstr ""
+"Chuyên hoá một tế bào để sử dụng ít loại bào tử hơn sẽ tăng hiệu quả của tất cả các bào tử trong tế bào đó.  \n"
+"Hiệu lực hiện tại là {0}% (cường độ tối đa tăng theo kích thước tế bào cho tới {3} ô lục giác)  \n"
+"Hiệu lực hiện tại được cấp vì có {1} ô {2}.  \n"
+"Hiệu lực tăng khi đặt nhiều bào tử của loại phổ biến nhất và loại bỏ các bào tử loại khác."
+
+msgid "SPECIALIZED_WEAPONS"
+msgstr ""
+
+#, fuzzy
+msgid "SPECIALIZED_WEAPONS_DESCRIPTION"
+msgstr "Màng tế bào cứng hơn chống hư hại tốt hơn, nhưng khiến tế bào di chuyển khó khăn hơn."
+
+#, fuzzy
+msgid "SPECIAL_CELL_TYPE_ORIGIN_CELL_TYPE_SELECTION_POPUP_TITLE"
+msgstr "Không thể xóa Loại Ô đã dùng"
+
+msgid "SPECIAL_MOUSE_1"
+msgstr ""
+
+msgid "SPECIAL_MOUSE_2"
+msgstr ""
+
+msgid "SPECIES"
+msgstr ""
+
+msgid "SPECIES_COLON"
+msgstr ""
+
+msgid "SPECIES_DETAIL_TEXT"
+msgstr ""
+
+msgid "SPECIES_HAS_A_MUTATION"
+msgstr ""
+
+msgid "SPECIES_IN_CURRENT_PATCH"
+msgstr ""
+
+msgid "SPECIES_IN_OTHER_PATCHES"
+msgstr ""
+
+msgid "SPECIES_LIST"
+msgstr ""
+
+msgid "SPECIES_MEMBER_IMPACT_ON_POP"
+msgstr ""
+
+msgid "SPECIES_MEMBER_IMPACT_ON_POPULATION_EXPLANATION"
+msgstr ""
+
+msgid "SPECIES_NAME_DOT_DOT_DOT"
+msgstr ""
+
+msgid "SPECIES_NAME_TOO_LONG_POPUP"
+msgstr ""
+
+msgid "SPECIES_POPULATION"
+msgstr ""
+
+msgid "SPECIES_PRESENT"
+msgstr ""
+
+msgid "SPECIES_TO_FIND"
+msgstr ""
+
+msgid "SPECIES_WITH_POPULATION"
+msgstr ""
+
+msgid "SPEED_COLON"
+msgstr ""
+
+#, fuzzy
+msgid "SPEED_TOGGLE_TOOLTIP"
+msgstr "Thoát khỏi trò chơi"
+
+#, fuzzy
+msgid "SPORE_REPRODUCTION_METHOD_EXPLANATION"
+msgstr "Nếu vi sinh vật hiện tại của bạn không thể sống sót trong môi trường này, bạn có thể quay lại lần trước khi ở trong trình chỉnh sửa và thử một hướng khác."
+
+msgid "SPREAD_TO_PATCHES"
+msgstr ""
+
+msgid "SPRINT"
+msgstr ""
+
+msgid "SPRINT_ACTION_TOOLTIP"
+msgstr ""
+
+msgid "STAGE_MENU_BUTTON_TOOLTIP"
+msgstr ""
+
+msgid "STANDARD_COLON_VALUE"
+msgstr ""
+
+msgid "START"
+msgstr ""
+
+msgid "STARTING"
+msgstr ""
+
+msgid "START_CALIBRATION"
+msgstr ""
+
+msgid "START_GAME"
+msgstr ""
+
+msgid "START_RESEARCH"
+msgstr ""
+
+msgid "STATISTICS"
+msgstr ""
+
+msgid "STAT_ATP_PRODUCTION_REDUCTION"
+msgstr ""
+
+msgid "STAT_BASE_MOVEMENT_REDUCTION"
+msgstr ""
+
+msgid "STAT_DAMAGE"
+msgstr ""
+
+msgid "STAT_DAMAGE_PER_OXYGEN"
+msgstr ""
+
+msgid "STEAM_CLIENT_INIT_FAILED"
+msgstr ""
+
+msgid "STEAM_ERROR_ACCOUNT_DOES_NOT_OWN_PRODUCT"
+msgstr ""
+
+msgid "STEAM_ERROR_ACCOUNT_READ_ONLY"
+msgstr ""
+
+msgid "STEAM_ERROR_ALREADY_UPLOADED"
+msgstr ""
+
+msgid "STEAM_ERROR_BANNED"
+msgstr ""
+
+msgid "STEAM_ERROR_CLOUD_LIMIT_EXCEEDED"
+msgstr ""
+
+msgid "STEAM_ERROR_DUPLICATE_NAME"
+msgstr ""
+
+msgid "STEAM_ERROR_FILE_NOT_FOUND"
+msgstr ""
+
+msgid "STEAM_ERROR_INSUFFICIENT_PRIVILEGE"
+msgstr ""
+
+msgid "STEAM_ERROR_INVALID_PARAMETER"
+msgstr ""
+
+msgid "STEAM_ERROR_LOCKING_FAILED"
+msgstr ""
+
+msgid "STEAM_ERROR_NOT_LOGGED_IN"
+msgstr ""
+
+msgid "STEAM_ERROR_TIMEOUT"
+msgstr ""
+
+msgid "STEAM_ERROR_UNAVAILABLE"
+msgstr ""
+
+msgid "STEAM_ERROR_UNKNOWN"
+msgstr ""
+
+msgid "STEAM_INIT_FAILED"
+msgstr ""
+
+msgid "STEAM_INIT_FAILED_DESCRIPTION"
+msgstr ""
+
+msgid "STEAM_TOOLTIP"
+msgstr ""
+
+msgid "STEM_CELL_NAME"
+msgstr ""
+
+msgid "STOP"
+msgstr ""
+
+msgid "STORAGE"
+msgstr ""
+
+msgid "STORAGE_COLON"
+msgstr ""
+
+msgid "STORAGE_STATISTICS_SECONDS_OF_COMPOUND"
+msgstr ""
+
+msgid "STORE_LOGGED_IN_AS"
+msgstr ""
+
+msgid "STRAIN_BAR_TOOLTIP"
+msgstr ""
+
+msgid "STRAIN_BAR_VISIBILITY"
+msgstr ""
+
+msgid "STRATEGY_STAGES"
+msgstr ""
+
+msgid "STRICT_NICHE_COMPETITION"
+msgstr ""
+
+msgid "STRUCTURAL"
+msgstr ""
+
+msgid "STRUCTURE"
+msgstr ""
+
+msgid "STRUCTURE_ASCENSION_GATE"
+msgstr ""
+
+msgid "STRUCTURE_DYSON_SWARM"
+msgstr ""
+
+msgid "STRUCTURE_HAS_REQUIRED_RESOURCES_TO_BUILD"
+msgstr ""
+
+msgid "STRUCTURE_HUNTER_GATHERER_LODGE"
+msgstr ""
+
+msgid "STRUCTURE_IN_PROGRESS_CONSTRUCTION"
+msgstr ""
+
+msgid "STRUCTURE_REQUIRED_RESOURCES_TO_FINISH"
+msgstr ""
+
+msgid "STRUCTURE_SELECTION_MENU_ENTRY"
+msgstr ""
+
+msgid "STRUCTURE_SELECTION_MENU_ENTRY_NOT_ENOUGH_RESOURCES"
+msgstr ""
+
+msgid "STRUCTURE_SOCIETY_CENTER"
+msgstr ""
+
+msgid "STRUCTURE_STEAM_POWERED_FACTORY"
+msgstr ""
+
+msgid "SUCCESSFULLY_PERFORM_ENDOSYMBIOSIS"
+msgstr ""
+
+msgid "SUCCESSFUL_KILL"
+msgstr ""
+
+msgid "SUCCESSFUL_SCAVENGE"
+msgstr ""
+
+msgid "SUCCESS_BUT_MISSING_ID"
+msgstr ""
+
+msgid "SUICIDE_BUTTON_TOOLTIP"
+msgstr ""
+
+msgid "SUNLIGHT"
+msgstr ""
+
+msgid "SUPPORTER_PATRONS"
+msgstr ""
+
+msgid "SURVIVAL_TITLE"
+msgstr ""
+
+msgid "SURVIVE_WITH_A_NUCLEUS"
+msgstr ""
+
+msgid "SWITCH_TO_FRONT_CAMERA"
+msgstr ""
+
+msgid "SWITCH_TO_RIGHT_CAMERA"
+msgstr ""
+
+msgid "SWITCH_TO_TOP_CAMERA"
+msgstr ""
+
+msgid "SYSREQ"
+msgstr ""
+
+#, fuzzy
+msgid "TAB_CHANGE_BLOCKED_WHILE_ACTION_IN_PROGRESS"
+msgstr "Hành động bị chặn do đang có hành động khác diễn ra"
+
+msgid "TAB_SECONDARY_SWITCH_LEFT"
+msgstr ""
+
+msgid "TAB_SECONDARY_SWITCH_RIGHT"
+msgstr ""
+
+msgid "TAB_SWITCH_LEFT"
+msgstr ""
+
+msgid "TAB_SWITCH_RIGHT"
+msgstr ""
+
+msgid "TAGS_IS_WHITESPACE"
+msgstr ""
+
+msgid "TAKE_SCREENSHOT"
+msgstr ""
+
+msgid "TARGET_TYPE_COLON"
+msgstr ""
+
+msgid "TASTE_THE_SUN"
+msgstr "Nếm vị Mặt Trời"
+
+msgid "TASTY_RADIATION"
+msgstr ""
+
+msgid "TECHNOLOGY_ASCENSION"
+msgstr ""
+
+msgid "TECHNOLOGY_HUNTER_GATHERING"
+msgstr ""
+
+msgid "TECHNOLOGY_LEVEL_ADVANCED_SPACE"
+msgstr ""
+
+msgid "TECHNOLOGY_LEVEL_INDUSTRIAL"
+msgstr ""
+
+msgid "TECHNOLOGY_LEVEL_PRE_SOCIETY"
+msgstr ""
+
+msgid "TECHNOLOGY_LEVEL_PRIMITIVE"
+msgstr ""
+
+msgid "TECHNOLOGY_LEVEL_SCIFI"
+msgstr ""
+
+msgid "TECHNOLOGY_LEVEL_SPACE_AGE"
+msgstr ""
+
+msgid "TECHNOLOGY_REQUIRED_LEVEL"
+msgstr ""
+
+msgid "TECHNOLOGY_ROCKETRY"
+msgstr ""
+
+msgid "TECHNOLOGY_SIMPLE_STONE_TOOLS"
+msgstr ""
+
+msgid "TECHNOLOGY_SOCIETY_CENTER"
+msgstr ""
+
+msgid "TECHNOLOGY_STEAM_POWER"
+msgstr ""
+
+msgid "TECHNOLOGY_UNLOCKED_NOTICE"
+msgstr ""
+
+msgid "TEMPERATURE"
+msgstr ""
+
+msgid "TEMPERATURE_SHORT"
+msgstr ""
+
+#, fuzzy
+msgid "TEMPERATURE_TOLERANCE_RANGE"
+msgstr "(tốc độ mà loài AI đột biến)"
+
+msgid "TEMPERATURE_TOLERANCE_TOOLTIP"
+msgstr ""
+
+msgid "TEMPERATURE_UNIT_CELSIUS"
+msgstr ""
+
+msgid "TESTING_TEAM"
+msgstr ""
+
+msgid "THANKS_FOR_BUYING_THRIVE_2"
+msgstr ""
+"Cảm ơn bạn đã hỗ trợ phát triển Thrive bằng cách mua bản này từ [color=#3796e1][url={0}]{1}[/url][/color]!\n"
+"\n"
+"Tốc độ phát triển tiếp tục của Thrive phụ thuộc vào mức độ hỗ trợ chúng tôi nhận được. Bạn có thể tìm hiểu thêm tại [color=#3796e1][url={2}]trang web của chúng tôi[/url][/color] hoặc qua các mạng xã hội liên kết ở góc trái dưới màn hình.\n"
+"\n"
+"Nếu muốn xem Thrive Launcher trước khi khởi động Thrive, hãy sử dụng nút trong menu chính để thoát về launcher và tắt chế độ liền mạch trong tùy chọn của launcher."
+
+msgid "THANKS_FOR_PLAYING"
+msgstr ""
+
+msgid "THANK_YOU_TITLE"
+msgstr ""
+
+msgid "THEORY_TEAM"
+msgstr ""
+
+msgid "THERMOPLAST"
+msgstr ""
+
+msgid "THERMOPLAST_DESCRIPTION"
+msgstr ""
+
+msgid "THERMOPLAST_PROCESSES_DESCRIPTION"
+msgstr ""
+
+msgid "THERMOSYNTHASE"
+msgstr ""
+
+msgid "THERMOSYNTHASE_DESCRIPTION"
+msgstr ""
+
+msgid "THERMOSYNTHASE_PROCESSES_DESCRIPTION"
+msgstr ""
+
+msgid "THERMOSYNTHESIS"
+msgstr ""
+
+msgid "THE_DISTURBANCE"
+msgstr ""
+
+#, fuzzy
+msgid "THE_EDITOR"
+msgstr "Trình chỉnh sửa 3D"
+
+msgid "THE_PATCH_MAP_BUTTON"
+msgstr ""
+
+msgid "THE_WORLD_TITLE"
+msgstr ""
+
+msgid "THIS_IS_LOCAL_MOD"
+msgstr ""
+
+msgid "THIS_IS_WORKSHOP_MOD"
+msgstr ""
+
+msgid "THREADS"
+msgstr ""
+
+msgid "THRIVEOPEDIA"
+msgstr ""
+
+msgid "THRIVEOPEDIA_CURRENT_WORLD_PAGE_TITLE"
+msgstr ""
+
+msgid "THRIVEOPEDIA_EVOLUTIONARY_TREE_PAGE_TITLE"
+msgstr ""
+
+msgid "THRIVEOPEDIA_EXTINCT_SPECIES_TEXT"
+msgstr ""
+
+msgid "THRIVEOPEDIA_HINT_IN_GAME"
+msgstr ""
+
+msgid "THRIVEOPEDIA_HOME_INFO"
+msgstr ""
+
+msgid "THRIVEOPEDIA_HOME_PAGE_TITLE"
+msgstr ""
+
+msgid "THRIVEOPEDIA_MUSEUM_PAGE_SEARCHTAGS"
+msgstr ""
+
+msgid "THRIVEOPEDIA_MUSEUM_PAGE_TITLE"
+msgstr ""
+
+msgid "THRIVEOPEDIA_ORGANELLE_SEARCHTAGS"
+msgstr ""
+
+msgid "THRIVEOPEDIA_PAGE_EXTINCT_SPECIES"
+msgstr ""
+
+msgid "THRIVEOPEDIA_PATCH_MAP_PAGE_SEARCHTAGS"
+msgstr ""
+
+msgid "THRIVEOPEDIA_PATCH_MAP_PAGE_TITLE"
+msgstr ""
+
+msgid "THRIVEOPEDIA_SPECIES_EVOLUTIONARY_LINK_EXPLANATION"
+msgstr ""
+
+msgid "THRIVEOPEDIA_SPECIES_PAGE"
+msgstr ""
+
+msgid "THRIVEOPEDIA_SPECIES_PAGE_INTRO"
+msgstr ""
+
+msgid "THRIVEOPEDIA_SPECIES_PAGE_INTRO_TEXT"
+msgstr ""
+
+msgid "THRIVEOPEDIA_SPECIES_PAGE_NO_PINNED_SPECIES"
+msgstr ""
+
+msgid "THRIVEOPEDIA_SPECIES_PAGE_PINNED_SECTION_TITLE"
+msgstr ""
+
+msgid "THRIVEOPEDIA_SPECIES_PAGE_SEARCHTAGS"
+msgstr ""
+
+msgid "THRIVEOPEDIA_WORLD_SPECIES_SEARCHTAGS"
+msgstr ""
+
+msgid "THRIVEOPEDIA_WORLD_SPECIES_TITLE"
+msgstr ""
+
+msgid "THRIVE_LICENSES"
+msgstr ""
+
+msgid "THRIVIN_ACHIEVEMENT"
+msgstr ""
+
+msgid "THRUST_FORCE"
+msgstr ""
+
+msgid "THYLAKOIDS"
+msgstr ""
+
+msgid "THYLAKOIDS_DESCRIPTION"
+msgstr ""
+
+msgid "TIDEPOOL"
+msgstr ""
+
+msgid "TIMELINE"
+msgstr ""
+
+msgid "TIMELINE_GLOBAL_FILTER_TOOLTIP"
+msgstr ""
+
+msgid "TIMELINE_LOCAL_FILTER_TOOLTIP"
+msgstr ""
+
+msgid "TIMELINE_NICHE_FILL"
+msgstr ""
+
+msgid "TIMELINE_PLAYER_MIGRATED"
+msgstr ""
+
+msgid "TIMELINE_PLAYER_MIGRATED_TO"
+msgstr ""
+
+msgid "TIMELINE_SELECTION_PRESSURE_SPLIT"
+msgstr ""
+
+msgid "TIMELINE_SPECIES_BECAME_MULTICELLULAR"
+msgstr ""
+
+msgid "TIMELINE_SPECIES_EXTINCT"
+msgstr ""
+
+msgid "TIMELINE_SPECIES_EXTINCT_LOCAL"
+msgstr ""
+
+msgid "TIMELINE_SPECIES_FOLLOWED"
+msgstr ""
+
+msgid "TIMELINE_SPECIES_MIGRATED_FROM"
+msgstr ""
+
+msgid "TIMELINE_SPECIES_MIGRATED_TO"
+msgstr ""
+
+msgid "TIMELINE_SPECIES_POPULATION_DECREASE"
+msgstr ""
+
+msgid "TIMELINE_SPECIES_POPULATION_INCREASE"
+msgstr ""
+
+msgid "TIME_INDICATOR_TOOLTIP"
+msgstr ""
+
+msgid "TIME_OF_DAY"
+msgstr ""
+
+msgid "TITLE_COLON"
+msgstr ""
+
+msgid "TOGGLE_BINDING"
+msgstr ""
+
+msgid "TOGGLE_BINDING_TOOLTIP"
+msgstr ""
+
+msgid "TOGGLE_DEBUG_CONSOLE"
+msgstr ""
+
+msgid "TOGGLE_DEBUG_PANEL"
+msgstr ""
+
+msgid "TOGGLE_ENGULF"
+msgstr ""
+
+msgid "TOGGLE_ENGULF_TOOLTIP"
+msgstr ""
+
+msgid "TOGGLE_FAST_MODE"
+msgstr ""
+
+msgid "TOGGLE_FPS"
+msgstr ""
+
+msgid "TOGGLE_FULLSCREEN"
+msgstr ""
+
+msgid "TOGGLE_HEAT_VIEW_TOOLTIP"
+msgstr ""
+
+msgid "TOGGLE_HUD_HIDE"
+msgstr ""
+
+msgid "TOGGLE_INVENTORY"
+msgstr ""
+
+msgid "TOGGLE_METRICS"
+msgstr ""
+
+msgid "TOGGLE_MUCOCYST_DEFENCE"
+msgstr ""
+
+msgid "TOGGLE_NAVIGATION_TREE"
+msgstr ""
+
+msgid "TOGGLE_PAUSE"
+msgstr ""
+
+msgid "TOGGLE_UNBINDING"
+msgstr ""
+
+msgid "TOLERANCES_TOO_HIGH_PRESSURE"
+msgstr ""
+
+msgid "TOLERANCES_TOO_HIGH_TEMPERATURE"
+msgstr ""
+
+msgid "TOLERANCES_TOO_LOW_OXYGEN_PROTECTION"
+msgstr ""
+
+msgid "TOLERANCES_TOO_LOW_PRESSURE"
+msgstr ""
+
+msgid "TOLERANCES_TOO_LOW_TEMPERATURE"
+msgstr ""
+
+msgid "TOLERANCES_TOO_LOW_UV_PROTECTION"
+msgstr ""
+
+msgid "TOLERANCE_DETAIL_TEXT"
+msgstr ""
+
+msgid "TOLERANCE_FROM_ORGANELLES_TOOLTIP"
+msgstr ""
+
+msgid "TOLERANCE_RANGE_LABEL"
+msgstr ""
+
+msgid "TOLERANCE_UPKEEP_COST"
+msgstr ""
+
+msgid "TOOLS"
+msgstr ""
+
+msgid "TOOL_HAND_AXE"
+msgstr ""
+
+msgid "TOTAL_GATHERED_ENERGY_COLON"
+msgstr ""
+
+msgid "TOTAL_SAVES"
+msgstr ""
+
+msgid "TOXIN_CHANNEL_INHIBITOR"
+msgstr ""
+
+msgid "TOXIN_CHANNEL_INHIBITOR_DESCRIPTION"
+msgstr ""
+
+msgid "TOXIN_COMPOUND"
+msgstr ""
+
+msgid "TOXIN_CYTOTOXIN"
+msgstr ""
+
+msgid "TOXIN_CYTOTOXIN_DESCRIPTION"
+msgstr ""
+
+msgid "TOXIN_FIRE_RATE_TOXICITY_COLON"
+msgstr ""
+
+msgid "TOXIN_MACROLIDE"
+msgstr ""
+
+msgid "TOXIN_MACROLIDE_DESCRIPTION"
+msgstr ""
+
+msgid "TOXIN_OXYGEN_METABOLISM_INHIBITOR"
+msgstr ""
+
+msgid "TOXIN_OXYGEN_METABOLISM_INHIBITOR_DESCRIPTION"
+msgstr ""
+
+msgid "TOXIN_OXYTOXY_DESCRIPTION"
+msgstr ""
+
+msgid "TOXIN_PREFER_FIRE_RATE"
+msgstr ""
+
+msgid "TOXIN_PREFER_TOXICITY"
+msgstr ""
+
+msgid "TOXIN_PROPERTIES_HEADING"
+msgstr ""
+
+msgid "TOXIN_RESISTANCE"
+msgstr ""
+
+msgid "TOXIN_TOXICITY_CUSTOMIZATION_TOOLTIP"
+msgstr ""
+
+msgid "TOXIN_TYPE_COLON"
+msgstr ""
+
+msgid "TOXIN_TYPE_CUSTOMIZATION_EXPLANATION"
+msgstr ""
+
+msgid "TOXIN_VACUOLE"
+msgstr ""
+
+msgid "TOXIN_VACUOLE_DESCRIPTION"
+msgstr ""
+
+msgid "TOXIN_VACUOLE_PROCESSES_DESCRIPTION"
+msgstr ""
+
+msgid "TOXISOME"
+msgstr ""
+
+msgid "TOXISOME_DESCRIPTION"
+msgstr ""
+
+msgid "TRANSLATORS"
+msgstr ""
+
+msgid "TRANSPARENCY"
+msgstr ""
+
+msgid "TRILLION_ABBREVIATION"
+msgstr ""
+
+msgid "TRY_FOSSILISING_SOME_SPECIES"
+msgstr ""
+
+msgid "TRY_MAKING_A_SAVE"
+msgstr ""
+
+msgid "TRY_TAKING_SOME_SCREENSHOTS"
+msgstr ""
+
+msgid "TUTORIAL"
+msgstr "Hướng dẫn"
+
+msgid "TUTORIAL_MICROBE_EDITOR_ATP_BALANCE_INTRO"
+msgstr ""
+"Thanh ATP bên phải cho thấy lượng [thrive:compound type=\"atp\"][/thrive:compound] tế bào sản xuất so với tiêu thụ. Nếu thanh trên ngắn hơn thanh dưới, bạn chưa tạo đủ [thrive:compound type=\"atp\"][/thrive:compound].\n"
+"\n"
+"Thanh dưới bao gồm chi phí [b]điều chỉnh thẩm thấu[/b] [thrive:icon]OsmoIcon[/thrive:icon] và chi phí [b]di chuyển[/b] [thrive:icon]MovementIcon[/thrive:icon]. [b]Điều chỉnh thẩm thấu[/b] [thrive:icon]OsmoIcon[/thrive:icon] là [u]chi phí cơ bản để tồn tại[/u]. Mỗi bộ phận bạn thêm sẽ làm tăng chi phí này. Bạn không phải trả chi phí [b]di chuyển[/b] [thrive:icon]MovementIcon[/thrive:icon] khi không di chuyển.\n"
+"\n"
+"Nếu sản xuất [thrive:compound type=\"atp\"][/thrive:compound] của bạn âm, hãy tăng sản xuất hoặc thêm [b]bộ lưu trữ[/b] [thrive:icon]StorageIcon[/thrive:icon] để di chuyển bật nhảy."
+
+msgid "TUTORIAL_MICROBE_EDITOR_AUTO-EVO_PREDICTION"
+msgstr ""
+"Bảng này hiển thị dự đoán năng lượng thu thập tổng cộng trong tương lai của bạn (và dân số trong ngoặc). Các con số này được lấy từ mô phỏng [b]auto-evo[/b].\n"
+"\n"
+"Chúng không tính đến hiệu suất cá nhân của bạn. Vì vậy trong bản vá hiện tại, các số cuối cùng sẽ khác so với khi chỉ dựa vào auto-evo. Dân số loài của bạn giảm mỗi khi tế bào chết, và tăng mỗi khi bạn vào cửa sổ chỉnh sửa.\n"
+"\n"
+"Bạn nên cố gắng duy trì các con số này ngay cả trong các bản vá mà bạn không tham gia trực tiếp.\n"
+"\n"
+"Bạn có thể xem thông tin chi tiết hơn về dự đoán bằng cách [b]nhấn nút dấu hỏi trong bảng. Nhấn để tiếp tục.[/b]"
+
+msgid "TUTORIAL_MICROBE_EDITOR_CELL_TEXT"
+msgstr ""
+"Đây là [b]trình chỉnh sửa vi sinh vật[/b], nơi bạn có thể tiến hóa loài mình bằng cách tiêu tốn [b]điểm đột biến[/b] (MP) [thrive:icon]MP[/thrive:icon]. Mỗi thế hệ bạn luôn có [b]100 MP[/b] [thrive:icon]MP[/thrive:icon] để chi tiêu, vì vậy đừng lo lưu trữ!\n"
+"\n"
+"Hình lục giác ở trung tâm màn hình là loài của bạn. Hiện nó chỉ là một vi sinh vật đơn giản.\n"
+"\n"
+"Để tiếp tục, chọn một bộ phận từ bảng bên trái. Sau đó nhấp chuột trái cạnh hình lục giác để đặt. Bạn có thể xoay các bộ phận bằng [thrive:input]e_rotate_left[/thrive:input] và [thrive:input]e_rotate_right[/thrive:input].\n"
+"\n"
+"Một bước tiến hóa an toàn đầu tiên là thêm 1–2 miếng tế bào chất hoặc [b]hydrogenase[/b] vào loài của bạn."
+
+msgid "TUTORIAL_MICROBE_EDITOR_CHEMORECEPTOR"
+msgstr ""
+"Bạn có thể thêm một bào quan [b]chemoreceptor[/b] vào tế bào.\n"
+"\n"
+"Chemoreceptor tăng khả năng cảm nhận môi trường của loài bạn.\n"
+"\n"
+"Đặt một cái sẽ cho phép bạn phát hiện các hợp chất như [thrive:compound type=\"glucose\"][/thrive:compound] và dẫn đường tới chúng. Nó cũng có thể dùng để phát hiện tế bào của các loài khác."
+
+msgid "TUTORIAL_MICROBE_EDITOR_COMPOUND_BALANCES"
+msgstr ""
+"Đây là màn hình cân bằng hợp chất. Nó hiển thị tổng lượng sử dụng và sản xuất hợp chất của tất cả các quá trình tế bào.\n"
+"\n"
+"Đây là công cụ rất quan trọng để kiểm tra hiệu quả của các cơ quan tế bào không sản xuất trực tiếp [thrive:compound type=\"atp\"][/thrive:compound] vì chúng [b]sẽ không xuất hiện[/b] trên thanh cân bằng ATP.\n"
+"\n"
+"Ví dụ, quá trình quang hợp có thể cân bằng bằng màn hình này; cần có đủ lượng glucose do [b]quang hợp[/b] tạo ra để có cân bằng dương cho [thrive:compound type=\"glucose\"][/thrive:compound] nhằm tạo ra một thực vật thành công.\n"
+"\n"
+"Hiểu rằng một số cơ quan tế bào tạo ra [u]sản phẩm trung gian[/u] mà chỉ [i]sau đó[/i] được chuyển đổi thành [thrive:compound type=\"atp\"][/thrive:compound] là khái niệm then chốt trong các đường chuyển hoá nâng cao. Thời gian lưu trữ dưới màn hình này cũng sẽ trở nên quan trọng đối với các tế bào tiên tiến."
+
+msgid "TUTORIAL_MICROBE_EDITOR_DIGESTION_STAT"
+msgstr ""
+"Các thống kê tốc độ và hiệu quả tiêu hoá có thể xem ở phía dưới bảng Thống kê Sinh vật.\n"
+"\n"
+"Tăng các thống kê này làm cho [u]săn lùng trở nên hiệu quả hơn[/u]. Lysosome cũng có thể được chỉnh sửa để cung cấp các [b]enzyme[/b] khác nhau.\n"
+"\n"
+"Các loại enzyme mới cho phép ăn các loại mồi khác mà có thể không chịu được tiêu hoá cơ bản. Mỗi loại enzyme có chỉ số hiệu quả riêng.\n"
+"\n"
+"Bạn có thể xem hiệu quả từng loại bằng cách di chuột qua chỉ số hiệu quả. Chuyên môn hoá một loại tăng hiệu quả nhưng giảm đa dạng mồi."
+
+msgid "TUTORIAL_MICROBE_EDITOR_ENDING_TEXT"
+msgstr ""
+"Thích nghi khó khăn. Có nhiều nguồn [thrive:compound type=\"atp\"][/thrive:compound], nhưng không phải nơi nào cũng dùng được. Bạn có thể dùng mọi tab và bảng ở đây để đưa ra quyết định sáng suốt nhất, hoặc chỉ thử một cách và xem kết quả!\n"
+"\n"
+"Nhớ nhé: [u]nếu bạn không tạo đủ [thrive:compound type=\"atp\"][/thrive:compound] thì sẽ không sống sót[/u].\n"
+"\n"
+"Một lối sống tìm [thrive:compound type=\"glucose\"][/thrive:compound] và chuyển thành [thrive:compound type=\"atp\"][/thrive:compound] sẽ hiện tại hiệu quả, nhưng glucose tự nhiên sẽ giảm theo mỗi thế hệ.\n"
+"\n"
+"Cuối cùng, bạn có thể đổi tên loài bằng cách nhấn vào tên ở góc trái dưới và chỉnh sửa văn bản."
+
+msgid "TUTORIAL_MICROBE_EDITOR_FLAGELLUM"
+msgstr ""
+"[b]Flagella[/b] đẩy vi sinh vật của bạn theo hướng ngược lại với vị trí chúng được đặt.\n"
+"\n"
+"Đặt một sợi lông trên mặt đối diện với mũi tên tiến sẽ đẩy vi sinh vật của bạn tiến về phía trước. [b]Slime Jets[/b] cũng được đặt tương tự.\n"
+"\n"
+"Flagella tiêu thụ rất nhiều [thrive:compound type=\"atp\"][/thrive:compound], vì vậy chúng không phù hợp với các tế bào nhỏ.\n"
+"\n"
+"Một cách khác để tăng nhẹ [b]tốc độ di chuyển[/b] [thrive:icon]MovementIcon[/thrive:icon] là làm màng tế bào mềm hơn trong [u]tab màng[/u]."
+
+msgid "TUTORIAL_MICROBE_EDITOR_FOOD_CHAIN"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_EDITOR_MIGRATION"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_EDITOR_MODIFY_ORGANELLE"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_EDITOR_NEGATIVE_ATP_BALANCE"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_EDITOR_NO_CHANGES_MADE"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_EDITOR_OPEN_TOLERANCES"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_EDITOR_PATCH_TEXT"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_EDITOR_REMOVE_ORGANELLE_TEXT"
+msgstr ""
+"Việc gỡ bỏ bào tử cũng tiêu tốn [b]MP[/b] [thrive:icon]MP[/thrive:icon] vì đó là một đột biến của loài bạn, [u]trừ khi chúng được đặt trong phiên chỉnh sửa hiện tại[/u].\n"
+"\n"
+"Bạn có thể nhấp chuột phải vào bào tử để mở [b]menu bào tử[/b] và chọn tùy chọn xóa để loại bỏ chúng.\n"
+"\n"
+"Nếu bạn phạm sai lầm, bạn có thể hoàn tác bất kỳ thay đổi nào trong trình chỉnh sửa.\n"
+"\n"
+"Nhấn nút hoàn tác để tiếp tục."
+
+msgid "TUTORIAL_MICROBE_EDITOR_SELECT_ORGANELLE_TEXT"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_EDITOR_STAY_SMALL"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_EDITOR_TOLERANCES_TAB"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_STAGE_EDITOR_BUTTON_TUTORIAL"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_STAGE_ENGULFED_TEXT"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_STAGE_ENGULFMENT_FULL_TEXT"
+msgstr ""
+
+#, fuzzy
+msgid "TUTORIAL_MICROBE_STAGE_ENGULFMENT_SEARCH_TEXT"
+msgstr ""
+"Thích nghi khó khăn. Có nhiều nguồn [thrive:compound type=\"atp\"][/thrive:compound], nhưng không phải nơi nào cũng dùng được. Bạn có thể dùng mọi tab và bảng ở đây để đưa ra quyết định sáng suốt nhất, hoặc chỉ thử một cách và xem kết quả!\n"
+"\n"
+"Nhớ nhé: [u]nếu bạn không tạo đủ [thrive:compound type=\"atp\"][/thrive:compound] thì sẽ không sống sót[/u].\n"
+"\n"
+"Một lối sống tìm [thrive:compound type=\"glucose\"][/thrive:compound] và chuyển thành [thrive:compound type=\"atp\"][/thrive:compound] sẽ hiện tại hiệu quả, nhưng glucose tự nhiên sẽ giảm theo mỗi thế hệ.\n"
+"\n"
+"Cuối cùng, bạn có thể đổi tên loài bằng cách nhấn vào tên ở góc trái dưới và chỉnh sửa văn bản."
+
+msgid "TUTORIAL_MICROBE_STAGE_ENGULFMENT_TEXT"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_STAGE_ENVIRONMENT_PANEL"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_STAGE_HELP_MENU_AND_ZOOM"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_STAGE_LEAVE_COLONY_TEXT"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_STAGE_MEMBER_DIED"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_STAGE_OPEN_PROCESS_PANEL"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_STAGE_PAUSING"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_STAGE_PROCESS_PANEL"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_STAGE_REPRODUCE_TEXT"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_STAGE_RESOURCE_SPLIT"
+msgstr ""
+
+msgid "TUTORIAL_MICROBE_STAGE_UNBIND_TEXT"
+msgstr ""
+
+msgid "TUTORIAL_MULTICELLULAR_STAGE_WELCOME"
+msgstr ""
+
+msgid "TUTORIAL_REPLAY_ALL_EXPLANATION"
+msgstr "Tất cả các hướng dẫn sẽ được hiển thị lại. Khi tùy chọn này tắt, chỉ những hướng dẫn chưa từng xuất hiện mới được hiển thị. Việc tắt tùy chọn này vẫn an toàn ngay cả khi bạn chơi lần đầu."
+
+msgid "TUTORIAL_VIEW_NOW"
+msgstr ""
+
+msgid "TWO_TIMES"
+msgstr ""
+
+msgid "TYPE_COLON"
+msgstr ""
+
+msgid "ULTIMATE_CELLULAR_FIREPOWER"
+msgstr ""
+
+#, fuzzy
+msgid "ULTIMATE_CELLULAR_FIREPOWER_DESCRIPTION"
+msgstr "Cellulase cho phép tế bào phá vỡ màng cellulose. Mỗi lần thêm sẽ tăng hiệu quả."
+
+#, fuzzy
+msgid "ULTIMATE_CELLULAR_FIREPOWER_PROGRESS"
+msgstr "Cellulase cho phép tế bào phá vỡ màng cellulose. Mỗi lần thêm sẽ tăng hiệu quả."
+
+#, fuzzy
+msgid "ULTIMATE_COLONY"
+msgstr "Nghệ sĩ:"
+
+#, fuzzy
+msgid "ULTIMATE_COLONY_DESCRIPTION"
+msgstr "Chemoplast là cấu trúc màng kép chứa protein có khả năng chuyển đổi [thrive:compound type=\"hydrogensulfide\"][/thrive:compound], khí [thrive:compound type=\"carbondioxide\"][/thrive:compound] và nước thành [thrive:compound type=\"glucose\"][/thrive:compound] trong quá trình gọi là [b]khổng sinh sulfua hydrogen[/b]. Tốc độ sản xuất [thrive:compound type=\"glucose\"][/thrive:compound] của nó tỉ lệ với nồng độ [thrive:compound type=\"carbondioxide\"][/thrive:compound]."
+
+#, fuzzy
+msgid "ULTIMATE_COLONY_PROGRESS"
+msgstr "Nghệ sĩ:"
+
+msgid "UNAPPLIED_MOD_CHANGES"
+msgstr ""
+
+msgid "UNAPPLIED_MOD_CHANGES_DESCRIPTION"
+msgstr ""
+
+msgid "UNBIND_ALL"
+msgstr ""
+
+msgid "UNBIND_ALL_TOOLTIP"
+msgstr ""
+
+msgid "UNBIND_HELP_TEXT"
+msgstr ""
+
+msgid "UNCERTAIN_VERSION_WARNING"
+msgstr ""
+
+msgid "UNDERWATERCAVE"
+msgstr ""
+
+msgid "UNDERWATER_VENT_ERUPTION"
+msgstr ""
+
+msgid "UNDERWATER_VENT_ERUPTION_IN"
+msgstr ""
+
+msgid "UNDISCOVERED_ORGANELLES"
+msgstr ""
+
+msgid "UNDISCOVERED_PATCH"
+msgstr ""
+
+msgid "UNDO"
+msgstr ""
+
+msgid "UNDO_THE_LAST_ACTION"
+msgstr "Hoàn tác hành động cuối cùng"
+
+msgid "UNHANDLED_ERROR_COUNT"
+msgstr ""
+
+msgid "UNHANDLED_ERROR_DESCRIPTION"
+msgstr ""
+
+msgid "UNHANDLED_ERROR_TITLE"
+msgstr ""
+
+msgid "UNIT_ACTION_CONSTRUCT"
+msgstr ""
+
+msgid "UNIT_ACTION_MOVE"
+msgstr ""
+
+msgid "UNIT_ADVANCED_SPACESHIP"
+msgstr ""
+
+msgid "UNIT_SIMPLE_ROCKET"
+msgstr ""
+
+msgid "UNKNOWN"
+msgstr ""
+
+msgid "UNKNOWN_DISPLAY_DRIVER"
+msgstr ""
+
+msgid "UNKNOWN_MOUSE"
+msgstr ""
+
+msgid "UNKNOWN_ORGANELLE_SYMBOL"
+msgstr ""
+
+msgid "UNKNOWN_PATCH"
+msgstr ""
+
+msgid "UNKNOWN_SHORT"
+msgstr ""
+
+msgid "UNKNOWN_VERSION"
+msgstr ""
+
+msgid "UNKNOWN_WORKSHOP_ID"
+msgstr ""
+
+msgid "UNLIMIT_GROWTH_SPEED"
+msgstr ""
+
+msgid "UNLOCKED_NEW_ORGANELLE"
+msgstr ""
+
+msgid "UNLOCK_ALL_ORGANELLES"
+msgstr ""
+
+msgid "UNLOCK_CONDITION_ATP_PRODUCTION_ABOVE"
+msgstr ""
+
+msgid "UNLOCK_CONDITION_COMPOUND_IS_ABOVE"
+msgstr ""
+
+msgid "UNLOCK_CONDITION_COMPOUND_IS_BELOW"
+msgstr ""
+
+msgid "UNLOCK_CONDITION_COMPOUND_IS_BETWEEN"
+msgstr ""
+
+msgid "UNLOCK_CONDITION_DIGESTED_MICROBES_ABOVE"
+msgstr ""
+
+msgid "UNLOCK_CONDITION_ENGULFED_MICROBES_ABOVE"
+msgstr ""
+
+msgid "UNLOCK_CONDITION_EXCESS_ATP_ABOVE"
+msgstr ""
+
+msgid "UNLOCK_CONDITION_PLAYER_DAMAGE_RECEIVED"
+msgstr ""
+
+msgid "UNLOCK_CONDITION_PLAYER_DAMAGE_RECEIVED_SOURCE"
+msgstr ""
+
+msgid "UNLOCK_CONDITION_PLAYER_DEATH_COUNT_ABOVE"
+msgstr ""
+
+msgid "UNLOCK_CONDITION_REPRODUCED_WITH"
+msgstr ""
+
+msgid "UNLOCK_CONDITION_REPRODUCED_WITH_IN_A_ROW"
+msgstr ""
+
+msgid "UNLOCK_CONDITION_REPRODUCE_IN_BIOME"
+msgstr ""
+
+msgid "UNLOCK_CONDITION_SPEED_BELOW"
+msgstr ""
+
+msgid "UNLOCK_WITH_ANY_OF_FOLLOWING"
+msgstr ""
+
+msgid "UNSAVED_CHANGE_WARNING"
+msgstr ""
+
+msgid "UNTITLED"
+msgstr ""
+
+msgid "UNUSED_CELL_TYPE_IN_BODY_PLAN_ERROR"
+msgstr ""
+
+#, fuzzy
+msgid "UNUSED_CELL_TYPE_IN_BODY_PLAN_ERROR_TITLE"
+msgstr "Không thể xóa Loại Ô đã dùng"
+
+msgid "UPGRADE_CILIA_PULL"
+msgstr ""
+
+msgid "UPGRADE_CILIA_PULL_DESCRIPTION"
+msgstr ""
+
+msgid "UPGRADE_COST"
+msgstr ""
+
+msgid "UPGRADE_DESCRIPTION_NONE"
+msgstr ""
+
+msgid "UPGRADE_NAME_NONE"
+msgstr ""
+
+msgid "UPGRADE_PILUS_INJECTISOME"
+msgstr ""
+
+msgid "UPGRADE_PILUS_INJECTISOME_DESCRIPTION"
+msgstr ""
+
+msgid "UPGRADE_SLIME_JET_MUCOCYST"
+msgstr ""
+
+msgid "UPGRADE_SLIME_JET_MUCOCYST_DESCRIPTION"
+msgstr ""
+
+msgid "UPLOAD"
+msgstr ""
+
+msgid "UPLOADING_DOT_DOT_DOT"
+msgstr ""
+
+msgid "UPLOAD_SUCCEEDED"
+msgstr ""
+
+msgid "UPSCALE_BILINEAR"
+msgstr ""
+
+msgid "UPSCALE_FSR_1"
+msgstr ""
+
+msgid "UPSCALE_FSR_22"
+msgstr ""
+
+msgid "UPSCALE_METHOD"
+msgstr ""
+
+msgid "UPSCALE_SHARPENING_FSR"
+msgstr ""
+
+msgid "UPWELLING_EVENT"
+msgstr ""
+
+msgid "USED_LIBRARIES_LICENSES"
+msgstr ""
+
+msgid "USED_RENDERER_NAME"
+msgstr ""
+
+msgid "USES_FEATURE"
+msgstr ""
+
+msgid "USE_A_CUSTOM_USERNAME"
+msgstr ""
+
+msgid "USE_DISK_CACHE"
+msgstr ""
+
+msgid "USE_MANUAL_THREAD_COUNT"
+msgstr ""
+
+msgid "USE_MANUAL_THREAD_COUNT_NATIVE"
+msgstr ""
+
+msgid "USE_SPECIES_AUTOMATIC_LAYOUT"
+msgstr ""
+
+#, fuzzy
+msgid "USE_SPECIES_AUTOMATIC_LAYOUT_EXPLANATION"
+msgstr "Nếu vi sinh vật hiện tại của bạn không thể sống sót trong môi trường này, bạn có thể quay lại lần trước khi ở trong trình chỉnh sửa và thử một hướng khác."
+
+msgid "USE_VIRTUAL_WINDOW_SIZE"
+msgstr ""
+
+msgid "UV_PROTECTION"
+msgstr ""
+
+msgid "UV_TOLERANCE_TOOLTIP"
+msgstr ""
+
+msgid "VACUOLE"
+msgstr ""
+
+msgid "VACUOLE_DESCRIPTION"
+msgstr ""
+
+msgid "VACUOLE_IS_SPECIALIZED"
+msgstr ""
+
+msgid "VACUOLE_NOT_SPECIALIZED_DESCRIPTION"
+msgstr ""
+
+msgid "VACUOLE_PROCESSES_DESCRIPTION"
+msgstr ""
+
+msgid "VACUOLE_SPECIALIZED_DESCRIPTION"
+msgstr ""
+
+msgid "VALUE_MODIFIER"
+msgstr ""
+
+msgid "VALUE_OFFSET"
+msgstr ""
+
+msgid "VALUE_TOTAL"
+msgstr ""
+
+msgid "VALUE_WITH_UNIT"
+msgstr ""
+
+msgid "VALUE_WITH_UNIT_PLUS"
+msgstr ""
+
+msgid "VALUE_WITH_UNIT_PLUS_MINUS"
+msgstr ""
+
+msgid "VENTS_ARE_HOME"
+msgstr ""
+
+msgid "VERSION_COLON"
+msgstr ""
+
+msgid "VERTICAL_COLON"
+msgstr ""
+
+msgid "VERTICAL_WITH_AXIS_NAME_COLON"
+msgstr ""
+
+msgid "VIDEO_MEMORY"
+msgstr ""
+
+msgid "VIDEO_MEMORY_MIB"
+msgstr ""
+
+msgid "VIEWER"
+msgstr ""
+
+msgid "VIEW_CELL_PROCESSES"
+msgstr ""
+
+msgid "VIEW_CELL_PROCESSES_MICROBE"
+msgstr ""
+
+msgid "VIEW_ONLINE"
+msgstr ""
+
+msgid "VIEW_PATCH_MICHES"
+msgstr ""
+
+msgid "VIEW_PATCH_NOTES"
+msgstr ""
+
+msgid "VIEW_PATCH_NOTES_TOOLTIP"
+msgstr ""
+
+msgid "VIEW_PENDING_ACTIONS"
+msgstr ""
+
+msgid "VIEW_SOURCE_CODE"
+msgstr ""
+
+msgid "VIEW_TEXT_REPORT"
+msgstr ""
+
+msgid "VIP_PATRONS"
+msgstr ""
+
+msgid "VISIBLE"
+msgstr ""
+
+msgid "VISIBLE_WHEN_CLOSE_TO_FULL"
+msgstr ""
+
+msgid "VISIBLE_WHEN_OVER_ZERO"
+msgstr ""
+
+msgid "VISIT_SUGGESTIONS_SITE"
+msgstr ""
+
+msgid "VOLCANIC_VENT"
+msgstr ""
+
+msgid "VOLUMEDOWN"
+msgstr ""
+
+msgid "VOLUMEMUTE"
+msgstr ""
+
+msgid "VOLUMEUP"
+msgstr ""
+
+msgid "VSYNC"
+msgstr ""
+
+msgid "WAITING_FOR_AUTO_EVO"
+msgstr ""
+
+msgid "WELCOME_TO_THRIVEOPEDIA"
+msgstr ""
+
+msgid "WENT_EXTINCT_FROM_PLANET"
+msgstr ""
+
+msgid "WENT_EXTINCT_IN"
+msgstr ""
+
+msgid "WHEEL_DOWN"
+msgstr ""
+
+msgid "WHEEL_LEFT"
+msgstr ""
+
+msgid "WHEEL_RIGHT"
+msgstr ""
+
+msgid "WHEEL_UP"
+msgstr ""
+
+msgid "WHILE_CONSUMING_COLON"
+msgstr ""
+
+msgid "WIKI"
+msgstr ""
+
+msgid "WIKI_2D"
+msgstr ""
+
+msgid "WIKI_3D"
+msgstr ""
+
+msgid "WIKI_3D_COMMA_SANDBOX"
+msgstr ""
+
+msgid "WIKI_3D_COMMA_STRATEGY"
+msgstr ""
+
+msgid "WIKI_3D_COMMA_STRATEGY_COMMA_SPACE"
+msgstr ""
+
+msgid "WIKI_8_BRACKET_16"
+msgstr ""
+
+#, fuzzy
+msgid "WIKI_ACTOMYOSIN_EFFECTS"
+msgstr "Chemoplast là cấu trúc màng kép chứa protein có khả năng chuyển đổi [thrive:compound type=\"hydrogensulfide\"][/thrive:compound], khí [thrive:compound type=\"carbondioxide\"][/thrive:compound] và nước thành [thrive:compound type=\"glucose\"][/thrive:compound] trong quá trình gọi là [b]khổng sinh sulfua hydrogen[/b]. Tốc độ sản xuất [thrive:compound type=\"glucose\"][/thrive:compound] của nó tỉ lệ với nồng độ [thrive:compound type=\"carbondioxide\"][/thrive:compound]."
+
+#, fuzzy
+msgid "WIKI_ACTOMYOSIN_INTRO"
+msgstr "Chemoplast là cấu trúc màng kép chứa protein có khả năng chuyển đổi [thrive:compound type=\"hydrogensulfide\"][/thrive:compound], khí [thrive:compound type=\"carbondioxide\"][/thrive:compound] và nước thành [thrive:compound type=\"glucose\"][/thrive:compound] trong quá trình gọi là [b]khổng sinh sulfua hydrogen[/b]. Tốc độ sản xuất [thrive:compound type=\"glucose\"][/thrive:compound] của nó tỉ lệ với nồng độ [thrive:compound type=\"carbondioxide\"][/thrive:compound]."
+
+#, fuzzy
+msgid "WIKI_ACTOMYOSIN_MODIFICATIONS"
+msgstr "Chemoplast là cấu trúc màng kép chứa protein có khả năng chuyển đổi [thrive:compound type=\"hydrogensulfide\"][/thrive:compound], khí [thrive:compound type=\"carbondioxide\"][/thrive:compound] và nước thành [thrive:compound type=\"glucose\"][/thrive:compound] trong quá trình gọi là [b]khổng sinh sulfua hydrogen[/b]. Tốc độ sản xuất [thrive:compound type=\"glucose\"][/thrive:compound] của nó tỉ lệ với nồng độ [thrive:compound type=\"carbondioxide\"][/thrive:compound]."
+
+#, fuzzy
+msgid "WIKI_ACTOMYOSIN_PROCESSES"
+msgstr "Biến [thrive:compound type=\"hydrogensulfide\"][/thrive:compound] thành [thrive:compound type=\"glucose\"][/thrive:compound]. Tốc độ tỷ lệ với nồng độ của [thrive:compound type=\"carbondioxide\"][/thrive:compound]."
+
+msgid "WIKI_ACTOMYOSIN_REQUIREMENTS"
+msgstr ""
+
+#, fuzzy
+msgid "WIKI_ACTOMYOSIN_SCIENTIFIC_BACKGROUND"
+msgstr "Chemoplast là cấu trúc màng kép chứa protein có khả năng chuyển đổi [thrive:compound type=\"hydrogensulfide\"][/thrive:compound], khí [thrive:compound type=\"carbondioxide\"][/thrive:compound] và nước thành [thrive:compound type=\"glucose\"][/thrive:compound] trong quá trình gọi là [b]khổng sinh sulfua hydrogen[/b]. Tốc độ sản xuất [thrive:compound type=\"glucose\"][/thrive:compound] của nó tỉ lệ với nồng độ [thrive:compound type=\"carbondioxide\"][/thrive:compound]."
+
+#, fuzzy
+msgid "WIKI_ACTOMYOSIN_STRATEGY"
+msgstr "Chemoplast là cấu trúc màng kép chứa protein có khả năng chuyển đổi [thrive:compound type=\"hydrogensulfide\"][/thrive:compound], khí [thrive:compound type=\"carbondioxide\"][/thrive:compound] và nước thành [thrive:compound type=\"glucose\"][/thrive:compound] trong quá trình gọi là [b]khổng sinh sulfua hydrogen[/b]. Tốc độ sản xuất [thrive:compound type=\"glucose\"][/thrive:compound] của nó tỉ lệ với nồng độ [thrive:compound type=\"carbondioxide\"][/thrive:compound]."
+
+#, fuzzy
+msgid "WIKI_ACTOMYOSIN_UPGRADES"
+msgstr "Chemoplast là cấu trúc màng kép chứa protein có khả năng chuyển đổi [thrive:compound type=\"hydrogensulfide\"][/thrive:compound], khí [thrive:compound type=\"carbondioxide\"][/thrive:compound] và nước thành [thrive:compound type=\"glucose\"][/thrive:compound] trong quá trình gọi là [b]khổng sinh sulfua hydrogen[/b]. Tốc độ sản xuất [thrive:compound type=\"glucose\"][/thrive:compound] của nó tỉ lệ với nồng độ [thrive:compound type=\"carbondioxide\"][/thrive:compound]."
+
+msgid "WIKI_ASCENSION"
+msgstr ""
+
+msgid "WIKI_ASCENSION_CURRENT_DEVELOPMENT"
+msgstr ""
+
+msgid "WIKI_ASCENSION_FEATURES"
+msgstr ""
+
+msgid "WIKI_ASCENSION_INTRO"
+msgstr ""
+
+msgid "WIKI_ASCENSION_OVERVIEW"
+msgstr ""
+
+msgid "WIKI_ASCENSION_TRANSITIONS"
+msgstr ""
+
+msgid "WIKI_ASCENSION_UI"
+msgstr ""
+
+msgid "WIKI_AWAKENING_STAGE_CURRENT_DEVELOPMENT"
+msgstr ""
+
+msgid "WIKI_AWAKENING_STAGE_FEATURES"
+msgstr ""
+
+msgid "WIKI_AWAKENING_STAGE_INTRO"
+msgstr ""
+
+msgid "WIKI_AWAKENING_STAGE_OVERVIEW"
+msgstr ""
+
+msgid "WIKI_AWAKENING_STAGE_TRANSITIONS"
+msgstr ""
+
+msgid "WIKI_AWAKENING_STAGE_UI"
+msgstr ""
+
+msgid "WIKI_AWARE_STAGE_CURRENT_DEVELOPMENT"
+msgstr ""
+
+msgid "WIKI_AWARE_STAGE_FEATURES"
+msgstr ""
+
+msgid "WIKI_AWARE_STAGE_INTRO"
+msgstr ""
+
+msgid "WIKI_AWARE_STAGE_OVERVIEW"
+msgstr ""
+
+msgid "WIKI_AWARE_STAGE_TRANSITIONS"
+msgstr ""
+
+msgid "WIKI_AWARE_STAGE_UI"
+msgstr ""
+
+msgid "WIKI_AXON_EFFECTS"
+msgstr ""
+
+msgid "WIKI_AXON_INTRO"
+msgstr ""
+
+msgid "WIKI_AXON_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_AXON_PROCESSES"
+msgstr ""
+
+msgid "WIKI_AXON_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_AXON_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_AXON_STRATEGY"
+msgstr ""
+
+msgid "WIKI_AXON_UPGRADES"
+msgstr ""
+
+msgid "WIKI_BACTERIAL_CHEMOSYNTHESIS_COMMA_GLYCOLYSIS"
+msgstr ""
+
+msgid "WIKI_BINDING_AGENT_EFFECTS"
+msgstr ""
+
+msgid "WIKI_BINDING_AGENT_INTRO"
+msgstr ""
+
+msgid "WIKI_BINDING_AGENT_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_BINDING_AGENT_PROCESSES"
+msgstr ""
+
+msgid "WIKI_BINDING_AGENT_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_BINDING_AGENT_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_BINDING_AGENT_STRATEGY"
+msgstr ""
+
+msgid "WIKI_BINDING_AGENT_UPGRADES"
+msgstr ""
+
+msgid "WIKI_BIOLUMINESCENT_VACUOLE_EFFECTS"
+msgstr ""
+
+msgid "WIKI_BIOLUMINESCENT_VACUOLE_INTRO"
+msgstr ""
+
+msgid "WIKI_BIOLUMINESCENT_VACUOLE_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_BIOLUMINESCENT_VACUOLE_PROCESSES"
+msgstr ""
+
+msgid "WIKI_BIOLUMINESCENT_VACUOLE_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_BIOLUMINESCENT_VACUOLE_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_BIOLUMINESCENT_VACUOLE_STRATEGY"
+msgstr ""
+
+msgid "WIKI_BIOLUMINESCENT_VACUOLE_UPGRADES"
+msgstr ""
+
+msgid "WIKI_BODY_PLAN_EDITOR_COMMA_CELL_EDITOR"
+msgstr ""
+
+msgid "WIKI_CHEMOPLAST_EFFECTS"
+msgstr ""
+
+msgid "WIKI_CHEMOPLAST_INTRO"
+msgstr ""
+
+msgid "WIKI_CHEMOPLAST_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_CHEMOPLAST_PROCESSES"
+msgstr ""
+
+msgid "WIKI_CHEMOPLAST_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_CHEMOPLAST_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_CHEMOPLAST_STRATEGY"
+msgstr ""
+
+msgid "WIKI_CHEMOPLAST_UPGRADES"
+msgstr ""
+
+msgid "WIKI_CHEMORECEPTOR_EFFECTS"
+msgstr ""
+
+msgid "WIKI_CHEMORECEPTOR_INTRO"
+msgstr ""
+
+msgid "WIKI_CHEMORECEPTOR_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_CHEMORECEPTOR_PROCESSES"
+msgstr ""
+
+msgid "WIKI_CHEMORECEPTOR_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_CHEMORECEPTOR_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_CHEMORECEPTOR_STRATEGY"
+msgstr ""
+
+msgid "WIKI_CHEMORECEPTOR_UPGRADES"
+msgstr ""
+
+msgid "WIKI_CHEMOSYNTHESIZING_PROTEINS_EFFECTS"
+msgstr ""
+
+msgid "WIKI_CHEMOSYNTHESIZING_PROTEINS_INTRO"
+msgstr ""
+
+msgid "WIKI_CHEMOSYNTHESIZING_PROTEINS_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_CHEMOSYNTHESIZING_PROTEINS_PROCESSES"
+msgstr ""
+
+msgid "WIKI_CHEMOSYNTHESIZING_PROTEINS_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_CHEMOSYNTHESIZING_PROTEINS_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_CHEMOSYNTHESIZING_PROTEINS_STRATEGY"
+msgstr ""
+
+msgid "WIKI_CHEMOSYNTHESIZING_PROTEINS_UPGRADES"
+msgstr ""
+
+msgid "WIKI_CHLOROPLAST_EFFECTS"
+msgstr ""
+
+msgid "WIKI_CHLOROPLAST_INTRO"
+msgstr ""
+
+msgid "WIKI_CHLOROPLAST_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_CHLOROPLAST_PROCESSES"
+msgstr ""
+
+msgid "WIKI_CHLOROPLAST_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_CHLOROPLAST_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_CHLOROPLAST_STRATEGY"
+msgstr ""
+
+msgid "WIKI_CHLOROPLAST_UPGRADES"
+msgstr ""
+
+msgid "WIKI_CHROMATOPHORE_PHOTOSYNTHESIS_COMMA_GLYCOLYSIS"
+msgstr ""
+
+msgid "WIKI_CILIA_EFFECTS"
+msgstr ""
+
+msgid "WIKI_CILIA_INTRO"
+msgstr ""
+
+msgid "WIKI_CILIA_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_CILIA_PROCESSES"
+msgstr ""
+
+msgid "WIKI_CILIA_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_CILIA_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_CILIA_STRATEGY"
+msgstr ""
+
+msgid "WIKI_CILIA_UPGRADES"
+msgstr ""
+
+msgid "WIKI_COMPOUNDS_BUTTON"
+msgstr ""
+
+msgid "WIKI_COMPOUNDS_DEVELOPMENT"
+msgstr ""
+
+msgid "WIKI_COMPOUNDS_INTRO"
+msgstr ""
+
+msgid "WIKI_COMPOUNDS_TYPES_OF_COMPOUNDS"
+msgstr ""
+
+msgid "WIKI_COMPOUND_SYSTEM_DEVELOPMENT_COMPOUNDS_LIST"
+msgstr ""
+
+msgid "WIKI_COMPOUND_SYSTEM_DEVELOPMENT_INTRO"
+msgstr ""
+
+msgid "WIKI_COMPOUND_SYSTEM_DEVELOPMENT_MICROBE_STAGE"
+msgstr ""
+
+msgid "WIKI_COMPOUND_SYSTEM_DEVELOPMENT_OVERVIEW"
+msgstr ""
+
+msgid "WIKI_CREATURE_EDITOR_COMMA_TECH_EDITOR"
+msgstr ""
+
+msgid "WIKI_CYTOPLASM_EFFECTS"
+msgstr ""
+
+msgid "WIKI_CYTOPLASM_INTRO"
+msgstr ""
+
+msgid "WIKI_CYTOPLASM_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_CYTOPLASM_PROCESSES"
+msgstr ""
+
+msgid "WIKI_CYTOPLASM_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_CYTOPLASM_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_CYTOPLASM_STRATEGY"
+msgstr ""
+
+msgid "WIKI_CYTOPLASM_UPGRADES"
+msgstr ""
+
+msgid "WIKI_DEVELOPMENT"
+msgstr ""
+
+msgid "WIKI_DEVELOPMENT_INFO_BUTTON"
+msgstr ""
+
+msgid "WIKI_DEVELOPMENT_ROOT_INTRO"
+msgstr ""
+
+msgid "WIKI_EDITORS_AND_MUTATIONS_GENERATIONS_AND_EDITOR_SESSIONS"
+msgstr ""
+
+msgid "WIKI_EDITORS_AND_MUTATIONS_INTRO"
+msgstr ""
+
+msgid "WIKI_EDITORS_AND_MUTATIONS_MUTATIONS_AND_MUTATION_POINTS"
+msgstr ""
+
+msgid "WIKI_ENVIRONMENTAL_CONDITIONS_ENVIRONMENTAL_GASSES"
+msgstr ""
+
+msgid "WIKI_ENVIRONMENTAL_CONDITIONS_INTRO"
+msgstr ""
+
+msgid "WIKI_ENVIRONMENTAL_CONDITIONS_PHYSICAL_CONDITIONS"
+msgstr ""
+
+msgid "WIKI_ENVIRONMENTAL_CONDITIONS_THE_DAY/NIGHT_CYCLE"
+msgstr ""
+
+msgid "WIKI_FERROPLAST_EFFECTS"
+msgstr ""
+
+msgid "WIKI_FERROPLAST_INTRO"
+msgstr ""
+
+msgid "WIKI_FERROPLAST_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_FERROPLAST_PROCESSES"
+msgstr ""
+
+msgid "WIKI_FERROPLAST_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_FERROPLAST_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_FERROPLAST_STRATEGY"
+msgstr ""
+
+msgid "WIKI_FERROPLAST_UPGRADES"
+msgstr ""
+
+msgid "WIKI_FILEMELANOSOMEICONJPG"
+msgstr ""
+
+msgid "WIKI_FLAGELLUM_EFFECTS"
+msgstr ""
+
+msgid "WIKI_FLAGELLUM_INTRO"
+msgstr ""
+
+msgid "WIKI_FLAGELLUM_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_FLAGELLUM_PROCESSES"
+msgstr ""
+
+msgid "WIKI_FLAGELLUM_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_FLAGELLUM_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_FLAGELLUM_STRATEGY"
+msgstr ""
+
+msgid "WIKI_FLAGELLUM_UPGRADES"
+msgstr ""
+
+#, fuzzy
+msgid "WIKI_GLYCOLYSIS_COMMA_NITROGEN_FIXATION"
+msgstr "Cố định đạm hiếu khí"
+
+msgid "WIKI_HEADING_APPENDICES"
+msgstr ""
+
+msgid "WIKI_HEADING_BASIC_GAME_MECHANICS"
+msgstr ""
+
+msgid "WIKI_HEADING_COMPOUNDS_LIST"
+msgstr ""
+
+msgid "WIKI_HEADING_COMPOUND_CLOUDS"
+msgstr ""
+
+msgid "WIKI_HEADING_CONCEPT_ART"
+msgstr ""
+
+msgid "WIKI_HEADING_CURRENT_DEVELOPMENT"
+msgstr ""
+
+msgid "WIKI_HEADING_DEVELOPMENT"
+msgstr ""
+
+msgid "WIKI_HEADING_EDITOR"
+msgstr ""
+
+msgid "WIKI_HEADING_EFFECTS"
+msgstr ""
+
+msgid "WIKI_HEADING_ENVIRONMENTAL_GASSES"
+msgstr ""
+
+msgid "WIKI_HEADING_FEATURES"
+msgstr ""
+
+msgid "WIKI_HEADING_FOG_OF_WAR"
+msgstr ""
+
+msgid "WIKI_HEADING_GAMEPLAY"
+msgstr ""
+
+msgid "WIKI_HEADING_GDD"
+msgstr ""
+
+msgid "WIKI_HEADING_GENERAL_TIPS"
+msgstr ""
+
+msgid "WIKI_HEADING_GENERATIONS_AND_EDITOR_SESSIONS"
+msgstr ""
+
+msgid "WIKI_HEADING_MICROBE_PARTS"
+msgstr ""
+
+msgid "WIKI_HEADING_MICROBE_STAGE"
+msgstr ""
+
+msgid "WIKI_HEADING_MICROBE_STAGE_TIPS"
+msgstr ""
+
+msgid "WIKI_HEADING_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_HEADING_MORE_GAME_INFO"
+msgstr ""
+
+msgid "WIKI_HEADING_MUTATIONS_AND_MUTATION_POINTS"
+msgstr ""
+
+msgid "WIKI_HEADING_OVERVIEW"
+msgstr ""
+
+msgid "WIKI_HEADING_PATCHES"
+msgstr ""
+
+msgid "WIKI_HEADING_PHYSICAL_CONDITIONS"
+msgstr ""
+
+msgid "WIKI_HEADING_PROCESSES"
+msgstr ""
+
+msgid "WIKI_HEADING_REPRODUCTION_IN_THE_MICROBE_STAGE"
+msgstr ""
+
+msgid "WIKI_HEADING_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_HEADING_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_HEADING_STRATEGY"
+msgstr ""
+
+msgid "WIKI_HEADING_THE_DAY/NIGHT_CYCLE"
+msgstr ""
+
+msgid "WIKI_HEADING_THE_PATCH_MAP"
+msgstr ""
+
+msgid "WIKI_HEADING_TRANSITIONS"
+msgstr ""
+
+msgid "WIKI_HEADING_TYPES_OF_COMPOUNDS"
+msgstr ""
+
+msgid "WIKI_HEADING_UI"
+msgstr ""
+
+msgid "WIKI_HEADING_UPGRADES"
+msgstr ""
+
+msgid "WIKI_HELP_AND_TIPS_BASIC_GAME_MECHANICS"
+msgstr ""
+
+msgid "WIKI_HELP_AND_TIPS_BUTTON"
+msgstr ""
+
+msgid "WIKI_HELP_AND_TIPS_COMPOUND_CLOUDS"
+msgstr ""
+
+msgid "WIKI_HELP_AND_TIPS_GENERAL_TIPS"
+msgstr ""
+
+msgid "WIKI_HELP_AND_TIPS_INTRO"
+msgstr ""
+
+msgid "WIKI_HELP_AND_TIPS_MICROBE_PARTS"
+msgstr ""
+
+msgid "WIKI_HELP_AND_TIPS_MICROBE_STAGE_TIPS"
+msgstr ""
+
+msgid "WIKI_HELP_AND_TIPS_MORE_GAME_INFO"
+msgstr ""
+
+msgid "WIKI_HYDROGENASE_EFFECTS"
+msgstr ""
+
+msgid "WIKI_HYDROGENASE_INTRO"
+msgstr ""
+
+msgid "WIKI_HYDROGENASE_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_HYDROGENASE_PROCESSES"
+msgstr ""
+
+msgid "WIKI_HYDROGENASE_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_HYDROGENASE_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_HYDROGENASE_STRATEGY"
+msgstr ""
+
+msgid "WIKI_HYDROGENASE_UPGRADES"
+msgstr ""
+
+msgid "WIKI_HYDROGENOSOME_EFFECTS"
+msgstr ""
+
+msgid "WIKI_HYDROGENOSOME_INTRO"
+msgstr ""
+
+msgid "WIKI_HYDROGENOSOME_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_HYDROGENOSOME_PROCESSES"
+msgstr ""
+
+msgid "WIKI_HYDROGENOSOME_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_HYDROGENOSOME_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_HYDROGENOSOME_STRATEGY"
+msgstr ""
+
+msgid "WIKI_HYDROGENOSOME_UPGRADES"
+msgstr ""
+
+msgid "WIKI_INDUSTRIAL_STAGE_CURRENT_DEVELOPMENT"
+msgstr ""
+
+msgid "WIKI_INDUSTRIAL_STAGE_FEATURES"
+msgstr ""
+
+msgid "WIKI_INDUSTRIAL_STAGE_INTRO"
+msgstr ""
+
+msgid "WIKI_INDUSTRIAL_STAGE_OVERVIEW"
+msgstr ""
+
+msgid "WIKI_INDUSTRIAL_STAGE_TRANSITIONS"
+msgstr ""
+
+msgid "WIKI_INDUSTRIAL_STAGE_UI"
+msgstr ""
+
+msgid "WIKI_INJECTISOME_PILUS"
+msgstr ""
+
+msgid "WIKI_LYSOSOME_EFFECTS"
+msgstr ""
+
+msgid "WIKI_LYSOSOME_INTRO"
+msgstr ""
+
+msgid "WIKI_LYSOSOME_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_LYSOSOME_PROCESSES"
+msgstr ""
+
+msgid "WIKI_LYSOSOME_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_LYSOSOME_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_LYSOSOME_STRATEGY"
+msgstr ""
+
+msgid "WIKI_LYSOSOME_UPGRADES"
+msgstr ""
+
+msgid "WIKI_MACROSCOPIC_STAGE_CONCEPT_ART"
+msgstr ""
+
+msgid "WIKI_MACROSCOPIC_STAGE_CURRENT_DEVELOPMENT"
+msgstr ""
+
+msgid "WIKI_MACROSCOPIC_STAGE_FEATURES"
+msgstr ""
+
+msgid "WIKI_MACROSCOPIC_STAGE_INTRO"
+msgstr ""
+
+msgid "WIKI_MACROSCOPIC_STAGE_OVERVIEW"
+msgstr ""
+
+msgid "WIKI_MACROSCOPIC_STAGE_TRANSITIONS"
+msgstr ""
+
+msgid "WIKI_MACROSCOPIC_STAGE_UI"
+msgstr ""
+
+msgid "WIKI_MECHANICS"
+msgstr ""
+
+msgid "WIKI_MECHANICS_ROOT_INTRO"
+msgstr ""
+
+msgid "WIKI_MELANOSOME_EFFECTS"
+msgstr ""
+
+msgid "WIKI_MELANOSOME_INTRO"
+msgstr ""
+
+msgid "WIKI_MELANOSOME_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_MELANOSOME_PROCESSES"
+msgstr ""
+
+msgid "WIKI_MELANOSOME_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_MELANOSOME_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_MELANOSOME_STRATEGY"
+msgstr ""
+
+msgid "WIKI_MELANOSOME_UPGRADES"
+msgstr ""
+
+msgid "WIKI_METABOLOSOMES_EFFECTS"
+msgstr ""
+
+msgid "WIKI_METABOLOSOMES_INTRO"
+msgstr ""
+
+msgid "WIKI_METABOLOSOMES_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_METABOLOSOMES_PROCESSES"
+msgstr ""
+
+msgid "WIKI_METABOLOSOMES_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_METABOLOSOMES_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_METABOLOSOMES_STRATEGY"
+msgstr ""
+
+msgid "WIKI_METABOLOSOMES_UPGRADES"
+msgstr ""
+
+msgid "WIKI_MICROBE_STAGE_APPENDICES"
+msgstr ""
+
+msgid "WIKI_MICROBE_STAGE_BUTTON"
+msgstr ""
+
+msgid "WIKI_MICROBE_STAGE_EDITOR"
+msgstr ""
+
+msgid "WIKI_MICROBE_STAGE_GAMEPLAY"
+msgstr ""
+
+msgid "WIKI_MICROBE_STAGE_GDD"
+msgstr ""
+
+msgid "WIKI_MICROBE_STAGE_INTRO"
+msgstr ""
+
+msgid "WIKI_MITOCHONDRION_EFFECTS"
+msgstr ""
+
+msgid "WIKI_MITOCHONDRION_INTRO"
+msgstr ""
+
+msgid "WIKI_MITOCHONDRION_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_MITOCHONDRION_PROCESSES"
+msgstr ""
+
+msgid "WIKI_MITOCHONDRION_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_MITOCHONDRION_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_MITOCHONDRION_STRATEGY"
+msgstr ""
+
+msgid "WIKI_MITOCHONDRION_UPGRADES"
+msgstr ""
+
+msgid "WIKI_MUCOCYST"
+msgstr ""
+
+msgid "WIKI_MULTICELLULAR_STAGE_CONCEPT_ART"
+msgstr ""
+
+msgid "WIKI_MULTICELLULAR_STAGE_CURRENT_DEVELOPMENT"
+msgstr ""
+
+msgid "WIKI_MULTICELLULAR_STAGE_FEATURES"
+msgstr ""
+
+msgid "WIKI_MULTICELLULAR_STAGE_INTRO"
+msgstr ""
+
+msgid "WIKI_MULTICELLULAR_STAGE_OVERVIEW"
+msgstr ""
+
+msgid "WIKI_MULTICELLULAR_STAGE_TRANSITIONS"
+msgstr ""
+
+msgid "WIKI_MULTICELLULAR_STAGE_UI"
+msgstr ""
+
+msgid "WIKI_MYOFIBRIL_EFFECTS"
+msgstr ""
+
+msgid "WIKI_MYOFIBRIL_INTRO"
+msgstr ""
+
+msgid "WIKI_MYOFIBRIL_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_MYOFIBRIL_PROCESSES"
+msgstr ""
+
+msgid "WIKI_MYOFIBRIL_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_MYOFIBRIL_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_MYOFIBRIL_STRATEGY"
+msgstr ""
+
+msgid "WIKI_MYOFIBRIL_UPGRADES"
+msgstr ""
+
+msgid "WIKI_NATION_EDITOR"
+msgstr ""
+
+msgid "WIKI_NITROGENASE_EFFECTS"
+msgstr ""
+
+msgid "WIKI_NITROGENASE_INTRO"
+msgstr ""
+
+msgid "WIKI_NITROGENASE_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_NITROGENASE_PROCESSES"
+msgstr ""
+
+msgid "WIKI_NITROGENASE_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_NITROGENASE_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_NITROGENASE_STRATEGY"
+msgstr ""
+
+msgid "WIKI_NITROGENASE_UPGRADES"
+msgstr ""
+
+msgid "WIKI_NITROPLAST_EFFECTS"
+msgstr ""
+
+msgid "WIKI_NITROPLAST_INTRO"
+msgstr ""
+
+msgid "WIKI_NITROPLAST_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_NITROPLAST_PROCESSES"
+msgstr ""
+
+msgid "WIKI_NITROPLAST_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_NITROPLAST_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_NITROPLAST_STRATEGY"
+msgstr ""
+
+msgid "WIKI_NITROPLAST_UPGRADES"
+msgstr ""
+
+msgid "WIKI_NO"
+msgstr ""
+
+msgid "WIKI_NONE_COMMA_THIS_IS_THE_LAST_STAGE"
+msgstr ""
+
+msgid "WIKI_NUCLEUS_EFFECTS"
+msgstr ""
+
+msgid "WIKI_NUCLEUS_INTRO"
+msgstr ""
+
+msgid "WIKI_NUCLEUS_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_NUCLEUS_PROCESSES"
+msgstr ""
+
+msgid "WIKI_NUCLEUS_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_NUCLEUS_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_NUCLEUS_STRATEGY"
+msgstr ""
+
+msgid "WIKI_NUCLEUS_UPGRADES"
+msgstr ""
+
+msgid "WIKI_ORGANELLES_ROOT_INTRO"
+msgstr ""
+
+msgid "WIKI_OXYTOXISOME_EFFECTS"
+msgstr ""
+
+msgid "WIKI_OXYTOXISOME_INTRO"
+msgstr ""
+
+msgid "WIKI_OXYTOXISOME_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_OXYTOXISOME_PROCESSES"
+msgstr ""
+
+msgid "WIKI_OXYTOXISOME_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_OXYTOXISOME_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_OXYTOXISOME_STRATEGY"
+msgstr ""
+
+msgid "WIKI_OXYTOXISOME_UPGRADES"
+msgstr ""
+
+msgid "WIKI_OXYTOXY_SYNTHESIS_COMMA_GLYCOLYSIS"
+msgstr ""
+
+msgid "WIKI_PAGE_ACTOMYOSIN"
+msgstr ""
+
+msgid "WIKI_PAGE_ASCENSION"
+msgstr ""
+
+msgid "WIKI_PAGE_AWAKENING_STAGE"
+msgstr ""
+
+msgid "WIKI_PAGE_AWARE_STAGE"
+msgstr ""
+
+msgid "WIKI_PAGE_AXON"
+msgstr ""
+
+msgid "WIKI_PAGE_BINDING_AGENT"
+msgstr ""
+
+msgid "WIKI_PAGE_BIOLUMINESCENT_VACUOLE"
+msgstr ""
+
+msgid "WIKI_PAGE_CHEMOPLAST"
+msgstr ""
+
+msgid "WIKI_PAGE_CHEMORECEPTOR"
+msgstr ""
+
+msgid "WIKI_PAGE_CHEMOSYNTHESIZING_PROTEINS"
+msgstr ""
+
+msgid "WIKI_PAGE_CHLOROPLAST"
+msgstr ""
+
+msgid "WIKI_PAGE_CILIA"
+msgstr ""
+
+msgid "WIKI_PAGE_COMPOUNDS"
+msgstr ""
+
+msgid "WIKI_PAGE_COMPOUND_SYSTEM_DEVELOPMENT"
+msgstr ""
+
+msgid "WIKI_PAGE_CYTOPLASM"
+msgstr ""
+
+msgid "WIKI_PAGE_DEVELOPMENT_ROOT"
+msgstr ""
+
+msgid "WIKI_PAGE_EDITORS_AND_MUTATIONS"
+msgstr ""
+
+msgid "WIKI_PAGE_ENVIRONMENTAL_CONDITIONS"
+msgstr ""
+
+msgid "WIKI_PAGE_FERROPLAST"
+msgstr ""
+
+msgid "WIKI_PAGE_FLAGELLUM"
+msgstr ""
+
+msgid "WIKI_PAGE_HELP_AND_TIPS"
+msgstr ""
+
+msgid "WIKI_PAGE_HYDROGENASE"
+msgstr ""
+
+msgid "WIKI_PAGE_HYDROGENOSOME"
+msgstr ""
+
+msgid "WIKI_PAGE_INDUSTRIAL_STAGE"
+msgstr ""
+
+msgid "WIKI_PAGE_LYSOSOME"
+msgstr ""
+
+msgid "WIKI_PAGE_MACROSCOPIC_STAGE"
+msgstr ""
+
+msgid "WIKI_PAGE_MECHANICS_ROOT"
+msgstr ""
+
+msgid "WIKI_PAGE_MELANOSOME"
+msgstr ""
+
+msgid "WIKI_PAGE_METABOLOSOMES"
+msgstr ""
+
+msgid "WIKI_PAGE_MICROBE_STAGE"
+msgstr ""
+
+msgid "WIKI_PAGE_MITOCHONDRION"
+msgstr ""
+
+msgid "WIKI_PAGE_MULTICELLULAR_STAGE"
+msgstr ""
+
+msgid "WIKI_PAGE_MYOFIBRIL"
+msgstr ""
+
+msgid "WIKI_PAGE_NITROGENASE"
+msgstr ""
+
+msgid "WIKI_PAGE_NITROPLAST"
+msgstr ""
+
+msgid "WIKI_PAGE_NUCLEUS"
+msgstr ""
+
+msgid "WIKI_PAGE_ORGANELLES_ROOT"
+msgstr ""
+
+msgid "WIKI_PAGE_OXYTOXISOME"
+msgstr ""
+
+msgid "WIKI_PAGE_PERFORATOR_PILUS"
+msgstr ""
+
+msgid "WIKI_PAGE_REPRODUCTION"
+msgstr ""
+
+msgid "WIKI_PAGE_RUSTICYANIN"
+msgstr ""
+
+msgid "WIKI_PAGE_SIGNALING_AGENT"
+msgstr ""
+
+msgid "WIKI_PAGE_SLIME_JET"
+msgstr ""
+
+msgid "WIKI_PAGE_SOCIETY_STAGE"
+msgstr ""
+
+msgid "WIKI_PAGE_SPACE_STAGE"
+msgstr ""
+
+msgid "WIKI_PAGE_STAGES_ROOT"
+msgstr ""
+
+msgid "WIKI_PAGE_THERMOPLAST"
+msgstr ""
+
+msgid "WIKI_PAGE_THERMOSYNTHASE"
+msgstr ""
+
+msgid "WIKI_PAGE_THE_PATCH_MAP"
+msgstr ""
+
+msgid "WIKI_PAGE_THYLAKOIDS"
+msgstr ""
+
+msgid "WIKI_PAGE_TOXIN_VACUOLE"
+msgstr ""
+
+msgid "WIKI_PAGE_VACUOLE"
+msgstr ""
+
+msgid "WIKI_PERFORATOR_PILUS_EFFECTS"
+msgstr ""
+
+msgid "WIKI_PERFORATOR_PILUS_INTRO"
+msgstr ""
+
+msgid "WIKI_PERFORATOR_PILUS_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_PERFORATOR_PILUS_PROCESSES"
+msgstr ""
+
+msgid "WIKI_PERFORATOR_PILUS_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_PERFORATOR_PILUS_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_PERFORATOR_PILUS_STRATEGY"
+msgstr ""
+
+msgid "WIKI_PERFORATOR_PILUS_UPGRADES"
+msgstr ""
+
+msgid "WIKI_PROTEIN_RESPIRATION"
+msgstr ""
+
+msgid "WIKI_PULLING_CILIA"
+msgstr ""
+
+msgid "WIKI_REPRODUCTION_BUTTON"
+msgstr ""
+
+msgid "WIKI_REPRODUCTION_INTRO"
+msgstr ""
+
+msgid "WIKI_REPRODUCTION_REPRODUCTION_IN_THE_MICROBE_STAGE"
+msgstr ""
+
+msgid "WIKI_ROOT_BODY"
+msgstr ""
+
+msgid "WIKI_ROOT_HEADING"
+msgstr ""
+
+msgid "WIKI_RUSTICYANIN_EFFECTS"
+msgstr ""
+
+msgid "WIKI_RUSTICYANIN_INTRO"
+msgstr ""
+
+msgid "WIKI_RUSTICYANIN_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_RUSTICYANIN_PROCESSES"
+msgstr ""
+
+msgid "WIKI_RUSTICYANIN_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_RUSTICYANIN_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_RUSTICYANIN_STRATEGY"
+msgstr ""
+
+msgid "WIKI_RUSTICYANIN_UPGRADES"
+msgstr ""
+
+msgid "WIKI_SIGNALING_AGENT_EFFECTS"
+msgstr ""
+
+msgid "WIKI_SIGNALING_AGENT_INTRO"
+msgstr ""
+
+msgid "WIKI_SIGNALING_AGENT_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_SIGNALING_AGENT_PROCESSES"
+msgstr ""
+
+msgid "WIKI_SIGNALING_AGENT_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_SIGNALING_AGENT_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_SIGNALING_AGENT_STRATEGY"
+msgstr ""
+
+msgid "WIKI_SIGNALING_AGENT_UPGRADES"
+msgstr ""
+
+msgid "WIKI_SLIME_JET_EFFECTS"
+msgstr ""
+
+msgid "WIKI_SLIME_JET_INTRO"
+msgstr ""
+
+msgid "WIKI_SLIME_JET_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_SLIME_JET_PROCESSES"
+msgstr ""
+
+msgid "WIKI_SLIME_JET_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_SLIME_JET_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_SLIME_JET_STRATEGY"
+msgstr ""
+
+msgid "WIKI_SLIME_JET_UPGRADES"
+msgstr ""
+
+msgid "WIKI_SOCIETY_STAGE_CURRENT_DEVELOPMENT"
+msgstr ""
+
+msgid "WIKI_SOCIETY_STAGE_FEATURES"
+msgstr ""
+
+msgid "WIKI_SOCIETY_STAGE_INTRO"
+msgstr ""
+
+msgid "WIKI_SOCIETY_STAGE_OVERVIEW"
+msgstr ""
+
+msgid "WIKI_SOCIETY_STAGE_TRANSITIONS"
+msgstr ""
+
+msgid "WIKI_SOCIETY_STAGE_UI"
+msgstr ""
+
+msgid "WIKI_SPACE_STAGE_CURRENT_DEVELOPMENT"
+msgstr ""
+
+msgid "WIKI_SPACE_STAGE_FEATURES"
+msgstr ""
+
+msgid "WIKI_SPACE_STAGE_INTRO"
+msgstr ""
+
+msgid "WIKI_SPACE_STAGE_OVERVIEW"
+msgstr ""
+
+msgid "WIKI_SPACE_STAGE_TRANSITIONS"
+msgstr ""
+
+msgid "WIKI_SPACE_STAGE_UI"
+msgstr ""
+
+msgid "WIKI_STAGES_ROOT_INTRO"
+msgstr ""
+
+msgid "WIKI_TBA"
+msgstr ""
+
+msgid "WIKI_TECH_EDITOR_COMMA_NATION_EDITOR_COMMA_SQUAD_EDITOR"
+msgstr ""
+
+msgid "WIKI_THERMOPLAST_EFFECTS"
+msgstr ""
+
+msgid "WIKI_THERMOPLAST_INTRO"
+msgstr ""
+
+msgid "WIKI_THERMOPLAST_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_THERMOPLAST_PROCESSES"
+msgstr ""
+
+msgid "WIKI_THERMOPLAST_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_THERMOPLAST_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_THERMOPLAST_STRATEGY"
+msgstr ""
+
+msgid "WIKI_THERMOPLAST_UPGRADES"
+msgstr ""
+
+msgid "WIKI_THERMOSYNTHASE_EFFECTS"
+msgstr ""
+
+msgid "WIKI_THERMOSYNTHASE_INTRO"
+msgstr ""
+
+msgid "WIKI_THERMOSYNTHASE_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_THERMOSYNTHASE_PROCESSES"
+msgstr ""
+
+msgid "WIKI_THERMOSYNTHASE_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_THERMOSYNTHASE_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_THERMOSYNTHASE_STRATEGY"
+msgstr ""
+
+msgid "WIKI_THERMOSYNTHASE_UPGRADES"
+msgstr ""
+
+msgid "WIKI_THE_PATCH_MAP_FOG_OF_WAR"
+msgstr ""
+
+msgid "WIKI_THE_PATCH_MAP_INTRO"
+msgstr ""
+
+msgid "WIKI_THE_PATCH_MAP_PATCHES"
+msgstr ""
+
+msgid "WIKI_THE_PATCH_MAP_THE_PATCH_MAP"
+msgstr ""
+
+msgid "WIKI_THYLAKOIDS_EFFECTS"
+msgstr ""
+
+msgid "WIKI_THYLAKOIDS_INTRO"
+msgstr ""
+
+msgid "WIKI_THYLAKOIDS_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_THYLAKOIDS_PROCESSES"
+msgstr ""
+
+msgid "WIKI_THYLAKOIDS_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_THYLAKOIDS_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_THYLAKOIDS_STRATEGY"
+msgstr ""
+
+msgid "WIKI_THYLAKOIDS_UPGRADES"
+msgstr ""
+
+msgid "WIKI_TOXIN_VACUOLE_EFFECTS"
+msgstr ""
+
+msgid "WIKI_TOXIN_VACUOLE_INTRO"
+msgstr ""
+
+msgid "WIKI_TOXIN_VACUOLE_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_TOXIN_VACUOLE_PROCESSES"
+msgstr ""
+
+msgid "WIKI_TOXIN_VACUOLE_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_TOXIN_VACUOLE_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_TOXIN_VACUOLE_STRATEGY"
+msgstr ""
+
+msgid "WIKI_TOXIN_VACUOLE_UPGRADES"
+msgstr ""
+
+msgid "WIKI_VACUOLE_EFFECTS"
+msgstr ""
+
+msgid "WIKI_VACUOLE_INTRO"
+msgstr ""
+
+msgid "WIKI_VACUOLE_MODIFICATIONS"
+msgstr ""
+
+msgid "WIKI_VACUOLE_PROCESSES"
+msgstr ""
+
+msgid "WIKI_VACUOLE_REQUIREMENTS"
+msgstr ""
+
+msgid "WIKI_VACUOLE_SCIENTIFIC_BACKGROUND"
+msgstr ""
+
+msgid "WIKI_VACUOLE_STRATEGY"
+msgstr ""
+
+msgid "WIKI_VACUOLE_UPGRADES"
+msgstr ""
+
+msgid "WIKI_YES"
+msgstr ""
+
+msgid "WILL_YOU_THRIVE"
+msgstr ""
+
+msgid "WINDOWED"
+msgstr ""
+
+msgid "WIN_BOX_TITLE"
+msgstr ""
+
+msgid "WIN_TEXT_2"
+msgstr ""
+
+msgid "WORKSHOP_ITEM_CHANGE_NOTES"
+msgstr ""
+
+msgid "WORKSHOP_ITEM_CHANGE_NOTES_TOOLTIP"
+msgstr ""
+
+msgid "WORKSHOP_ITEM_DESCRIPTION"
+msgstr ""
+
+msgid "WORKSHOP_ITEM_PREVIEW"
+msgstr ""
+
+msgid "WORKSHOP_ITEM_TAGS"
+msgstr ""
+
+msgid "WORKSHOP_ITEM_TITLE"
+msgstr ""
+
+msgid "WORKSHOP_ITEM_UPLOAD_SUCCEEDED"
+msgstr ""
+
+msgid "WORKSHOP_ITEM_UPLOAD_SUCCEEDED_TOS_REQUIRED"
+msgstr ""
+
+msgid "WORKSHOP_TERMS_OF_SERVICE_NOTICE"
+msgstr ""
+
+msgid "WORKSHOP_VISIBILITY_TOOLTIP"
+msgstr ""
+
+msgid "WORLD"
+msgstr ""
+
+msgid "WORLD_EXPORT_SUCCESS_MESSAGE"
+msgstr ""
+
+msgid "WORLD_GENERAL_STATISTICS"
+msgstr ""
+
+msgid "WORLD_MISC_DETAILS_STRING"
+msgstr ""
+
+msgid "WORLD_MISC_DETAILS_STRING_2"
+msgstr ""
+
+msgid "WORLD_OCEANIC_COVERAGE"
+msgstr ""
+
+#, fuzzy
+msgid "WORLD_OCEANIC_COVERAGE_EXPLANATION"
+msgstr "(tốc độ mà loài AI đột biến)"
+
+msgid "WORLD_OCEANIC_COVERAGE_LARGE"
+msgstr ""
+
+#, fuzzy
+msgid "WORLD_OCEANIC_COVERAGE_MEDIUM"
+msgstr "(tốc độ mà loài AI đột biến)"
+
+msgid "WORLD_OCEANIC_COVERAGE_SMALL"
+msgstr ""
+
+msgid "WORLD_RELATIVE_MOVEMENT"
+msgstr ""
+
+msgid "WORLD_SIZE"
+msgstr ""
+
+msgid "WORLD_SIZE_EXPLANATION"
+msgstr ""
+
+msgid "WORLD_SIZE_LARGE"
+msgstr ""
+
+msgid "WORLD_SIZE_MEDIUM"
+msgstr ""
+
+msgid "WORLD_SIZE_SMALL"
+msgstr ""
+
+msgid "WORLD_SIZE_TOOLTIP"
+msgstr ""
+
+msgid "WORLD_TEMPERATURE"
+msgstr ""
+
+msgid "WORLD_TEMPERATURE_COLD"
+msgstr ""
+
+#, fuzzy
+msgid "WORLD_TEMPERATURE_EXPLANATION"
+msgstr "(tốc độ mà loài AI đột biến)"
+
+msgid "WORLD_TEMPERATURE_TEMPERATE"
+msgstr ""
+
+msgid "WORLD_TEMPERATURE_WARM"
+msgstr ""
+
+msgid "WORST_PATCH_COLON"
+msgstr ""
+
+#, fuzzy
+msgid "WRONG_GROWTH_ORDER"
+msgstr "(tốc độ mà loài AI đột biến)"
+
+#, fuzzy
+msgid "WRONG_GROWTH_ORDER_TEXT"
+msgstr "(tốc độ mà loài AI đột biến)"
+
+msgid "XBOX360"
+msgstr ""
+
+msgid "XBOX_ONE"
+msgstr ""
+
+msgid "XBOX_SERIES"
+msgstr ""
+
+msgid "X_TWITTER_TOOLTIP"
+msgstr ""
+
+msgid "YEARS"
+msgstr ""
+
+msgid "YET_TO_BE_IMPLEMENTED_NOTICE"
+msgstr ""
+
+msgid "YOUTUBE_TOOLTIP"
+msgstr ""
+
+msgid "YOU_ANIMAL"
+msgstr ""
+
+#, fuzzy
+msgid "YOU_ANIMAL_DESCRIPTION"
+msgstr "Màng hai lớp, chịu đựng hư hại tốt hơn, đặc biệt là chất độc. Tuy nhiên, nó làm chậm tế bào và giảm tốc độ hấp thụ tài nguyên."
+
+msgid "YOU_CAN_MAKE_PULL_REQUEST"
+msgstr ""
+
+msgid "YOU_CAN_SUPPORT_THRIVE_ON_PATREON"
+msgstr ""
+
+msgid "YUM_EXCLAMATION"
+msgstr "Ngon quá!"
+
+msgid "ZOOM_IN"
+msgstr ""
+
+msgid "ZOOM_OUT"
+msgstr "Thu nhỏ"
+
+#, fuzzy
+#~ msgid "PASSED_FULFILLED_CONDITION"
+#~ msgstr "và"
+
+#~ msgid "AEROBIC_NITROGEN_FIXING"
+#~ msgstr "Cố định đạm hiếu khí"
+
+#~ msgid "ANAEROBIC_NITROGEN_FIXATION"
+#~ msgstr "Cố định nitơ kỵ khí"

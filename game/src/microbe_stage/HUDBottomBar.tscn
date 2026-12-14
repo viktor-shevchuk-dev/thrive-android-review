@@ -1,0 +1,222 @@
+[gd_scene format=3 uid="uid://bdwkyuskd3u3r"]
+
+[ext_resource type="Texture2D" uid="uid://blqjm72pgomg0" path="res://assets/textures/gui/bevel/suicideButton.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://cp3nxr3dfb88o" path="res://assets/textures/gui/bevel/statisticsButton.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cxqnywb8xdvnb" path="res://assets/textures/gui/bevel/helpButton.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://bhp3uahplsxpb" path="res://assets/textures/gui/bevel/MainMenu.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://d2v0q7sf3ickp" path="res://assets/textures/gui/bevel/searchButton.png" id="5"]
+[ext_resource type="PackedScene" uid="uid://7fwavluq5q7o" path="res://src/gui_common/PlayButton.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://d1oasx2uc34g2" path="res://assets/textures/gui/bevel/environmentButton.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://ddjiqgcij2n2l" path="res://assets/textures/gui/bevel/compoundsButton.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://cmqynxgbt4jvj" path="res://assets/textures/gui/bevel/environmentButtonActive.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://qqpvmk0a71tk" path="res://assets/textures/gui/bevel/MainMenuActive.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://oq2xa0j5c6af" path="res://assets/textures/gui/bevel/MainMenuHover.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://r3tppwbfq4mw" path="res://assets/textures/gui/bevel/chemicalButton.svg" id="12_r44vw"]
+[ext_resource type="Texture2D" uid="uid://d2g6mdtpedlsu" path="res://assets/textures/gui/bevel/compoundsButtonHover.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://n0vyshk4aji7" path="res://assets/textures/gui/bevel/chemicalButtonActive.svg" id="13_qgxfk"]
+[ext_resource type="Texture2D" uid="uid://ceko5ytw6ytnr" path="res://assets/textures/gui/bevel/chemicalButtonHover.svg" id="14_ti1r5"]
+[ext_resource type="Texture2D" uid="uid://csoia3qjosic0" path="res://assets/textures/gui/bevel/environmentButtonHover.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://dbudy6jb7bhad" path="res://assets/textures/gui/bevel/helpButtonHover.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://doeuoye8slhmb" path="res://assets/textures/gui/bevel/searchButtonActive.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://0wqh6lnuc71d" path="res://assets/textures/gui/bevel/statisticsButtonHover.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://diggoda10kfmt" path="res://assets/textures/gui/bevel/button.svg" id="18_bvb6r"]
+[ext_resource type="Texture2D" uid="uid://dkxjcwkg2netf" path="res://assets/textures/gui/bevel/compoundsButtonActive.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://dk38u8t166r53" path="res://assets/textures/gui/bevel/buttonActive.svg" id="19_kggoo"]
+[ext_resource type="Texture2D" uid="uid://bkwy8wv725emn" path="res://assets/textures/gui/bevel/buttonHover.svg" id="20_4yi7b"]
+[ext_resource type="Texture2D" uid="uid://dglc11477jgka" path="res://assets/textures/gui/bevel/helpButtonActive.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://dc80ruc0bw3sb" path="res://assets/textures/gui/bevel/buttonDisabled.svg" id="21_ci2j4"]
+[ext_resource type="Texture2D" uid="uid://c8fnery2jphca" path="res://assets/textures/gui/bevel/searchButtonHover.png" id="22"]
+[ext_resource type="Script" uid="uid://do8l0bc7etxjc" path="res://src/microbe_stage/SpeedButton.cs" id="22_0o6rj"]
+[ext_resource type="Texture2D" uid="uid://c6rgyr5rhb352" path="res://assets/textures/gui/bevel/suicideButtonHover.png" id="23"]
+[ext_resource type="LabelSettings" uid="uid://cwi2hxs06xut5" path="res://src/gui_common/fonts/Body-Bold-Normal.tres" id="23_4yi7b"]
+[ext_resource type="Texture2D" uid="uid://dt32f5t6b4u1u" path="res://assets/textures/gui/bevel/statisticsButtonActive.png" id="24"]
+[ext_resource type="LabelSettings" uid="uid://chasppwihgufu" path="res://src/gui_common/fonts/Body-Bold-Small.tres" id="24_ci2j4"]
+[ext_resource type="Script" uid="uid://dijae13t7sqr" path="res://src/microbe_stage/HUDBottomBar.cs" id="26"]
+[ext_resource type="Texture2D" uid="uid://c2fhsjrbtkfs1" path="res://assets/textures/gui/bevel/ThermovisionButton.svg" id="26_guvij"]
+[ext_resource type="Texture2D" uid="uid://b31550jo4hwox" path="res://assets/textures/gui/bevel/ThermovisionButtonActive.svg" id="27_pc17v"]
+[ext_resource type="Texture2D" uid="uid://c64hu6j38lxjf" path="res://assets/textures/gui/bevel/ThermovisionButtonHover.svg" id="28_u7j1e"]
+[ext_resource type="Texture2D" uid="uid://dll34ycuw8wqn" path="res://assets/textures/gui/bevel/ThermovisionButtonDisabled.svg" id="29_l10eo"]
+
+[sub_resource type="StyleBoxEmpty" id="27"]
+
+[node name="HUDBottomBar" type="HBoxContainer" unique_id=506249946 node_paths=PackedStringArray("pauseButton", "heatButton", "speedButton", "compoundsButton", "environmentButton", "processPanelButton", "suicideButton", "ProcessPanelButtonControl")]
+custom_minimum_size = Vector2(0, 35)
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -35.0
+offset_right = 449.0
+grow_vertical = 0
+script = ExtResource("26")
+pauseButton = NodePath("PauseButtonMargin/PlayButton")
+heatButton = NodePath("HeatViewButton")
+speedButton = NodePath("SpeedButton")
+compoundsButton = NodePath("CompoundsButton")
+environmentButton = NodePath("EnvironmentButton")
+processPanelButton = NodePath("ChemicalButton")
+suicideButton = NodePath("SuicideButton")
+ProcessPanelButtonControl = NodePath("ChemicalButton")
+
+[node name="OpenMenu" type="TextureButton" parent="." unique_id=474376962]
+custom_minimum_size = Vector2(46, 35)
+layout_mode = 2
+tooltip_text = "STAGE_MENU_BUTTON_TOOLTIP"
+texture_normal = ExtResource("4")
+texture_pressed = ExtResource("11")
+texture_hover = ExtResource("12")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="PauseButtonMargin" type="MarginContainer" parent="." unique_id=1504242947]
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_vertical = 8
+
+[node name="PlayButton" parent="PauseButtonMargin" unique_id=1738175148 instance=ExtResource("6")]
+layout_mode = 2
+PauseButtonTooltip = "PAUSE_TOOLTIP"
+PlayButtonTooltip = "RESUME_TOOLTIP"
+PauseButtonMode = true
+
+[node name="EnvironmentButton" type="TextureButton" parent="." unique_id=115949233]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+tooltip_text = "ENVIRONMENT_BUTTON_MICROBE_TOOLTIP"
+toggle_mode = true
+action_mode = 0
+texture_normal = ExtResource("7")
+texture_pressed = ExtResource("10")
+texture_hover = ExtResource("15")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="CompoundsButton" type="TextureButton" parent="." unique_id=1718750020]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+tooltip_text = "COMPOUNDS_BUTTON_MICROBE_TOOLTIP"
+focus_mode = 0
+toggle_mode = true
+action_mode = 0
+texture_normal = ExtResource("9")
+texture_pressed = ExtResource("19")
+texture_hover = ExtResource("13")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="ChemicalButton" type="TextureButton" parent="." unique_id=1822322811]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+tooltip_text = "CHEMICAL_BUTTON_MICROBE_TOOLTIP"
+focus_mode = 0
+toggle_mode = true
+texture_normal = ExtResource("12_r44vw")
+texture_pressed = ExtResource("13_qgxfk")
+texture_hover = ExtResource("14_ti1r5")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="StatisticsButton" type="TextureButton" parent="." unique_id=63097749]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+tooltip_text = "STATISTICS"
+focus_mode = 0
+texture_normal = ExtResource("2")
+texture_pressed = ExtResource("24")
+texture_hover = ExtResource("18")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="SpeedButton" type="TextureButton" parent="." unique_id=1625839572 node_paths=PackedStringArray("label")]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+tooltip_text = "SPEED_TOGGLE_TOOLTIP"
+focus_mode = 0
+toggle_mode = true
+action_mode = 0
+texture_normal = ExtResource("18_bvb6r")
+texture_pressed = ExtResource("19_kggoo")
+texture_hover = ExtResource("20_4yi7b")
+texture_disabled = ExtResource("21_ci2j4")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("22_0o6rj")
+normalSize = ExtResource("23_4yi7b")
+withDecimalSize = ExtResource("24_ci2j4")
+label = NodePath("Label")
+
+[node name="Label" type="Label" parent="SpeedButton" unique_id=864557617]
+editor_description = "PLACEHOLDER"
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "2x"
+label_settings = ExtResource("23_4yi7b")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SearchButton" type="TextureButton" parent="." unique_id=819359262]
+modulate = Color(0.384314, 0.384314, 0.384314, 1)
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+focus_mode = 0
+disabled = true
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("17")
+texture_hover = ExtResource("22")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="SuicideButton" type="TextureButton" parent="." unique_id=45342156]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+tooltip_text = "SUICIDE_BUTTON_TOOLTIP"
+focus_mode = 0
+texture_normal = ExtResource("1")
+texture_pressed = ExtResource("23")
+texture_hover = ExtResource("23")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="QuestionMarkButton" type="TextureButton" parent="." unique_id=299461397]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+tooltip_text = "HELP_BUTTON_TOOLTIP"
+focus_mode = 0
+texture_normal = ExtResource("3")
+texture_pressed = ExtResource("21")
+texture_hover = ExtResource("16")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="HeatViewButton" type="TextureButton" parent="." unique_id=949163463]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+tooltip_text = "TOGGLE_HEAT_VIEW_TOOLTIP"
+focus_mode = 0
+disabled = true
+toggle_mode = true
+texture_normal = ExtResource("26_guvij")
+texture_pressed = ExtResource("27_pc17v")
+texture_hover = ExtResource("28_u7j1e")
+texture_disabled = ExtResource("29_l10eo")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="HSeparator" type="HSeparator" parent="." unique_id=2128205503]
+custom_minimum_size = Vector2(15, 0)
+layout_mode = 2
+theme_override_styles/separator = SubResource("27")
+
+[connection signal="pressed" from="OpenMenu" to="." method="MenuPressed"]
+[connection signal="OnPressed" from="PauseButtonMargin/PlayButton" to="." method="PausePressed"]
+[connection signal="pressed" from="EnvironmentButton" to="." method="EnvironmentButtonPressed"]
+[connection signal="pressed" from="CompoundsButton" to="." method="CompoundsButtonPressed"]
+[connection signal="pressed" from="ChemicalButton" to="." method="ProcessButtonPressed"]
+[connection signal="pressed" from="StatisticsButton" to="." method="StatisticsButtonPressed"]
+[connection signal="pressed" from="SpeedButton" to="." method="SpeedButtonPressed"]
+[connection signal="pressed" from="SuicideButton" to="." method="SuicideButtonPressed"]
+[connection signal="pressed" from="QuestionMarkButton" to="." method="HelpButtonPressed"]
+[connection signal="toggled" from="HeatViewButton" to="." method="HeatButtonPressed"]

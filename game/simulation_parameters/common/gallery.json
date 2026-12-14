@@ -1,0 +1,841 @@
+﻿{
+  "ConceptArt": {
+    "Name": "CONCEPT_ART",
+    "AssetCategories": {
+      "MicrobeStage": {
+        "Name": "MICROBE_STAGE",
+        "Assets": [
+          {
+            "Title": "Abyss",
+            "Artist": "Zorkman",
+            "ResourcePath": "res://assets/concept_art/abyss.jpg"
+          },
+          {
+            "Title": "Cell",
+            "Artist": "MirrorMonkey2",
+            "ResourcePath": "res://assets/concept_art/cell.jpeg"
+          },
+          {
+            "Title": "Cell Gang",
+            "Artist": "Uniow",
+            "ResourcePath": "res://assets/concept_art/cell-gang-clean.jpg"
+          },
+          {
+            "Title": "Cells",
+            "Artist": "Uniow",
+            "ResourcePath": "res://assets/concept_art/cells2.jpg"
+          },
+          {
+            "TItle": "Even More Cells",
+            "Artist": "Uniow",
+            "ResourcePath": "res://assets/concept_art/even-more-cells.jpg"
+          },
+          {
+            "Title": "Floor Dance Party",
+            "Artist": "Uniow",
+            "ResourcePath": "res://assets/concept_art/floordanceparty.jpg"
+          },
+          {
+            "Title": "Flagellum Concepts",
+            "Artist": "KloudCreator",
+            "ResourcePath": "res://assets/concept_art/flagellum-concepts.jpg"
+          },
+          {
+            "Title": "Membrane",
+            "Artist": "Narotiza",
+            "ResourcePath": "res://assets/concept_art/membrane.jpg"
+          },
+          {
+            "Title": "Micro Nuggets",
+            "Artist": "Uniow",
+            "ResourcePath": "res://assets/concept_art/gameplay2.jpg"
+          },
+          {
+            "Title": "Micro Bubbles",
+            "Artist": "Mr42",
+            "ResourcePath": "res://assets/concept_art/MicroBubbles.png"
+          },
+          {
+            "Title": "Sea Floor",
+            "Artist": "Uniow",
+            "ResourcePath": "res://assets/concept_art/floor.jpg"
+          }
+        ]
+      },
+      "MulticellularStage": {
+        "Name": "MULTICELLULAR_STAGE",
+        "Assets": [
+          {
+            "Title": "Been Grinding for Da View",
+            "Artist": "Uniow",
+            "ResourcePath": "res://assets/concept_art/been-grinding-for-da-view.jpg"
+          },
+          {
+            "Title": "Early Evolution Aquatic",
+            "Artist": "KloudCreator",
+            "ResourcePath": "res://assets/concept_art/early-evolution-aquatic.jpg"
+          },
+          {
+            "Title": "Multicellular Scene",
+            "Artist": "Awez",
+            "ResourcePath": "res://assets/concept_art/multicellular-scene.jpg"
+          },
+          {
+            "Title": "Oxalic Roots",
+            "Artist": "Mr42",
+            "ResourcePath": "res://assets/concept_art/Oxalic_Roots.png"
+          },
+          {
+            "Title": "Mud Slugs",
+            "Artist": "Bolsa",
+            "ResourcePath": "res://assets/concept_art/MudSlug.jpg"
+          },
+          {
+            "Title": "Vitrium",
+            "Artist": "Bolsa",
+            "ResourcePath": "res://assets/concept_art/Vitrium.png"
+          },
+          {
+            "Title": "Pink Colonies",
+            "Artist": "Bolsa",
+            "ResourcePath": "res://assets/concept_art/Pink Colonies.png"
+          },
+          {
+            "Title": "Microchase",
+            "Artist": "Bolsa",
+            "ResourcePath": "res://assets/concept_art/Microchase.png"
+          },
+          {
+            "Title": "Liberty pili",
+            "Artist": "Bolsa",
+            "ResourcePath": "res://assets/concept_art/Liberty Pili.png"
+          },
+          {
+            "Title": "Bioluminescent Corals",
+            "Artist": "Bolsa",
+            "ResourcePath": "res://assets/concept_art/Bioluminescent Corals.png"
+          }
+        ]
+      },
+      "MacroscopicStage": {
+        "Name": "MACROSCOPIC_STAGE",
+        "Assets": [
+          {
+            "Title": "Disturbance",
+            "Artist": "~sciocont",
+            "ResourcePath": "res://assets/concept_art/disturbance.jpg"
+          },
+          {
+            "Title": "Lizard",
+            "Artist": "~sciocont",
+            "ResourcePath": "res://assets/concept_art/lizard.jpg"
+          },
+          {
+            "Title": "Romp",
+            "Artist": "~sciocont",
+            "ResourcePath": "res://assets/concept_art/romp.jpg"
+          },
+          {
+            "Title": "Tree Creature",
+            "Artist": "MirrorMonkey2",
+            "ResourcePath": "res://assets/concept_art/tree-creature.jpg"
+          },
+          {
+            "Title": "Ocean",
+            "Artist": "~sciocont",
+            "ResourcePath": "res://assets/concept_art/ocean.jpg"
+          },
+          {
+            "Title": "Motherly Love",
+            "Artist": "Trappist-1e",
+            "ResourcePath": "res://assets/concept_art/Motherly_Love_by_Trappist-1e.png"
+          },
+          {
+            "Title": "Microbial Clouds",
+            "Artist": "Bolsa",
+            "ResourcePath": "res://assets/concept_art/Microbial Clouds.png"
+          },
+          {
+            "Title": "Tidepool Colonies",
+            "Artist": "Bolsa",
+            "ResourcePath": "res://assets/concept_art/Tidepool Colonies.png"
+          },
+          {
+            "Title": "Intercepted",
+            "Artist": "Bolsa",
+            "ResourcePath": "res://assets/concept_art/Intercepted.png"
+          }
+        ]
+      },
+      "General": {
+        "Name": "GENERAL",
+        "Assets": [
+          {
+            "Title": "Menu Background 1",
+            "Artist": "kertit",
+            "ResourcePath": "res://assets/textures/gui/BG_Menu01.png"
+          },
+          {
+            "Title": "Menu Background 2",
+            "Artist": "kertit",
+            "ResourcePath": "res://assets/textures/gui/BG_Menu02.png"
+          },
+          {
+            "Title": "Menu Background 3",
+            "Artist": "Zorkman",
+            "ResourcePath": "res://assets/textures/gui/BG_Menu03.png"
+          },
+          {
+            "Title": "Shining Planet",
+            "Artist": "~sciocont",
+            "ResourcePath": "res://assets/concept_art/shining-planet.jpg"
+          },
+          {
+            "Title": "Tribe Gang",
+            "Artist": "Uniow",
+            "ResourcePath": "res://assets/concept_art/tribe-gang.jpg"
+          }
+        ]
+      }
+    }
+  },
+  "Models": {
+    "Name": "MODELS",
+    "AssetCategories": {
+      "MicrobeStage": {
+        "Name": "MICROBE_STAGE",
+        "Assets": [
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/BariteTerrainChunk1.tscn",
+            "MeshNodePath": "barite1",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/BariteTerrainChunk2.tscn",
+            "MeshNodePath": "barite2",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/BasaltTerrainChunk1.tscn",
+            "MeshNodePath": "basalt1",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/BasaltTerrainChunk2.tscn",
+            "MeshNodePath": "basalt2",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/CalciteTerrainChunk1.tscn",
+            "MeshNodePath": "calcite1",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/CalciteTerrainChunk2.tscn",
+            "MeshNodePath": "calcite2",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.tscn",
+            "MeshNodePath": "chalcopyrite1",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk2.tscn",
+            "MeshNodePath": "chalcopyrite2",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/ClayTerrainChunk1.tscn",
+            "MeshNodePath": "clay1",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/ClayTerrainChunk2.tscn",
+            "MeshNodePath": "clay2",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/GabbroTerrainChunk1.tscn",
+            "MeshNodePath": "gabbro1",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/GabbroTerrainChunk2.tscn",
+            "MeshNodePath": "gabbro2",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/PolymetallicNoduleTerrainChunk1.tscn",
+            "MeshNodePath": "polymetallicnodule1",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/PolymetallicNoduleTerrainChunk2.tscn",
+            "MeshNodePath": "polymetallicnodule2",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/PolymetallicNoduleTerrainChunk3.tscn",
+            "MeshNodePath": "polymetallicnodule3",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/PyriteTerrainChunk1.tscn",
+            "MeshNodePath": "pyrite1",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/PyriteTerrainChunk2.tscn",
+            "MeshNodePath": "pyrite2",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk1.tscn",
+            "MeshNodePath": "quartz1",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk2.tscn",
+            "MeshNodePath": "quartz2",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk3.tscn",
+            "MeshNodePath": "quartz3",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/SerpentiniteTerrainChunk1.tscn",
+            "MeshNodePath": "serpentinite1",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/SerpentiniteTerrainChunk2.tscn",
+            "MeshNodePath": "serpentinite2",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/ZincOxideTerrainChunk1.tscn",
+            "MeshNodePath": "zincoxide1",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/ZincOxideTerrainChunk2.tscn",
+            "MeshNodePath": "zincoxide2",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/Iceshard1.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/IceChunkSmall1.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/IceChunkSmall2.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/IceChunkLarge1.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/IceChunkLarge2.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/IceChunkLarge3.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/IceChunkSnowflake.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/IceSnowflakeChunk1.tscn",
+            "MeshNodePath": "snowflake1",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/IceSnowflakeChunk2.tscn",
+            "MeshNodePath": "snowflake2",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/IceSnowflakeChunk3.tscn",
+            "MeshNodePath": "snowflake3",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/PhosphateChunkStruviteSmall1.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/PhosphateChunkStruviteSmall2.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/PhosphateChunkStruviteLarge.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/PhosphateChunkApatiteSmall1.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/PhosphateChunkApatiteLarge1.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/Iron3.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/Iron4.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/Iron5.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/IronRock1.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/IronRock2.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/BindingAgent.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Chemoplast.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Chemoreceptor.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/ChemoSynthesizingProteins.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Chloroplast.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Chromatophore.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Cilia.tscn",
+            "Type": "ModelScene",
+            "MeshNodePath": "Armature/Skeleton3D/CiliaMesh"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Cytoplasm.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Ferroplast.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Flagellum.tscn",
+            "Type": "ModelScene",
+            "MeshNodePath": "Armature_001/Skeleton3D/FlagellumMesh"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Hydrogenase.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Hydrogenosome.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Lysosome.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Melanosome.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Metabolosome.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Mitochondrion.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Mucocyst.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Nitrogenase.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/NitrogenFixingPlastid.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Nucleus.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Oxytoxy.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/OxytoxyProteins.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Pilus.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/PilusInjector.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Rusticyanin.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/SignalingAgent.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/SlimeJet.tscn",
+            "Type": "ModelScene",
+            "MeshNodePath": "Armature/Skeleton3D/Mesh"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Thermoplast.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Thermosynthase.tscn",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Vacuole.tscn",
+            "Type": "ModelScene"
+          }
+        ]
+      },
+      "MulticellularStage": {
+        "Name": "MULTICELLULAR_STAGE",
+        "Assets": [
+          {
+            "ResourcePath": "res://assets/models/organelles/Actomyosin.tscn",
+            "Type": "ModelScene",
+            "MeshNodePath": "Armature/Skeleton3D/Actomyosin"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Axon.tscn",
+            "Type": "ModelScene",
+            "MeshNodePath": "Armature/AxonMesh"
+          }
+        ]
+      },
+      "MacroscopicStage": {
+        "Name": "MACROSCOPIC_STAGE",
+        "Assets": [
+          {
+            "ResourcePath": "res://assets/models/microbe_terrain/HydrothermalVent1.tscn",
+            "MeshNodePath": "UnderwaterChimney/BigChimney",
+            "Type": "ModelScene"
+          },
+          {
+            "ResourcePath": "res://assets/models/organelles/Myofibril.tscn",
+            "Type": "ModelScene"
+          }
+        ]
+      }
+    }
+  },
+  "Music": {
+    "Name": "MUSIC",
+    "AssetCategories": {
+      "All": {
+        "Name": "ALL",
+        "Assets": [
+          {
+            "ResourcePath": "res://assets/sounds/extinct2.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Narotiza",
+            "Title": "Extinction Theme"
+          }
+        ]
+      },
+      "Menu": {
+        "Name": "MENU",
+        "Assets": [
+          {
+            "ResourcePath": "res://assets/sounds/main-menu-theme-1.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Oliveriver",
+            "Title": "Main Theme"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/main-menu-theme-2.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "hongchong7",
+            "Title": "Main Theme (Original)"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/main-menu-theme-jazz.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Oliveriver",
+            "Title": "Main Theme (Jazz Remix)"
+          }
+        ]
+      },
+      "MicrobeStage": {
+        "Name": "MICROBE_STAGE",
+        "Assets": [
+          {
+            "ResourcePath": "res://assets/sounds/microbe-theme-1.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Oliveriver",
+            "Title": "Microbe Theme 1"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-theme-3.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "LegoHoss and Oliveriver",
+            "Title": "Microbe Theme 2"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-theme-4.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Oliveriver",
+            "Title": "Microbe Theme 3"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-theme-5.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Alessandro Penna",
+            "Title": "Microbe Theme 4"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-theme-6.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Oliveriver",
+            "Title": "Microbe Theme 5"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-theme-7.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Oliveriver",
+            "Title": "Microbe Theme 6"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-theme-8.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "aaronmkersh",
+            "Title": "Crucible"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-theme-9.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "aaronmkersh",
+            "Title": "Cradle"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-theme-10.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "QuantumCrab",
+            "Title": "Solstice"
+          }
+        ]
+      },
+      "MicrobeEditor": {
+        "Name": "MICROBE_EDITOR",
+        "Assets": [
+          {
+            "ResourcePath": "res://assets/sounds/microbe-editor-theme-1.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Totemaster and Alessandro Penna",
+            "Title": "Microbe Editor Theme 1"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-editor-theme-2.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Oliveriver",
+            "Title": "Microbe Editor Theme 2"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-editor-theme-3.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Oliveriver",
+            "Title": "Microbe Editor Theme 3"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-editor-theme-4.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Oliveriver",
+            "Title": "Microbe Editor Theme 4"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-editor-theme-5.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Oliveriver",
+            "Title": "Microbe Editor Theme 5"
+          }
+        ]
+      },
+      "MulticellularStage": {
+        "Name": "MULTICELLULAR_STAGE",
+        "Assets": [
+          {
+            "ResourcePath": "res://assets/sounds/multicellular-theme-1.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Oliveriver",
+            "Title": "Multicellular Theme"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/multicellular-theme-2.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Oliveriver",
+            "Title": "Ocean Theme"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/multicellular-theme-3.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Oliveriver",
+            "Title": "Ice Ocean Theme"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/multicellular-theme-4.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "LegoHoss",
+            "Title": "Multicellular Theme 2"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/multicellular-theme-5.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "LegoHoss",
+            "Title": "Underwater Theme"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/multicellular-theme-6.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Oliveriver",
+            "Title": "Multicellular Theme 3"
+          }
+        ]
+      },
+      "MulticellularEditor": {
+        "Name": "MULTICELLULAR_EDITOR",
+        "Assets": [
+          {
+            "ResourcePath": "res://assets/sounds/multicellular-editor-theme-1.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Narotiza",
+            "Title": "Multicellular Editor Theme"
+          }
+        ]
+      },
+      "MacroscopicStage": {
+        "Name": "MACROSCOPIC_STAGE",
+        "Assets": [
+          {
+            "ResourcePath": "res://assets/sounds/macroscopic-theme-1.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "aaronmkersh",
+            "Title": "Low Tide"
+          }
+        ]
+      },
+      "MacroscopicEditor": {
+        "Name": "MACROSCOPIC_EDITOR",
+        "Assets": [
+          {
+            "ResourcePath": "res://assets/sounds/macroscopic-editor-theme-1.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "aaronmkersh",
+            "Title": "Sway"
+          }
+        ]
+      },
+      "AwareStage": {
+        "Name": "AWARE_STAGE",
+        "Assets": [
+          {
+            "ResourcePath": "res://assets/sounds/aware-theme-1.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Oliveriver",
+            "Title": "Aware Theme"
+          }
+        ]
+      },
+      "AwakeningStage": {
+        "Name": "AWAKENING_STAGE",
+        "Assets": [
+          {
+            "ResourcePath": "res://assets/sounds/awakening-theme-1.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Oliveriver",
+            "Title": "Awakening Theme"
+          }
+        ]
+      },
+      "SocietyStage": {
+        "Name": "SOCIETY_STAGE",
+        "Assets": [
+          {
+            "ResourcePath": "res://assets/sounds/society-theme-1.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Oliveriver",
+            "Title": "Society Theme"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/society-theme-2.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Oliveriver",
+            "Title": "Rainforest Tribe Theme"
+          }
+        ]
+      },
+      "IndustrialStage": {
+        "Name": "INDUSTRIAL_STAGE",
+        "Assets": [
+          {
+            "ResourcePath": "res://assets/sounds/industrial-theme-1.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Oliveriver",
+            "Title": "Democracy Theme"
+          }
+        ]
+      },
+      "SpaceStage": {
+        "Name": "SPACE_STAGE",
+        "Assets": [
+          {
+            "ResourcePath": "res://assets/sounds/space-theme-1.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Oliveriver",
+            "Title": "Space Voyage Theme"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/space-theme-2.ogg",
+            "Type": "AudioPlayback",
+            "Artist": "Oliveriver",
+            "Title": "Space Combat Theme"
+          }
+        ]
+      }
+    }
+  }
+}

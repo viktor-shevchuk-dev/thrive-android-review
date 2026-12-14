@@ -1,0 +1,38 @@
+[configuration]
+
+entry_symbol = "ThriveExtensionLibraryInit"
+compatibility_minimum = "4.5"
+reloadable = false
+
+[libraries]
+
+# As this cannot load different ones for different CPUs, we always use the
+# non-avx variant. If support is ever added the NativeInterop class needs
+# also get the fix.
+
+macos.debug.arm64 = "res://lib/debug/libthrive_extension_without_avx.dylib"
+macos.arm64 = "res://lib/libthrive_extension_without_avx.dylib"
+macos.debug.x86_64 = "res://lib/debug/libthrive_extension_without_avx.dylib"
+macos.x86_64 = "res://lib/libthrive_extension_without_avx.dylib"
+
+# 32-bit version if we ever want to support that again
+# windows.debug.x86_32 = "res://lib/debug/libthrive_extension_without_avx.x86_32.dll"
+# windows.release.x86_32 = "res://lib/libthrive_extension_without_avx.x86_32.dll"
+
+windows.debug.x86_64 = "res://lib/debug/libthrive_extension_without_avx.dll"
+windows.release.x86_64 = "res://lib/libthrive_extension_without_avx.dll"
+linux.debug.x86_64 = "res://lib/debug/libthrive_extension_without_avx.so" 
+linux.release.x86_64 = "res://lib/libthrive_extension_without_avx.so"
+android.arm64 = "res://lib/android/arm64/libthrive_extension_without_avx.so"
+
+# TODO: other architectures and phones
+# linux.debug.arm64 = "res://lib/debug/libthrive_extension_without_avx.arm64.so"
+# linux.release.arm64 = "res://lib/libthrive_extension_without_avx.arm64.so"
+# linux.debug.rv64 = "res://lib/debug/libthrive_extension_without_avx.rv64.so"
+# linux.release.rv64 = "res://lib/libthrive_extension_without_avx.rv64.so"
+# android.debug.x86_64 = "res://lib/debug/libthrive_extension_without_avx.android.x86_64.so"
+# android.release.x86_64 = "res://lib/libthrive_extension_without_avx.android.x86_64.so"
+
+[dependencies]
+
+android.arm64 = { "res://lib/android/arm64/libthrive_native_without_avx.so": "" }

@@ -1,0 +1,405 @@
+[gd_scene format=3 uid="uid://bt4wq0ddch84i"]
+
+[ext_resource type="Script" uid="uid://0bqayucvq028" path="res://src/thriveopedia/Thriveopedia.cs" id="1"]
+[ext_resource type="Theme" uid="uid://b4cx0o110g4b6" path="res://src/gui_common/thrive_theme.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://camjm54dldghh" path="res://assets/textures/gui/bevel/homeButtonHover.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://w4gnovw8c1hc" path="res://assets/textures/gui/bevel/homeButton.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://bwhpoof7sbjta" path="res://assets/textures/gui/bevel/homeButtonActive.png" id="5"]
+[ext_resource type="PackedScene" uid="uid://bcy1o8pg86owe" path="res://src/thriveopedia/pages/ThriveopediaHomePage.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://dkl35gpkwqmvf" path="res://assets/textures/gui/bevel/undoButton.svg" id="6_rd700"]
+[ext_resource type="Texture2D" uid="uid://b5wnch57nfdkl" path="res://assets/textures/gui/bevel/undoButtonActive.svg" id="7_3656w"]
+[ext_resource type="Texture2D" uid="uid://bqw1s2p3cp5m7" path="res://assets/textures/gui/bevel/undoButtonHover.svg" id="8_kjc2f"]
+[ext_resource type="Texture2D" uid="uid://dkiesgcdqnups" path="res://assets/textures/gui/bevel/undoButtonDisabled.svg" id="9_gn4g4"]
+[ext_resource type="Texture2D" uid="uid://cvvbaukcnwwnx" path="res://assets/textures/gui/bevel/redoButton.svg" id="10_qwpey"]
+[ext_resource type="Texture2D" uid="uid://cwh0nxswd7bbw" path="res://assets/textures/gui/bevel/redoButtonActive.svg" id="11_kq81e"]
+[ext_resource type="Texture2D" uid="uid://bhlaommxe558b" path="res://assets/textures/gui/bevel/redoButtonHover.svg" id="12_78la0"]
+[ext_resource type="Texture2D" uid="uid://gwmteib7k8wi" path="res://assets/textures/gui/bevel/redoButtonDisabled.svg" id="13_howxx"]
+[ext_resource type="LabelSettings" uid="uid://cdmmfuswkgrko" path="res://src/gui_common/fonts/Title-Regular-Big.tres" id="17_rwtrt"]
+[ext_resource type="Texture2D" uid="uid://drtvfxngr7b3l" path="res://assets/textures/gui/bevel/closeButton.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://dvvbhlhu5q75n" path="res://assets/textures/gui/bevel/closeButtonHover.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://n2jriipvee8l" path="res://assets/textures/gui/bevel/closeButtonActive.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://dq4vgh4rhhk55" path="res://assets/textures/gui/bevel/navigationButton.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://rq3vjvh31df5" path="res://assets/textures/gui/bevel/navigationButtonHover.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://r81yhcuka8ch" path="res://assets/textures/gui/bevel/navigationButtonActive.png" id="24"]
+[ext_resource type="PackedScene" uid="uid://bgeijgq7runaw" path="res://src/gui_common/FocusGrabber.tscn" id="26"]
+
+[sub_resource type="Animation" id="1"]
+resource_name = "Collapse"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../..:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../..:custom_minimum_size")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(-2, 1),
+"update": 0,
+"values": [Vector2(231, 0), Vector2(0, 0)]
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../../../../../..")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.4),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"OnTreeCollapseStateChanged"
+}]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../../..:theme_override_constants/separation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [15, 0]
+}
+
+[sub_resource type="Animation" id="2"]
+resource_name = "Expand"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../..:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../..:custom_minimum_size")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(231, 0)]
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../../../../../..")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.4),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"OnTreeCollapseStateChanged"
+}]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../../..:theme_override_constants/separation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.23333333),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [15]
+}
+
+[sub_resource type="Animation" id="3"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../..:custom_minimum_size")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(231, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../..:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../../..:theme_override_constants/separation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [15]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_4nf6r"]
+_data = {
+&"Collapse": SubResource("1"),
+&"Expand": SubResource("2"),
+&"RESET": SubResource("3")
+}
+
+[node name="Thriveopedia" type="Control" unique_id=164322853 node_paths=PackedStringArray("backButton", "forwardButton", "pageContainer", "pageTreeContainer", "pageTreeContainerAnim", "pageTitle", "viewOnlineButton", "pageTree", "homePage")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2")
+script = ExtResource("1")
+backButton = NodePath("MarginContainer/VBoxContainer/HBoxContainer2/BackButton")
+forwardButton = NodePath("MarginContainer/VBoxContainer/HBoxContainer2/ForwardButton")
+pageContainer = NodePath("MarginContainer/VBoxContainer/HBoxContainer3/MarginContainer")
+pageTreeContainer = NodePath("MarginContainer/VBoxContainer/HBoxContainer3/Control/PanelContainer")
+pageTreeContainerAnim = NodePath("MarginContainer/VBoxContainer/HBoxContainer3/AnimationPlayer")
+pageTitle = NodePath("MarginContainer/VBoxContainer/HBoxContainer2/PageTitle")
+viewOnlineButton = NodePath("MarginContainer/VBoxContainer/HBoxContainer2/ViewOnlineButton")
+pageTree = NodePath("MarginContainer/VBoxContainer/HBoxContainer3/Control/PanelContainer/MarginContainer/VBoxContainer/PageTree")
+homePage = NodePath("MarginContainer/VBoxContainer/HBoxContainer3/MarginContainer/ThriveopediaHomePage")
+
+[node name="Overlay" type="ColorRect" parent="." unique_id=80300234]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_force_pass_scroll_events = false
+color = Color(0, 0, 0, 0.823529)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1310924619]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1059418955]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1604105475]
+layout_mode = 2
+
+[node name="CollapseTreeButton" type="TextureButton" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=545966323]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+tooltip_text = "TOGGLE_NAVIGATION_TREE"
+focus_neighbor_left = NodePath(".")
+focus_neighbor_right = NodePath("../BackButton")
+focus_neighbor_bottom = NodePath("../../HBoxContainer3/Control/PanelContainer/MarginContainer/VBoxContainer/PageTree")
+focus_next = NodePath("../BackButton")
+focus_previous = NodePath("../../HBoxContainer3/Control/PanelContainer/MarginContainer/VBoxContainer/PageTree")
+toggle_mode = true
+texture_normal = ExtResource("22")
+texture_pressed = ExtResource("24")
+texture_hover = ExtResource("23")
+texture_focused = ExtResource("23")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Control2" type="Control" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=2035777157]
+custom_minimum_size = Vector2(75, 0)
+layout_mode = 2
+
+[node name="BackButton" type="TextureButton" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=967900364]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+tooltip_text = "PAGE_BACK"
+focus_neighbor_left = NodePath("../CollapseTreeButton")
+focus_neighbor_right = NodePath("../ForwardButton")
+focus_neighbor_bottom = NodePath("../../HBoxContainer3/Control/PanelContainer/MarginContainer/VBoxContainer/PageTree")
+focus_next = NodePath("../ForwardButton")
+focus_previous = NodePath("../CollapseTreeButton")
+disabled = true
+texture_normal = ExtResource("6_rd700")
+texture_pressed = ExtResource("7_3656w")
+texture_hover = ExtResource("8_kjc2f")
+texture_disabled = ExtResource("9_gn4g4")
+texture_focused = ExtResource("8_kjc2f")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="ForwardButton" type="TextureButton" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1291633260]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+tooltip_text = "PAGE_FORWARD"
+focus_neighbor_left = NodePath("../BackButton")
+focus_neighbor_right = NodePath("../HomeButton")
+focus_neighbor_bottom = NodePath("../../HBoxContainer3/Control/PanelContainer/MarginContainer/VBoxContainer/PageTree")
+focus_next = NodePath("../HomeButton")
+focus_previous = NodePath("../BackButton")
+disabled = true
+texture_normal = ExtResource("10_qwpey")
+texture_pressed = ExtResource("11_kq81e")
+texture_hover = ExtResource("12_78la0")
+texture_disabled = ExtResource("13_howxx")
+texture_focused = ExtResource("12_78la0")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="HomeButton" type="TextureButton" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=407384561]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+tooltip_text = "HOME"
+focus_neighbor_left = NodePath("../ForwardButton")
+focus_neighbor_right = NodePath("../CloseButton")
+focus_neighbor_bottom = NodePath("../../HBoxContainer3/Control/PanelContainer/MarginContainer/VBoxContainer/PageTree")
+focus_next = NodePath("../CloseButton")
+focus_previous = NodePath("../ForwardButton")
+texture_normal = ExtResource("4")
+texture_pressed = ExtResource("5")
+texture_hover = ExtResource("3")
+texture_focused = ExtResource("3")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Control3" type="Control" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1386610260]
+custom_minimum_size = Vector2(8, 0)
+layout_mode = 2
+
+[node name="PageTitle" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=153917236]
+layout_mode = 2
+text = "PAGE_TITLE"
+label_settings = ExtResource("17_rwtrt")
+
+[node name="Spacer" type="Control" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=164163407]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ViewOnlineButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1538059375]
+custom_minimum_size = Vector2(100, 35)
+layout_mode = 2
+focus_neighbor_bottom = NodePath(".")
+text = "VIEW_ONLINE"
+
+[node name="FocusGrabber" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1993369198 instance=ExtResource("26")]
+layout_mode = 2
+Priority = 2
+NodeToGiveFocusTo = NodePath("../CloseButton")
+
+[node name="CloseButton" type="TextureButton" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=377867633]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+tooltip_text = "CLOSE"
+focus_neighbor_left = NodePath("../HomeButton")
+focus_previous = NodePath("../HomeButton")
+texture_normal = ExtResource("19")
+texture_pressed = ExtResource("21")
+texture_hover = ExtResource("20")
+texture_focused = ExtResource("20")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=769314815]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 15
+
+[node name="Control" type="Control" parent="MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1410260961]
+clip_contents = true
+custom_minimum_size = Vector2(231, 0)
+layout_mode = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="MarginContainer/VBoxContainer/HBoxContainer3/Control" unique_id=272087503]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/HBoxContainer3/Control/PanelContainer" unique_id=1129873015]
+layout_mode = 2
+theme_override_constants/margin_left = 1
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer3/Control/PanelContainer/MarginContainer" unique_id=1548215666]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/HBoxContainer3/Control/PanelContainer/MarginContainer/VBoxContainer" unique_id=1136068124]
+layout_mode = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer3/Control/PanelContainer/MarginContainer/VBoxContainer/MarginContainer" unique_id=1984160325]
+layout_mode = 2
+
+[node name="SearchInput" type="LineEdit" parent="MarginContainer/VBoxContainer/HBoxContainer3/Control/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/HBoxContainer" unique_id=271496853]
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "SEARCH_PLACEHOLDER"
+
+[node name="PageTree" type="Tree" parent="MarginContainer/VBoxContainer/HBoxContainer3/Control/PanelContainer/MarginContainer/VBoxContainer" unique_id=1388514730]
+custom_minimum_size = Vector2(0, 300)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("2")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/HBoxContainer3" unique_id=826284593]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ThriveopediaHomePage" parent="MarginContainer/VBoxContainer/HBoxContainer3/MarginContainer" unique_id=87115576 instance=ExtResource("6")]
+layout_mode = 2
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1985909970]
+root_node = NodePath("../Control/PanelContainer/MarginContainer")
+libraries/ = SubResource("AnimationLibrary_4nf6r")
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer2/CollapseTreeButton" to="." method="OnCollapseTreePressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer2/BackButton" to="." method="OnBackPressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer2/ForwardButton" to="." method="OnForwardPressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer2/HomeButton" to="." method="OnHomePressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer2/ViewOnlineButton" to="." method="OnViewOnlinePressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer2/CloseButton" to="." method="OnClosePressed"]
+[connection signal="text_changed" from="MarginContainer/VBoxContainer/HBoxContainer3/Control/PanelContainer/MarginContainer/VBoxContainer/MarginContainer/HBoxContainer/SearchInput" to="." method="OnSearchUpdated"]
+[connection signal="cell_selected" from="MarginContainer/VBoxContainer/HBoxContainer3/Control/PanelContainer/MarginContainer/VBoxContainer/PageTree" to="." method="OnPageSelectedFromPageTree"]
+[connection signal="item_edited" from="MarginContainer/VBoxContainer/HBoxContainer3/Control/PanelContainer/MarginContainer/VBoxContainer/PageTree" to="." method="OnSelectedStageUpdated" binds= [true]]

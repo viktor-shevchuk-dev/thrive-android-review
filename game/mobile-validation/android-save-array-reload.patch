@@ -1,0 +1,76 @@
+diff --git a/SharedBase.Tests/Archive.Tests/ArchiveCollectionTests.cs b/SharedBase.Tests/Archive.Tests/ArchiveCollectionTests.cs
+index d6bc85d..f3225e9 100644
+--- a/SharedBase.Tests/Archive.Tests/ArchiveCollectionTests.cs
++++ b/SharedBase.Tests/Archive.Tests/ArchiveCollectionTests.cs
+@@ -385,6 +385,21 @@ public class ArchiveCollectionTests
+         Assert.True(memoryStream.Length > original.Length * sizeof(ushort) * 2 + 16);
+     }
+ 
++    [Fact]
++    public void ArchiveCollection_MixedObjectArray()
++    {
++        using var memoryStream = new MemoryStream();
++        var writer = new SArchiveMemoryWriter(memoryStream, manager);
++        var reader = new SArchiveMemoryReader(memoryStream, manager);
++        object?[] original = [12, "patch", null];
++
++        writer.WriteObject(original);
++        memoryStream.Position = 0;
++
++        var read = Assert.IsType<object[]>(reader.ReadObjectOrNull(out _));
++        Assert.Equal(original, read);
++    }
++
+     [Fact]
+     public void ArchiveCollection_NestedListTest()
+     {
+diff --git a/SharedBase/Archive/ArchiveBuiltInReaders.cs b/SharedBase/Archive/ArchiveBuiltInReaders.cs
+index 5cc0312..8e5b779 100644
+--- a/SharedBase/Archive/ArchiveBuiltInReaders.cs
++++ b/SharedBase/Archive/ArchiveBuiltInReaders.cs
+@@ -393,7 +393,7 @@ public static class ArchiveBuiltInReaders
+ 
+             var target = DetermineCommonObjectType(length, tempData);
+ 
+-            var array2 = InstantiateArray(MakeArrayType(target), length);
++            var array2 = Array.CreateInstance(target, length);
+ 
+             // Copy the data we already read
+             for (int i = 0; i < length; ++i)
+@@ -413,7 +413,7 @@ public static class ArchiveBuiltInReaders
+             return array2;
+         }
+ 
+-        var array = InstantiateArray(MakeArrayType(arrayItemType), length);
++        var array = Array.CreateInstance(arrayItemType, length);
+ 
+         for (int i = 0; i < length; ++i)
+         {
+@@ -991,15 +991,6 @@ public static class ArchiveBuiltInReaders
+         return constructor.Invoke([]);
+     }
+ 
+-    private static Array InstantiateArray(Type type, int length)
+-    {
+-        var constructor = type.GetConstructor([typeof(int)]) ?? throw new Exception("Cannot find array constructor");
+-
+-        var singleObjectArray = new object[1];
+-        singleObjectArray[0] = length;
+-        return (Array)constructor.Invoke(singleObjectArray);
+-    }
+-
+     private static IDictionary CreateDictionary(Type dictionaryType)
+     {
+         // TODO: caching for the constructor?
+@@ -1184,11 +1175,6 @@ public static class ArchiveBuiltInReaders
+         return typeof(HashSet<>).MakeGenericType(argumentTypes);
+     }
+ 
+-    private static Type MakeArrayType(Type elementType, int rank = 1)
+-    {
+-        return elementType.MakeArrayType(rank);
+-    }
+-
+     private static Type MakeGenericDictionary(Type[] argumentTypes)
+     {
+         return typeof(Dictionary<,>).MakeGenericType(argumentTypes);

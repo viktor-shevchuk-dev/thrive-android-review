@@ -1,0 +1,9 @@
+ 5e92c9802e38b54d35367b3a065f025c5cb921d2 RevolutionaryGamesCommon (heads/main)
+ 9999885ebef2b248e083bf8a34bb368f16d7bfec third_party/Arch (heads/master)
+ 86ccadebf2be137130f7f6cee7690ca0980880a4 third_party/Arch.Extended (heads/master)
+ 84ea775e800449e54490db8b9aab2e037ab29ec9 third_party/GodotPckTool (heads/master)
+-b6135315a54deb2b556219906eda8346f69bf703 third_party/GodotPckTool/third_party/cxxopts
+-55f93686c01528224f448c19128836e7df245f72 third_party/GodotPckTool/third_party/json
+ cf16769bb0ede9c45d57d06068ff0689e9702f5c third_party/JoltPhysics (cf16769)
+ f8ea55c7e889fe9ba009eee166283ea24a531001 third_party/concurrentqueue (heads/master)
+ 27d9dd23c83871e0619fca5dc2cddfbfd69e926a third_party/godot-cpp (27d9dd2)

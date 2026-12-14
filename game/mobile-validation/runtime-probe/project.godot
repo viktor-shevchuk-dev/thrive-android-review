@@ -1,0 +1,17 @@
+config_version=5
+
+[application]
+
+config/name="Thrive Runtime Probe"
+config/features=PackedStringArray("4.8", "C#", "GL Compatibility")
+run/main_scene="res://RuntimeProbe.tscn"
+
+[dotnet]
+
+project/assembly_name="ThriveRuntimeProbe"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true

@@ -1,0 +1,176 @@
+[gd_scene format=3 uid="uid://bwegwjlcioasf"]
+
+[ext_resource type="Texture2D" uid="uid://diggoda10kfmt" path="res://assets/textures/gui/bevel/button.svg" id="3_xnvnb"]
+[ext_resource type="Texture2D" uid="uid://ch76ktrn1xy7r" path="res://assets/textures/gui/bevel/randomizeButtonDisabled.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://dk38u8t166r53" path="res://assets/textures/gui/bevel/buttonActive.svg" id="4_otqx2"]
+[ext_resource type="Texture2D" uid="uid://baqkntjn5ng0y" path="res://assets/textures/gui/bevel/randomizeButton.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://bkwy8wv725emn" path="res://assets/textures/gui/bevel/buttonHover.svg" id="5_8d06q"]
+[ext_resource type="Texture2D" uid="uid://dc80ruc0bw3sb" path="res://assets/textures/gui/bevel/buttonDisabled.svg" id="6_a0v22"]
+[ext_resource type="Texture2D" uid="uid://gxd4vmydvjnf" path="res://assets/textures/gui/bevel/1xSymmetry.svg" id="7_b41wt"]
+[ext_resource type="Texture2D" uid="uid://dkl35gpkwqmvf" path="res://assets/textures/gui/bevel/undoButton.svg" id="8_3kcj4"]
+[ext_resource type="Texture2D" uid="uid://b5wnch57nfdkl" path="res://assets/textures/gui/bevel/undoButtonActive.svg" id="9_15ppm"]
+[ext_resource type="Texture2D" uid="uid://bqw1s2p3cp5m7" path="res://assets/textures/gui/bevel/undoButtonHover.svg" id="10_shn86"]
+[ext_resource type="Texture2D" uid="uid://dkiesgcdqnups" path="res://assets/textures/gui/bevel/undoButtonDisabled.svg" id="11_u7ura"]
+[ext_resource type="Texture2D" uid="uid://cvvbaukcnwwnx" path="res://assets/textures/gui/bevel/redoButton.svg" id="12_ehxfr"]
+[ext_resource type="Texture2D" uid="uid://jm2munbr7078" path="res://assets/textures/gui/bevel/randomizeButtonHover.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://cwh0nxswd7bbw" path="res://assets/textures/gui/bevel/redoButtonActive.svg" id="13_qoybt"]
+[ext_resource type="Texture2D" uid="uid://bhlaommxe558b" path="res://assets/textures/gui/bevel/redoButtonHover.svg" id="14_f7c4b"]
+[ext_resource type="Texture2D" uid="uid://c8qyts61c8a0y" path="res://assets/textures/gui/bevel/randomizeButtonActive.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://gwmteib7k8wi" path="res://assets/textures/gui/bevel/redoButtonDisabled.svg" id="15_4uesr"]
+[ext_resource type="Texture2D" uid="uid://bwt37okwu5do4" path="res://assets/textures/gui/bevel/clockButton.svg" id="16_irqtw"]
+[ext_resource type="Texture2D" uid="uid://bgtbqglkjwhic" path="res://assets/textures/gui/bevel/clockButtonActive.svg" id="17_hrteg"]
+[ext_resource type="Texture2D" uid="uid://c4bawvfnd76bv" path="res://assets/textures/gui/bevel/clockButtonHover.svg" id="18_kdcj7"]
+[ext_resource type="Texture2D" uid="uid://ch4yengbxhjsg" path="res://assets/textures/gui/bevel/clockButtonDisabled.svg" id="19_gtqnh"]
+[ext_resource type="FontFile" uid="uid://dblvrxw3ue372" path="res://assets/fonts/Lato-Italic.ttf" id="20_ffguv"]
+[ext_resource type="Theme" uid="uid://b4cx0o110g4b6" path="res://src/gui_common/thrive_theme.tres" id="21"]
+[ext_resource type="Script" uid="uid://cxn2s1oeuknqo" path="res://src/microbe_stage/editor/EditorComponentBottomLeftButtons.cs" id="22"]
+
+[sub_resource type="Animation" id="22"]
+resource_name = "invalidSpeciesNameFlash"
+length = 0.8
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:theme_override_colors/font_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6, 0.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 0.301961, 0.301961, 1), Color(1, 1, 1, 1), Color(1, 0.301961, 0.301961, 1), Color(1, 1, 1, 1), Color(1, 0.301961, 0.301961, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_b77ra"]
+_data = {
+&"invalidSpeciesNameFlash": SubResource("22")
+}
+
+[node name="EditorComponentBottomLeftButtons" type="MarginContainer" unique_id=892315490 node_paths=PackedStringArray("newButton", "speciesNameEdit", "randomizeNameButton", "symmetryButton", "symmetryIcon", "UndoButton", "RedoButton")]
+custom_minimum_size = Vector2(641, 0)
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -55.0
+offset_right = 605.0
+theme = ExtResource("21")
+theme_override_constants/margin_left = 195
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_bottom = 5
+script = ExtResource("22")
+newButton = NodePath("HBoxContainer/NewButton")
+speciesNameEdit = NodePath("HBoxContainer/HBoxContainer/SpeciesName")
+randomizeNameButton = NodePath("HBoxContainer/HBoxContainer/RandomizeButton")
+symmetryButton = NodePath("HBoxContainer/SymmetryButton")
+symmetryIcon = NodePath("HBoxContainer/SymmetryButton/SymmetryIcon")
+UndoButton = NodePath("HBoxContainer/UndoButton")
+RedoButton = NodePath("HBoxContainer/RedoButton")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=808404279]
+layout_mode = 2
+theme_override_constants/separation = 5
+alignment = 2
+
+[node name="SymmetryButton" type="TextureButton" parent="HBoxContainer" unique_id=1774106274]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+size_flags_vertical = 4
+action_mode = 0
+texture_normal = ExtResource("3_xnvnb")
+texture_pressed = ExtResource("4_otqx2")
+texture_hover = ExtResource("5_8d06q")
+texture_disabled = ExtResource("6_a0v22")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="SymmetryIcon" type="TextureRect" parent="HBoxContainer/SymmetryButton" unique_id=269071718]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("7_b41wt")
+expand_mode = 1
+
+[node name="UndoButton" type="TextureButton" parent="HBoxContainer" unique_id=333108518]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+size_flags_vertical = 4
+action_mode = 0
+texture_normal = ExtResource("8_3kcj4")
+texture_pressed = ExtResource("9_15ppm")
+texture_hover = ExtResource("10_shn86")
+texture_disabled = ExtResource("11_u7ura")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="RedoButton" type="TextureButton" parent="HBoxContainer" unique_id=1437128537]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+size_flags_vertical = 4
+action_mode = 0
+texture_normal = ExtResource("12_ehxfr")
+texture_pressed = ExtResource("13_qoybt")
+texture_hover = ExtResource("14_f7c4b")
+texture_disabled = ExtResource("15_4uesr")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="NewButton" type="TextureButton" parent="HBoxContainer" unique_id=39496717]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+size_flags_vertical = 4
+texture_normal = ExtResource("16_irqtw")
+texture_pressed = ExtResource("17_hrteg")
+texture_hover = ExtResource("18_kdcj7")
+texture_disabled = ExtResource("19_gtqnh")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Spacer" type="Control" parent="HBoxContainer" unique_id=731754224]
+custom_minimum_size = Vector2(5, 0)
+layout_mode = 2
+mouse_filter = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer" unique_id=697470766]
+custom_minimum_size = Vector2(275, 0)
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="SpeciesName" type="LineEdit" parent="HBoxContainer/HBoxContainer" unique_id=1405978560]
+custom_minimum_size = Vector2(240, 31)
+layout_mode = 2
+focus_mode = 1
+mouse_force_pass_scroll_events = false
+theme_override_fonts/font = ExtResource("20_ffguv")
+placeholder_text = "SPECIES_NAME_DOT_DOT_DOT"
+max_length = 100
+caret_blink = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="HBoxContainer/HBoxContainer/SpeciesName" unique_id=74220758]
+libraries/ = SubResource("AnimationLibrary_b77ra")
+
+[node name="RandomizeButton" type="TextureButton" parent="HBoxContainer/HBoxContainer" unique_id=1854204331]
+custom_minimum_size = Vector2(31, 31)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("15")
+texture_hover = ExtResource("13")
+texture_disabled = ExtResource("4")
+ignore_texture_size = true
+stretch_mode = 5
+
+[connection signal="button_down" from="HBoxContainer/SymmetryButton" to="." method="OnSymmetryHold"]
+[connection signal="button_up" from="HBoxContainer/SymmetryButton" to="." method="OnSymmetryReleased"]
+[connection signal="pressed" from="HBoxContainer/SymmetryButton" to="." method="OnSymmetryClicked"]
+[connection signal="pressed" from="HBoxContainer/UndoButton" to="." method="UndoPressed"]
+[connection signal="pressed" from="HBoxContainer/RedoButton" to="." method="RedoPressed"]
+[connection signal="pressed" from="HBoxContainer/NewButton" to="." method="OnNewButtonClicked"]
+[connection signal="mouse_entered" from="HBoxContainer/HBoxContainer/SpeciesName" to="." method="OnControlMouseEntered"]
+[connection signal="mouse_exited" from="HBoxContainer/HBoxContainer/SpeciesName" to="." method="OnControlMouseExited"]
+[connection signal="text_changed" from="HBoxContainer/HBoxContainer/SpeciesName" to="." method="OnNameTextChanged"]
+[connection signal="text_submitted" from="HBoxContainer/HBoxContainer/SpeciesName" to="." method="OnNameTextEntered"]
+[connection signal="mouse_entered" from="HBoxContainer/HBoxContainer/RandomizeButton" to="." method="OnControlMouseEntered"]
+[connection signal="mouse_exited" from="HBoxContainer/HBoxContainer/RandomizeButton" to="." method="OnControlMouseExited"]
+[connection signal="pressed" from="HBoxContainer/HBoxContainer/RandomizeButton" to="." method="OnRandomizeNamePressed"]

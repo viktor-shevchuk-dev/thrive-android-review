@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://d0tfe6i1offy"]
+
+[ext_resource type="Theme" uid="uid://b4cx0o110g4b6" path="res://src/gui_common/thrive_theme.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://jlvayy8csjto" path="res://src/gui_common/PatchNotesList.tscn" id="3"]
+[ext_resource type="Script" uid="uid://bdcfyeyjw1uaa" path="res://src/gui_common/PatchNotesDisplayer.cs" id="4"]
+[ext_resource type="LabelSettings" uid="uid://bv3bnu0g1wdw3" path="res://src/gui_common/fonts/Title-SemiBold-Big.tres" id="4_o16iy"]
+[ext_resource type="LabelSettings" uid="uid://bx7mw3uvqpo42" path="res://src/gui_common/fonts/Body-Regular-Smaller.tres" id="5_gf8j8"]
+[ext_resource type="FontVariation" uid="uid://cqork3l186w1c" path="res://assets/fonts/variants/Jura-Bold.tres" id="6_k6hi0"]
+
+[node name="PatchNotesDisplayer" type="VBoxContainer" unique_id=1269164489 node_paths=PackedStringArray("patchNotes", "title", "newVersionsCountLabel", "recentBoundaryLabel", "scrollContainer", "newerButton", "olderButton")]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+pivot_offset = Vector2(-448, -88)
+mouse_filter = 2
+theme = ExtResource("2")
+script = ExtResource("4")
+patchNotes = NodePath("ScrollContainer/VBoxContainer/PatchNotesList")
+title = NodePath("NotesTitle")
+newVersionsCountLabel = NodePath("ScrollContainer/VBoxContainer/LastPlayedInfo")
+recentBoundaryLabel = NodePath("ScrollContainer/VBoxContainer/RecentBoundaryInfo")
+scrollContainer = NodePath("ScrollContainer")
+newerButton = NodePath("ScrollContainer/VBoxContainer/HBoxContainer/Newer")
+olderButton = NodePath("ScrollContainer/VBoxContainer/HBoxContainer/Older")
+
+[node name="NotesTitle" type="Label" parent="." unique_id=1984934454]
+layout_mode = 2
+text = "PATCH_NOTES_TITLE"
+label_settings = ExtResource("4_o16iy")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=850727636]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+follow_focus = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer" unique_id=261140718]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LastPlayedInfo" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=622054605]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+text = "PATCH_NOTES_LAST_PLAYED_INFO"
+label_settings = ExtResource("5_gf8j8")
+autowrap_mode = 3
+
+[node name="PatchNotesList" parent="ScrollContainer/VBoxContainer" unique_id=2053302355 instance=ExtResource("3")]
+layout_mode = 2
+
+[node name="Spacer" type="Control" parent="ScrollContainer/VBoxContainer" unique_id=498528484]
+custom_minimum_size = Vector2(0, 3)
+layout_mode = 2
+
+[node name="RecentBoundaryInfo" type="Label" parent="ScrollContainer/VBoxContainer" unique_id=730145883]
+visible = false
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+text = "PATCH_NOTES_RECENT_BOUNDARY"
+label_settings = ExtResource("5_gf8j8")
+autowrap_mode = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ScrollContainer/VBoxContainer" unique_id=1028967143]
+layout_mode = 2
+
+[node name="Newer" type="Button" parent="ScrollContainer/VBoxContainer/HBoxContainer" unique_id=1255005837]
+layout_mode = 2
+size_flags_horizontal = 2
+theme_override_fonts/font = ExtResource("6_k6hi0")
+theme_override_font_sizes/font_size = 18
+text = "NEWER"
+
+[node name="Older" type="Button" parent="ScrollContainer/VBoxContainer/HBoxContainer" unique_id=1464417492]
+layout_mode = 2
+size_flags_horizontal = 10
+theme_override_fonts/font = ExtResource("6_k6hi0")
+theme_override_font_sizes/font_size = 18
+text = "OLDER"
+
+[connection signal="pressed" from="ScrollContainer/VBoxContainer/HBoxContainer/Newer" to="." method="OnNewerButtonPressed"]
+[connection signal="pressed" from="ScrollContainer/VBoxContainer/HBoxContainer/Older" to="." method="OnOlderButtonPressed"]

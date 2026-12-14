@@ -1,0 +1,769 @@
+[gd_scene format=3 uid="uid://cgryi0yvh11d8"]
+
+[ext_resource type="Script" uid="uid://btl24nbg2dyml" path="res://src/auto-evo/AutoEvoExploringTool.cs" id="1"]
+[ext_resource type="Theme" uid="uid://b4cx0o110g4b6" path="res://src/gui_common/thrive_theme.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://bhpjtbtaeunat" path="res://src/gui_common/CustomRichTextLabel.tscn" id="5"]
+[ext_resource type="LabelSettings" uid="uid://b6c60ljn172wp" path="res://src/gui_common/fonts/Body-Bold-Smaller.tres" id="5_6c001"]
+[ext_resource type="Texture2D" uid="uid://djklaunps1oyd" path="res://assets/concept_art/even-more-cells.jpg" id="8"]
+[ext_resource type="PackedScene" uid="uid://rfg25u72afai" path="res://src/gui_common/SpeciesDetailsPanelWithFossilisation.tscn" id="9"]
+[ext_resource type="PackedScene" uid="uid://cl64wvnxs6ivs" path="res://src/gui_common/dialogs/CustomConfirmationDialog.tscn" id="11"]
+[ext_resource type="LabelSettings" uid="uid://bx7mw3uvqpo42" path="res://src/gui_common/fonts/Body-Regular-Smaller.tres" id="11_crtm0"]
+[ext_resource type="Script" uid="uid://cnjatsx4a4qpl" path="res://src/gui_common/CustomDropDown.cs" id="12"]
+[ext_resource type="PackedScene" uid="uid://cmhetwsk3qbb7" path="res://src/microbe_stage/editor/PatchMapDrawer.tscn" id="13"]
+[ext_resource type="PackedScene" uid="uid://cjbhth6wlc08l" path="res://src/auto-evo/EvolutionaryTree.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://din62wkc2pcnk" path="res://src/gui_common/DraggableScrollContainer.tscn" id="16"]
+[ext_resource type="PackedScene" uid="uid://clhnq4g06pd62" path="res://src/auto-evo/MicheTree.tscn" id="16_hpnq1"]
+[ext_resource type="PackedScene" uid="uid://bjl5o7oy7yr15" path="res://src/microbe_stage/gui/PatchDetailsPanel.tscn" id="17"]
+[ext_resource type="PackedScene" uid="uid://b1boea8qjx6xx" path="res://src/gui_common/SpeciesDetailsPanel.tscn" id="17_rkk82"]
+[ext_resource type="Texture2D" uid="uid://b84h4mjojeb7q" path="res://assets/textures/gui/bevel/plusButton.png" id="18"]
+[ext_resource type="PackedScene" uid="uid://cikd2ef2usr1y" path="res://src/gui_common/MicheDetailsPanel.tscn" id="18_qhnwh"]
+[ext_resource type="Texture2D" uid="uid://bwcvbcn15kctq" path="res://assets/textures/gui/bevel/plusButtonHover.png" id="19"]
+[ext_resource type="PackedScene" uid="uid://bgeijgq7runaw" path="res://src/gui_common/FocusGrabber.tscn" id="20"]
+[ext_resource type="PackedScene" uid="uid://dw3ubsraoopin" path="res://src/gui_common/TabButtons.tscn" id="21"]
+[ext_resource type="PackedScene" uid="uid://ddi31qylscfyh" path="res://src/saving/SaveList.tscn" id="22_kfqi3"]
+
+[sub_resource type="ButtonGroup" id="ButtonGroup_cxjso"]
+
+[node name="AutoEvoExploringTool" type="Node" unique_id=130431707 node_paths=PackedStringArray("worldTab", "configTab", "historyReportSplit", "speciesSelectPanel", "mapTab", "reportTab", "viewerTab", "micheTab", "allWorldsStatisticsLabel", "worldsListMenu", "newWorldButton", "currentWorldStatisticsLabel", "worldExportButton", "moveAttemptsPerSpeciesSpinBox", "mutationsPerSpeciesSpinBox", "strictNicheCompetitionCheckBox", "runStatusLabel", "finishXGenerationsSpinBox", "finishXGenerationsButton", "runXWorldsSpinBox", "runXWorldsButton", "finishOneGenerationButton", "runOneStepButton", "abortButton", "playWithCurrentSettingButton", "autoEvoResultsLabel", "historyListMenu", "patchMapDrawer", "patchDetailsPanel", "speciesListMenu", "evolutionaryTree", "speciesDetailsPanelWithFossilisation", "patchListMenu", "micheTree", "micheDetailsPanel", "micheSpeciesDetailsPanel", "exitConfirmationDialog", "exportSuccessNotificationDialog", "mainGui", "loadMenu")]
+script = ExtResource("1")
+worldTab = NodePath("GUI/VBoxContainer/WorldEditor")
+configTab = NodePath("GUI/VBoxContainer/ConfigEditor")
+historyReportSplit = NodePath("GUI/VBoxContainer/HistoryReportSplit")
+speciesSelectPanel = NodePath("GUI/VBoxContainer/HistoryReportSplit/UpperSplit/SpeciesSelectPanel")
+mapTab = NodePath("GUI/VBoxContainer/HistoryReportSplit/PatchMap")
+reportTab = NodePath("GUI/VBoxContainer/HistoryReportSplit/Report")
+viewerTab = NodePath("GUI/VBoxContainer/HistoryReportSplit/Viewer")
+micheTab = NodePath("GUI/VBoxContainer/HistoryReportSplit/Miche")
+allWorldsStatisticsLabel = NodePath("GUI/VBoxContainer/WorldEditor/AllWorldsStatPanel/MarginContainer/VBoxContainer/AllWorldsStatLabel")
+worldsListMenu = NodePath("GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer2/MarginContainer/HBoxContainer/WorldsListMenu")
+newWorldButton = NodePath("GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer2/MarginContainer/HBoxContainer/NewWorldButton")
+currentWorldStatisticsLabel = NodePath("GUI/VBoxContainer/WorldEditor/PanelContainer2/MarginContainer/HBoxContainer/VBoxContainer/CurrentWorldStatLabel")
+worldExportButton = NodePath("GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/WorldExportButton")
+moveAttemptsPerSpeciesSpinBox = NodePath("GUI/VBoxContainer/ConfigEditor/PanelContainer/MarginContainer/ScrollContainer/ConfigEditorContainer/MoveAttemptsPerSpecies/MoveAttemptsPerSpecies")
+mutationsPerSpeciesSpinBox = NodePath("GUI/VBoxContainer/ConfigEditor/PanelContainer/MarginContainer/ScrollContainer/ConfigEditorContainer/MutationsPerSpecies/MutationsPerSpecies")
+strictNicheCompetitionCheckBox = NodePath("GUI/VBoxContainer/ConfigEditor/PanelContainer/MarginContainer/ScrollContainer/ConfigEditorContainer/StrictNicheCompetition")
+runStatusLabel = NodePath("GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/RunStatusLabel")
+finishXGenerationsSpinBox = NodePath("GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer3/FinishXGenerationsSpin")
+finishXGenerationsButton = NodePath("GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer3/FinishXGenerations")
+runXWorldsSpinBox = NodePath("GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer4/RunXWorldsSpin")
+runXWorldsButton = NodePath("GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer4/RunXWorlds")
+finishOneGenerationButton = NodePath("GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/RunGeneration")
+runOneStepButton = NodePath("GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/RunStep")
+abortButton = NodePath("GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/Abort")
+playWithCurrentSettingButton = NodePath("GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/PlayWithThis")
+autoEvoResultsLabel = NodePath("GUI/VBoxContainer/HistoryReportSplit/Report/ResultsPanel/MarginContainer/ScrollContainer/VBoxContainer/ResultsLabel")
+historyListMenu = NodePath("GUI/VBoxContainer/HistoryReportSplit/UpperSplit/GenerationPanel/MarginContainer/HBoxContainer/HistoryListMenu")
+patchMapDrawer = NodePath("GUI/VBoxContainer/HistoryReportSplit/PatchMap/HBoxContainer/PatchMap/MarginContainer/DraggableScrollContainer/PatchMapDrawer")
+patchDetailsPanel = NodePath("GUI/VBoxContainer/HistoryReportSplit/PatchMap/HBoxContainer/PatchDetailsPanel")
+speciesListMenu = NodePath("GUI/VBoxContainer/HistoryReportSplit/UpperSplit/SpeciesSelectPanel/MarginContainer/HBoxContainer/SpeciesListMenu")
+evolutionaryTree = NodePath("GUI/VBoxContainer/HistoryReportSplit/Viewer/HBoxContainer/PanelContainer/MarginContainer/VBoxContainer/EvolutionaryTree")
+speciesDetailsPanelWithFossilisation = NodePath("GUI/VBoxContainer/HistoryReportSplit/Viewer/HBoxContainer/PanelContainer2/MarginContainer/SpeciesDetailsPanel")
+patchListMenu = NodePath("GUI/VBoxContainer/HistoryReportSplit/Miche/HBoxContainer/VBoxContainer/PatchSelectPanel/MarginContainer/HBoxContainer/PatchListMenu")
+micheTree = NodePath("GUI/VBoxContainer/HistoryReportSplit/Miche/HBoxContainer/PanelContainer/MarginContainer/VBoxContainer/MicheTree")
+micheDetailsPanel = NodePath("GUI/VBoxContainer/HistoryReportSplit/Miche/HBoxContainer/VBoxContainer/PanelContainer2/MarginContainer/MicheDetailsPanel")
+micheSpeciesDetailsPanel = NodePath("GUI/VBoxContainer/HistoryReportSplit/Miche/HBoxContainer/VBoxContainer/PanelContainer2/MarginContainer/SpeciesDetailsPanel")
+exitConfirmationDialog = NodePath("ExitConfirmationDialog")
+exportSuccessNotificationDialog = NodePath("ExportSuccessNotificationDialog")
+mainGui = NodePath("GUI")
+loadMenu = NodePath("LoadMenu")
+
+[node name="BackGround" type="TextureRect" parent="." unique_id=740226033]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("8")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="GUI" type="MarginContainer" parent="." unique_id=212395571]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("2")
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 30
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GUI" unique_id=1630785187]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TabButtons" parent="GUI/VBoxContainer" unique_id=1962487953 instance=ExtResource("21")]
+layout_mode = 2
+
+[node name="WorldButton" type="Button" parent="GUI/VBoxContainer/TabButtons" unique_id=705570378]
+layout_mode = 2
+toggle_mode = true
+button_pressed = true
+button_group = SubResource("ButtonGroup_cxjso")
+text = "WORLD"
+
+[node name="ConfigButton" type="Button" parent="GUI/VBoxContainer/TabButtons" unique_id=1614533564]
+layout_mode = 2
+toggle_mode = true
+button_group = SubResource("ButtonGroup_cxjso")
+text = "CONFIG"
+
+[node name="MapButton" type="Button" parent="GUI/VBoxContainer/TabButtons" unique_id=1561338499]
+layout_mode = 2
+toggle_mode = true
+button_group = SubResource("ButtonGroup_cxjso")
+text = "MAP"
+
+[node name="ReportButton" type="Button" parent="GUI/VBoxContainer/TabButtons" unique_id=75769173]
+layout_mode = 2
+toggle_mode = true
+button_group = SubResource("ButtonGroup_cxjso")
+text = "REPORT"
+
+[node name="ViewerButton" type="Button" parent="GUI/VBoxContainer/TabButtons" unique_id=1055558720]
+layout_mode = 2
+toggle_mode = true
+button_group = SubResource("ButtonGroup_cxjso")
+text = "VIEWER"
+
+[node name="MicheButton" type="Button" parent="GUI/VBoxContainer/TabButtons" unique_id=468035971]
+layout_mode = 2
+toggle_mode = true
+button_group = SubResource("ButtonGroup_cxjso")
+text = "MICHE"
+
+[node name="WorldEditor" type="HBoxContainer" parent="GUI/VBoxContainer" unique_id=1116187610]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 20
+
+[node name="AllWorldsStatPanel" type="PanelContainer" parent="GUI/VBoxContainer/WorldEditor" unique_id=1759600496]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="GUI/VBoxContainer/WorldEditor/AllWorldsStatPanel" unique_id=1513001190]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GUI/VBoxContainer/WorldEditor/AllWorldsStatPanel/MarginContainer" unique_id=308685199]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="GUI/VBoxContainer/WorldEditor/AllWorldsStatPanel/MarginContainer/VBoxContainer" unique_id=940219322]
+layout_mode = 2
+text = "ALL_WORLDS_GENERAL_STATISTICS"
+label_settings = ExtResource("5_6c001")
+
+[node name="AllWorldsStatLabel" parent="GUI/VBoxContainer/WorldEditor/AllWorldsStatPanel/MarginContainer/VBoxContainer" unique_id=10621480 instance=ExtResource("5")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+focus_mode = 2
+selection_enabled = true
+
+[node name="PanelContainer2" type="PanelContainer" parent="GUI/VBoxContainer/WorldEditor" unique_id=1182565598]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="GUI/VBoxContainer/WorldEditor/PanelContainer2" unique_id=241797689]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="GUI/VBoxContainer/WorldEditor/PanelContainer2/MarginContainer" unique_id=1452706081]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GUI/VBoxContainer/WorldEditor/PanelContainer2/MarginContainer/HBoxContainer" unique_id=31536362]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="GUI/VBoxContainer/WorldEditor/PanelContainer2/MarginContainer/HBoxContainer/VBoxContainer" unique_id=919259324]
+layout_mode = 2
+text = "WORLD_GENERAL_STATISTICS"
+label_settings = ExtResource("5_6c001")
+
+[node name="CurrentWorldStatLabel" parent="GUI/VBoxContainer/WorldEditor/PanelContainer2/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1391311967 instance=ExtResource("5")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+focus_mode = 2
+selection_enabled = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GUI/VBoxContainer/WorldEditor" unique_id=1984480142]
+layout_mode = 2
+
+[node name="PanelContainer2" type="PanelContainer" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer" unique_id=1584967416]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer2" unique_id=1406397028]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer2/MarginContainer" unique_id=1142756341]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer2/MarginContainer/HBoxContainer" unique_id=44721054]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "CURRENT_WORLD"
+label_settings = ExtResource("5_6c001")
+
+[node name="WorldsListMenu" type="MenuButton" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer2/MarginContainer/HBoxContainer" unique_id=139189776]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+focus_mode = 2
+text = "0"
+flat = false
+script = ExtResource("12")
+
+[node name="NewWorldButton" type="TextureButton" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer2/MarginContainer/HBoxContainer" unique_id=257518942]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+tooltip_text = "INIT_NEW_WORLD_TOOLTIP"
+texture_normal = ExtResource("18")
+texture_pressed = ExtResource("19")
+texture_hover = ExtResource("19")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Control" type="Control" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer" unique_id=88564307]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="PanelContainer" type="PanelContainer" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer" unique_id=46922807]
+custom_minimum_size = Vector2(310, 0)
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer" unique_id=1741175379]
+layout_mode = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer" unique_id=1820869029]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="Label" type="Label" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1168953846]
+layout_mode = 2
+text = "AUTO_EVO_STATUS_COLON"
+label_settings = ExtResource("5_6c001")
+
+[node name="RunStatusLabel" type="Label" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=783086810]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "READY"
+label_settings = ExtResource("11_crtm0")
+
+[node name="HSeparator3" type="HSeparator" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=521838457]
+layout_mode = 2
+
+[node name="RunStep" type="Button" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1106786442]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "RUN_ONE_STEP"
+
+[node name="RunGeneration" type="Button" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1379190847]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "FINISH_ONE_GENERATION"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1073110136]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="FinishXGenerationsSpin" type="SpinBox" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1678787721]
+custom_minimum_size = Vector2(75, 0)
+layout_mode = 2
+min_value = 2.0
+value = 10.0
+
+[node name="FinishXGenerations" type="Button" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1057409881]
+editor_description = "PLACEHOLDER"
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+text = "Finish 10 Generations"
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=50684969]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="RunXWorldsSpin" type="SpinBox" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer4" unique_id=1218511269]
+custom_minimum_size = Vector2(75, 0)
+layout_mode = 2
+min_value = 2.0
+value = 5.0
+
+[node name="RunXWorlds" type="Button" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer4" unique_id=254208778]
+editor_description = "PLACEHOLDER"
+layout_mode = 2
+size_flags_horizontal = 3
+tooltip_text = "RUN_X_WORLDS_TOOLTIP"
+theme_override_font_sizes/font_size = 18
+text = "Run 5 worlds"
+
+[node name="Abort" type="Button" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=2146439469]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "ABORT"
+
+[node name="HSeparator2" type="HSeparator" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1223828754]
+layout_mode = 2
+
+[node name="PlayWithThis" type="Button" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1309655527]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "PLAY_WITH_CURRENT_SETTING"
+
+[node name="HSeparator" type="HSeparator" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=540324422]
+layout_mode = 2
+
+[node name="WorldExportButton" type="Button" parent="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=971555316]
+layout_mode = 2
+tooltip_text = "EXPORT_ALL_WORLDS_TOOLTIP"
+theme_override_font_sizes/font_size = 18
+text = "EXPORT_ALL_WORLDS"
+
+[node name="ConfigEditor" type="Control" parent="GUI/VBoxContainer" unique_id=925880002]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="PanelContainer" type="PanelContainer" parent="GUI/VBoxContainer/ConfigEditor" unique_id=2080745071]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="GUI/VBoxContainer/ConfigEditor/PanelContainer" unique_id=980134144]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="ScrollContainer" type="ScrollContainer" parent="GUI/VBoxContainer/ConfigEditor/PanelContainer/MarginContainer" unique_id=451048944]
+layout_mode = 2
+
+[node name="ConfigEditorContainer" type="VBoxContainer" parent="GUI/VBoxContainer/ConfigEditor/PanelContainer/MarginContainer/ScrollContainer" unique_id=1885036222]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MoveAttemptsPerSpecies" type="HBoxContainer" parent="GUI/VBoxContainer/ConfigEditor/PanelContainer/MarginContainer/ScrollContainer/ConfigEditorContainer" unique_id=1595437060]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="GUI/VBoxContainer/ConfigEditor/PanelContainer/MarginContainer/ScrollContainer/ConfigEditorContainer/MoveAttemptsPerSpecies" unique_id=858551957]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "MOVE_ATTEMPTS_PER_SPECIES"
+label_settings = ExtResource("11_crtm0")
+
+[node name="MoveAttemptsPerSpecies" type="SpinBox" parent="GUI/VBoxContainer/ConfigEditor/PanelContainer/MarginContainer/ScrollContainer/ConfigEditorContainer/MoveAttemptsPerSpecies" unique_id=1433660287]
+layout_mode = 2
+
+[node name="MutationsPerSpecies" type="HBoxContainer" parent="GUI/VBoxContainer/ConfigEditor/PanelContainer/MarginContainer/ScrollContainer/ConfigEditorContainer" unique_id=1352308987]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="GUI/VBoxContainer/ConfigEditor/PanelContainer/MarginContainer/ScrollContainer/ConfigEditorContainer/MutationsPerSpecies" unique_id=1135046240]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "MUTATIONS_PER_SPECIES"
+label_settings = ExtResource("11_crtm0")
+
+[node name="MutationsPerSpecies" type="SpinBox" parent="GUI/VBoxContainer/ConfigEditor/PanelContainer/MarginContainer/ScrollContainer/ConfigEditorContainer/MutationsPerSpecies" unique_id=501713249]
+layout_mode = 2
+
+[node name="StrictNicheCompetition" type="CheckBox" parent="GUI/VBoxContainer/ConfigEditor/PanelContainer/MarginContainer/ScrollContainer/ConfigEditorContainer" unique_id=1203572266]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "STRICT_NICHE_COMPETITION"
+
+[node name="HistoryReportSplit" type="VBoxContainer" parent="GUI/VBoxContainer" unique_id=1789293593]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="UpperSplit" type="HBoxContainer" parent="GUI/VBoxContainer/HistoryReportSplit" unique_id=696191725]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="GenerationPanel" type="PanelContainer" parent="GUI/VBoxContainer/HistoryReportSplit/UpperSplit" unique_id=307693232]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="GUI/VBoxContainer/HistoryReportSplit/UpperSplit/GenerationPanel" unique_id=41820642]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="GUI/VBoxContainer/HistoryReportSplit/UpperSplit/GenerationPanel/MarginContainer" unique_id=190214504]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="GUI/VBoxContainer/HistoryReportSplit/UpperSplit/GenerationPanel/MarginContainer/HBoxContainer" unique_id=354281839]
+layout_mode = 2
+text = "GENERATIONS"
+label_settings = ExtResource("5_6c001")
+vertical_alignment = 1
+
+[node name="HistoryListMenu" type="MenuButton" parent="GUI/VBoxContainer/HistoryReportSplit/UpperSplit/GenerationPanel/MarginContainer/HBoxContainer" unique_id=175650682]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "SELECT_A_GENERATION"
+flat = false
+script = ExtResource("12")
+
+[node name="SpeciesSelectPanel" type="PanelContainer" parent="GUI/VBoxContainer/HistoryReportSplit/UpperSplit" unique_id=679857446]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="GUI/VBoxContainer/HistoryReportSplit/UpperSplit/SpeciesSelectPanel" unique_id=365171961]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="GUI/VBoxContainer/HistoryReportSplit/UpperSplit/SpeciesSelectPanel/MarginContainer" unique_id=2061385112]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="GUI/VBoxContainer/HistoryReportSplit/UpperSplit/SpeciesSelectPanel/MarginContainer/HBoxContainer" unique_id=1227662413]
+layout_mode = 2
+text = "SPECIES"
+label_settings = ExtResource("5_6c001")
+vertical_alignment = 1
+
+[node name="SpeciesListMenu" type="MenuButton" parent="GUI/VBoxContainer/HistoryReportSplit/UpperSplit/SpeciesSelectPanel/MarginContainer/HBoxContainer" unique_id=353447987]
+layout_mode = 2
+focus_mode = 2
+text = "SELECT_A_SPECIES"
+flat = false
+script = ExtResource("12")
+
+[node name="PatchMap" type="Control" parent="GUI/VBoxContainer/HistoryReportSplit" unique_id=1761222621]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="GUI/VBoxContainer/HistoryReportSplit/PatchMap" unique_id=2130508984]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 20
+
+[node name="PatchMap" type="PanelContainer" parent="GUI/VBoxContainer/HistoryReportSplit/PatchMap/HBoxContainer" unique_id=1034568754]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="GUI/VBoxContainer/HistoryReportSplit/PatchMap/HBoxContainer/PatchMap" unique_id=1769806671]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="DraggableScrollContainer" parent="GUI/VBoxContainer/HistoryReportSplit/PatchMap/HBoxContainer/PatchMap/MarginContainer" unique_id=320643139 node_paths=PackedStringArray("content") instance=ExtResource("16")]
+layout_mode = 2
+content = NodePath("PatchMapDrawer")
+MinZoom = 0.2
+
+[node name="PatchMapDrawer" parent="GUI/VBoxContainer/HistoryReportSplit/PatchMap/HBoxContainer/PatchMap/MarginContainer/DraggableScrollContainer" unique_id=263649078 instance=ExtResource("13")]
+layout_mode = 2
+DrawDefaultMapIfEmpty = false
+
+[node name="PatchDetailsPanel" parent="GUI/VBoxContainer/HistoryReportSplit/PatchMap/HBoxContainer" unique_id=1279931539 instance=ExtResource("17")]
+layout_mode = 2
+MoveToPatchButtonVisible = false
+MigrationManagerEnabled = false
+
+[node name="Report" type="Control" parent="GUI/VBoxContainer/HistoryReportSplit" unique_id=626731319]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ResultsPanel" type="PanelContainer" parent="GUI/VBoxContainer/HistoryReportSplit/Report" unique_id=413576702]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="GUI/VBoxContainer/HistoryReportSplit/Report/ResultsPanel" unique_id=1274195047]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="ScrollContainer" type="ScrollContainer" parent="GUI/VBoxContainer/HistoryReportSplit/Report/ResultsPanel/MarginContainer" unique_id=1258040777]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GUI/VBoxContainer/HistoryReportSplit/Report/ResultsPanel/MarginContainer/ScrollContainer" unique_id=63466816]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Label2" type="Label" parent="GUI/VBoxContainer/HistoryReportSplit/Report/ResultsPanel/MarginContainer/ScrollContainer/VBoxContainer" unique_id=1224543662]
+layout_mode = 2
+text = "AUTO_EVO_RESULTS"
+label_settings = ExtResource("5_6c001")
+
+[node name="ResultsLabel" parent="GUI/VBoxContainer/HistoryReportSplit/Report/ResultsPanel/MarginContainer/ScrollContainer/VBoxContainer" unique_id=629952841 instance=ExtResource("5")]
+layout_mode = 2
+fit_content = true
+
+[node name="Viewer" type="Control" parent="GUI/VBoxContainer/HistoryReportSplit" unique_id=1801902788]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="GUI/VBoxContainer/HistoryReportSplit/Viewer" unique_id=357290323]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 20
+
+[node name="PanelContainer" type="PanelContainer" parent="GUI/VBoxContainer/HistoryReportSplit/Viewer/HBoxContainer" unique_id=433829246]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="GUI/VBoxContainer/HistoryReportSplit/Viewer/HBoxContainer/PanelContainer" unique_id=880688851]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GUI/VBoxContainer/HistoryReportSplit/Viewer/HBoxContainer/PanelContainer/MarginContainer" unique_id=82754775]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="GUI/VBoxContainer/HistoryReportSplit/Viewer/HBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=739750287]
+layout_mode = 2
+text = "EVOLUTIONARY_TREE"
+label_settings = ExtResource("5_6c001")
+
+[node name="EvolutionaryTree" parent="GUI/VBoxContainer/HistoryReportSplit/Viewer/HBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=90850472 instance=ExtResource("14")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="PanelContainer2" type="PanelContainer" parent="GUI/VBoxContainer/HistoryReportSplit/Viewer/HBoxContainer" unique_id=669335729]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="GUI/VBoxContainer/HistoryReportSplit/Viewer/HBoxContainer/PanelContainer2" unique_id=719545705]
+custom_minimum_size = Vector2(350, 0)
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="SpeciesDetailsPanel" parent="GUI/VBoxContainer/HistoryReportSplit/Viewer/HBoxContainer/PanelContainer2/MarginContainer" unique_id=1696417797 instance=ExtResource("9")]
+layout_mode = 2
+
+[node name="Miche" type="Control" parent="GUI/VBoxContainer/HistoryReportSplit" unique_id=38519458]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="GUI/VBoxContainer/HistoryReportSplit/Miche" unique_id=132484978]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 20
+
+[node name="PanelContainer" type="PanelContainer" parent="GUI/VBoxContainer/HistoryReportSplit/Miche/HBoxContainer" unique_id=1360451820]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="GUI/VBoxContainer/HistoryReportSplit/Miche/HBoxContainer/PanelContainer" unique_id=368695628]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GUI/VBoxContainer/HistoryReportSplit/Miche/HBoxContainer/PanelContainer/MarginContainer" unique_id=1713301505]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="GUI/VBoxContainer/HistoryReportSplit/Miche/HBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=612185203]
+layout_mode = 2
+text = "MICHE_TREE"
+label_settings = ExtResource("5_6c001")
+
+[node name="MicheTree" parent="GUI/VBoxContainer/HistoryReportSplit/Miche/HBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1414540171 instance=ExtResource("16_hpnq1")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GUI/VBoxContainer/HistoryReportSplit/Miche/HBoxContainer" unique_id=1036947062]
+layout_mode = 2
+
+[node name="PatchSelectPanel" type="PanelContainer" parent="GUI/VBoxContainer/HistoryReportSplit/Miche/HBoxContainer/VBoxContainer" unique_id=654062299]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="GUI/VBoxContainer/HistoryReportSplit/Miche/HBoxContainer/VBoxContainer/PatchSelectPanel" unique_id=2071892783]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="GUI/VBoxContainer/HistoryReportSplit/Miche/HBoxContainer/VBoxContainer/PatchSelectPanel/MarginContainer" unique_id=47643901]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Label" type="Label" parent="GUI/VBoxContainer/HistoryReportSplit/Miche/HBoxContainer/VBoxContainer/PatchSelectPanel/MarginContainer/HBoxContainer" unique_id=1102823699]
+layout_mode = 2
+text = "PATCH_COLON"
+label_settings = ExtResource("5_6c001")
+vertical_alignment = 1
+
+[node name="PatchListMenu" type="MenuButton" parent="GUI/VBoxContainer/HistoryReportSplit/Miche/HBoxContainer/VBoxContainer/PatchSelectPanel/MarginContainer/HBoxContainer" unique_id=1520859073]
+layout_mode = 2
+focus_mode = 2
+text = "SELECT_A_PATCH"
+flat = false
+script = ExtResource("12")
+
+[node name="PanelContainer2" type="PanelContainer" parent="GUI/VBoxContainer/HistoryReportSplit/Miche/HBoxContainer/VBoxContainer" unique_id=590888658]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="GUI/VBoxContainer/HistoryReportSplit/Miche/HBoxContainer/VBoxContainer/PanelContainer2" unique_id=598225954]
+custom_minimum_size = Vector2(375, 0)
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="SpeciesDetailsPanel" parent="GUI/VBoxContainer/HistoryReportSplit/Miche/HBoxContainer/VBoxContainer/PanelContainer2/MarginContainer" unique_id=1373292095 instance=ExtResource("17_rkk82")]
+visible = false
+layout_mode = 2
+
+[node name="MicheDetailsPanel" parent="GUI/VBoxContainer/HistoryReportSplit/Miche/HBoxContainer/VBoxContainer/PanelContainer2/MarginContainer" unique_id=1691606791 instance=ExtResource("18_qhnwh")]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="GUI/VBoxContainer" unique_id=1347730246]
+layout_mode = 2
+
+[node name="BackButton" type="Button" parent="GUI/VBoxContainer/HBoxContainer" unique_id=824277432]
+layout_mode = 2
+text = "BACK"
+
+[node name="FocusGrabber" parent="GUI/VBoxContainer/HBoxContainer" unique_id=1407886223 instance=ExtResource("20")]
+layout_mode = 2
+NodeToGiveFocusTo = NodePath("../BackButton")
+
+[node name="LoadSaveButton" type="Button" parent="GUI/VBoxContainer/HBoxContainer" unique_id=2115612670]
+layout_mode = 2
+text = "LOAD_SAVE"
+
+[node name="ExitConfirmationDialog" parent="." unique_id=445474972 instance=ExtResource("11")]
+custom_minimum_size = Vector2(400, 0)
+DialogText = "RETURN_TO_MENU_WARNING"
+WindowTitle = "CONFIRM_EXIT"
+
+[node name="ExportSuccessNotificationDialog" parent="." unique_id=928667647 instance=ExtResource("11")]
+custom_minimum_size = Vector2(400, 0)
+HideCancelButton = true
+WindowTitle = "EXPORT_SUCCESS"
+Movable = false
+
+[node name="LoadMenu" type="VBoxContainer" parent="." unique_id=1796884552]
+visible = false
+custom_minimum_size = Vector2(1000, 600)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -500.0
+offset_top = -300.0
+offset_right = 500.0
+offset_bottom = 300.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SaveList" parent="LoadMenu" unique_id=1422659042 instance=ExtResource("22_kfqi3")]
+layout_mode = 2
+size_flags_vertical = 3
+AutoRefreshOnFirstVisible = false
+isOpenedInAutoEvoTool = true
+
+[node name="Back" type="Button" parent="LoadMenu" unique_id=1144944873]
+custom_minimum_size = Vector2(100, 37)
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("2")
+text = "BACK"
+
+[node name="FocusGrabber" parent="LoadMenu" unique_id=125641974 instance=ExtResource("20")]
+layout_mode = 2
+Priority = 2
+NodeToGiveFocusTo = NodePath("../Back")
+AlwaysOverrideFocus = true
+SkipOverridingFocusForElements = [NodePath("..")]
+
+[connection signal="pressed" from="GUI/VBoxContainer/TabButtons/WorldButton" to="." method="ChangeTab" binds= ["World"]]
+[connection signal="pressed" from="GUI/VBoxContainer/TabButtons/ConfigButton" to="." method="ChangeTab" binds= ["Config"]]
+[connection signal="pressed" from="GUI/VBoxContainer/TabButtons/MapButton" to="." method="ChangeTab" binds= ["Map"]]
+[connection signal="pressed" from="GUI/VBoxContainer/TabButtons/ReportButton" to="." method="ChangeTab" binds= ["Report"]]
+[connection signal="pressed" from="GUI/VBoxContainer/TabButtons/ViewerButton" to="." method="ChangeTab" binds= ["Viewer"]]
+[connection signal="pressed" from="GUI/VBoxContainer/TabButtons/MicheButton" to="." method="ChangeTab" binds= ["Miche"]]
+[connection signal="pressed" from="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer2/MarginContainer/HBoxContainer/NewWorldButton" to="." method="InitNewWorld"]
+[connection signal="pressed" from="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/RunStep" to="." method="OnRunOneStepButtonPressed"]
+[connection signal="pressed" from="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/RunGeneration" to="." method="OnFinishOneGenerationButtonPressed"]
+[connection signal="value_changed" from="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer3/FinishXGenerationsSpin" to="." method="OnFinishXGenerationsSpinBoxValueChanged"]
+[connection signal="pressed" from="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer3/FinishXGenerations" to="." method="OnFinishXGenerationsButtonPressed"]
+[connection signal="value_changed" from="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer4/RunXWorldsSpin" to="." method="OnRunXWorldsSpinBoxValueChanged"]
+[connection signal="pressed" from="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer4/RunXWorlds" to="." method="OnFinishXGenerationsButtonPressed"]
+[connection signal="pressed" from="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer4/RunXWorlds" to="." method="OnRunXWorldsButtonPressed"]
+[connection signal="pressed" from="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/Abort" to="." method="OnAbortButtonPressed"]
+[connection signal="pressed" from="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/PlayWithThis" to="." method="PlayWithCurrentSettingPressed"]
+[connection signal="pressed" from="GUI/VBoxContainer/WorldEditor/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/WorldExportButton" to="." method="ExportWorlds"]
+[connection signal="OnCurrentPatchCentered" from="GUI/VBoxContainer/HistoryReportSplit/PatchMap/HBoxContainer/PatchMap/MarginContainer/DraggableScrollContainer/PatchMapDrawer" to="GUI/VBoxContainer/HistoryReportSplit/PatchMap/HBoxContainer/PatchMap/MarginContainer/DraggableScrollContainer" method="CenterTo"]
+[connection signal="SpeciesSelected" from="GUI/VBoxContainer/HistoryReportSplit/Viewer/HBoxContainer/PanelContainer/MarginContainer/VBoxContainer/EvolutionaryTree" to="." method="EvolutionaryTreeNodeSelected"]
+[connection signal="MicheSelected" from="GUI/VBoxContainer/HistoryReportSplit/Miche/HBoxContainer/PanelContainer/MarginContainer/VBoxContainer/MicheTree" to="." method="MicheTreeNodeSelected"]
+[connection signal="pressed" from="GUI/VBoxContainer/HBoxContainer/BackButton" to="." method="OnBackButtonPressed"]
+[connection signal="pressed" from="GUI/VBoxContainer/HBoxContainer/LoadSaveButton" to="." method="OnLoadSaveButtonPressed"]
+[connection signal="Confirmed" from="ExitConfirmationDialog" to="." method="ConfirmExit"]
+[connection signal="OnSaveLoaded" from="LoadMenu/SaveList" to="." method="OnSaveLoaded"]
+[connection signal="pressed" from="LoadMenu/Back" to="." method="OnLoadSaveButtonPressed"]

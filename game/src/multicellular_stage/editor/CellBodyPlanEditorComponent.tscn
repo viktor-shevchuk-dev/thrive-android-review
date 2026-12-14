@@ -1,0 +1,1441 @@
+[gd_scene format=3 uid="uid://dylo35brdi0js"]
+
+[ext_resource type="Script" uid="uid://ctqyvjb6wvagi" path="res://src/multicellular_stage/editor/CellBodyPlanEditorComponent.cs" id="1"]
+[ext_resource type="PackedScene" uid="uid://ipvxtakaph16" path="res://src/multicellular_stage/editor/CellPopupMenu.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://0hb8nq18ljr8" path="res://src/microbe_stage/editor/LightConfigurationPanel.tscn" id="3_nj0t6"]
+[ext_resource type="LabelSettings" uid="uid://ddl68802hf35" path="res://src/gui_common/fonts/Body-Bold-Normal-Shadow.tres" id="4_5baas"]
+[ext_resource type="FontFile" uid="uid://b62thy1er4r08" path="res://assets/fonts/Lato-Bold.ttf" id="4_h03u7"]
+[ext_resource type="Theme" uid="uid://b4cx0o110g4b6" path="res://src/gui_common/thrive_theme.tres" id="5"]
+[ext_resource type="PackedScene" uid="uid://dad6elomccmtr" path="res://src/microbe_stage/editor/ToleranceWarningsPanel.tscn" id="6_cmivo"]
+[ext_resource type="LabelSettings" uid="uid://dvqx73nhtr0y2" path="res://src/gui_common/fonts/Body-Regular-Small.tres" id="6_pwhoj"]
+[ext_resource type="PackedScene" uid="uid://cl64wvnxs6ivs" path="res://src/gui_common/dialogs/CustomConfirmationDialog.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://bapb4m7jw7pc8" path="res://src/microbe_stage/editor/BehaviourEditorSubComponent.tscn" id="9"]
+[ext_resource type="LabelSettings" uid="uid://c07qrffjvqfw" path="res://src/gui_common/fonts/Body-Regular-Tiny.tres" id="9_hioid"]
+[ext_resource type="PackedScene" uid="uid://bdtlirrkst0vl" path="res://src/microbe_stage/editor/GrowthOrderPicker.tscn" id="9_okt2s"]
+[ext_resource type="PackedScene" uid="uid://5kamud4sukbd" path="res://src/microbe_stage/editor/TolerancesEditorSubComponent.tscn" id="10_50jhs"]
+[ext_resource type="PackedScene" uid="uid://olpir0vkwcsi" path="res://src/microbe_stage/OrganismStatisticsPanel.tscn" id="10_al7uh"]
+[ext_resource type="LabelSettings" uid="uid://fua052cwp5ap" path="res://src/gui_common/fonts/Body-Regular-AlmostSmaller.tres" id="10_kypsq"]
+[ext_resource type="PackedScene" uid="uid://bq6aee8pw8y3m" path="res://src/gui_common/CollapsibleList.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://crlwlsqkbq3tq" path="res://src/multicellular_stage/editor/CellTypeMakerButton.tscn" id="11_kypsq"]
+[ext_resource type="LabelSettings" uid="uid://bx7mw3uvqpo42" path="res://src/gui_common/fonts/Body-Regular-Smaller.tres" id="11_yn8ep"]
+[ext_resource type="PackedScene" uid="uid://seoiqsheiljf" path="res://src/microbe_stage/editor/MutationPointsBar.tscn" id="12"]
+[ext_resource type="LabelSettings" uid="uid://brgbuduvjby6a" path="res://src/gui_common/fonts/Title-SemiBold-Smaller.tres" id="12_fuxeh"]
+[ext_resource type="PackedScene" uid="uid://bwegwjlcioasf" path="res://src/microbe_stage/editor/EditorComponentBottomLeftButtons.tscn" id="13"]
+[ext_resource type="PackedScene" uid="uid://dw3ubsraoopin" path="res://src/gui_common/TabButtons.tscn" id="15"]
+[ext_resource type="Texture2D" uid="uid://ckrug48v4bimt" path="res://assets/textures/gui/bevel/warningBadge.png" id="16"]
+[ext_resource type="LabelSettings" uid="uid://bl7dig4lq5ko" path="res://src/gui_common/fonts/Body-Regular-Small-Red.tres" id="16_338po"]
+[ext_resource type="PackedScene" uid="uid://bgeijgq7runaw" path="res://src/gui_common/FocusGrabber.tscn" id="18_7qvdx"]
+[ext_resource type="PackedScene" uid="uid://xt3sn0ixehuh" path="res://src/gui_common/LoadingSpinner.tscn" id="18_ya10v"]
+[ext_resource type="Script" uid="uid://d4r3ohtwfx4x" path="res://src/multicellular_stage/editor/SpecialCellTypeUnsetPopup.cs" id="21_b2byg"]
+[ext_resource type="PackedScene" uid="uid://deiselg5ajg3d" path="res://src/multicellular_stage/editor/CellTypePickerPopup.tscn" id="21_hoe4k"]
+[ext_resource type="PackedScene" uid="uid://c6e83y3bsdx4q" path="res://src/microbe_stage/editor/EndosymbiosisPopup.tscn" id="23_hoe4k"]
+[ext_resource type="PackedScene" uid="uid://du8sc8kjirguk" path="res://src/gui_common/dialogs/CustomWindow.tscn" id="30_4y6am"]
+[ext_resource type="PackedScene" uid="uid://dt4v2vma5p2s4" path="res://src/microbe_stage/ProcessList.tscn" id="31_iccom"]
+[ext_resource type="Texture2D" uid="uid://cxqnywb8xdvnb" path="res://assets/textures/gui/bevel/helpButton.png" id="33_761hc"]
+[ext_resource type="Texture2D" uid="uid://dglc11477jgka" path="res://assets/textures/gui/bevel/helpButtonActive.png" id="34_ydu4u"]
+[ext_resource type="Texture2D" uid="uid://dbudy6jb7bhad" path="res://assets/textures/gui/bevel/helpButtonHover.png" id="35_c6gy5"]
+[ext_resource type="PackedScene" path="res://src/microbe_stage/editor/EditorAutoEvoPredictionPanel.tscn" id="prediction_panel"]
+[ext_resource type="Script" uid="uid://b30r8hvita2p4" path="res://src/multicellular_stage/editor/UnusedCellTypePopup.cs" id="unused_cell_type_popup"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cmivo"]
+bg_color = Color(0, 0.12833332, 0.14, 0.2509804)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.0666667, 1, 0.835294, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="5"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+bg_color = Color(0.0666667, 0.168627, 0.211765, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.0666667, 1, 0.835294, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="3"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+bg_color = Color(0.0666667, 1, 0.835294, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.0666667, 1, 0.835294, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="2"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+bg_color = Color(0, 0.435294, 0.52549, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.0666667, 1, 0.835294, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="4"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+bg_color = Color(0.164706, 0.215686, 0.235294, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.396078, 0.623529, 0.584314, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="ButtonGroup" id="ButtonGroup_j7atr"]
+
+[sub_resource type="StyleBoxEmpty" id="7"]
+
+[sub_resource type="StyleBoxEmpty" id="8"]
+
+[sub_resource type="ButtonGroup" id="ButtonGroup_mpm3q"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_50jhs"]
+
+[sub_resource type="StyleBoxEmpty" id="14"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h03u7"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+bg_color = Color(0.49, 0, 0, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 0.07, 0.07, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="13"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+bg_color = Color(0.81, 0.0162, 0.0162, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 0.07, 0.07, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="12"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+bg_color = Color(0.81, 0.0162, 0.0162, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 0.07, 0.07, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_55mmr"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+draw_center = false
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.666667, 1, 0.941176, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="16"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+bg_color = Color(0, 0.490196, 0.258824, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.0666667, 1, 0.835294, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="15"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+bg_color = Color(0.0156863, 0.811765, 0.396078, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.0666667, 1, 0.835294, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="41"]
+content_margin_left = 5.0
+content_margin_top = 5.0
+content_margin_right = 5.0
+content_margin_bottom = 5.0
+draw_center = false
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.666667, 1, 0.941176, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="Animation" id="42"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:size")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(21, 21)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(134, -8.58575)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("..:theme_override_constants/margin_right")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("..:theme_override_constants/margin_top")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("..:theme_override_constants/margin_left")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("..:theme_override_constants/margin_bottom")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="43"]
+resource_name = "hide"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="44"]
+resource_name = "show"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(0.5, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_1nh8x"]
+_data = {
+&"RESET": SubResource("42"),
+&"hide": SubResource("43"),
+&"show": SubResource("44")
+}
+
+[node name="CellBodyPlanEditorComponent" type="Control" unique_id=2093309640 node_paths=PackedStringArray("structureTabButton", "reproductionTabButton", "behaviourTabButton", "growthOrderTabButton", "tolerancesTabButton", "layoutTabButton", "structureTab", "reproductionTab", "behaviourEditor", "growthOrderTab", "growthOrderGUI", "showGrowthOrderCoordinates", "tolerancesEditor", "toleranceTab", "toleranceWarningsPanel", "layoutTab", "automaticLayoutButton", "reapplyAutomaticLayoutButton", "layoutExplanationLabel", "layoutShiftNoteLabel", "layoutCalculationSpinner", "layoutErrorLabel", "cellTypeSelectionList", "modifyTypeButton", "deleteTypeButton", "duplicateTypeButton", "endosymbiosisButton", "endosymbiosisPopup", "pendingEndosymbiosisPopup", "generalDataErrorPopup", "cannotDeleteInUseTypeDialog", "unusedCellTypePopup", "duplicateCellTypeDialog", "duplicateCellTypeName", "cellPopupMenu", "organismStatisticsPanel", "autoEvoPredictionPanel", "rightPanelScrollContainer", "negativeAtpPopup", "wrongGrowthOrderPopup", "specialCellTypeUnsetPopup", "reproductionMethodDropdown", "sporeCellTypeMakerButton", "gameteACellTypeMakerButton", "gameteBCellTypeMakerButton", "cellTypePickerPopup", "massBuddingCellCountSlider", "massBuddingCellCountLabel", "massBuddingMinSizeLabel", "buddingReproductionSection", "sporeReproductionSection", "sexualReproductionSection", "sexualAnisogamyUpgradeButton", "sexualBenefitsExplanationLabel", "sexualBenefitsActiveLabel", "anisogamySettingsContainer", "playerGameteSelectionA", "gameteSelectionALabel", "playerGameteSelectionB", "massBuddingReproductionSection", "macroscopicConditionsViewButton", "macroscopicConditionsView", "hexPositionEffectsContainer", "floatingLabelContainer", "islandPopup", "componentBottomLeftButtons", "mutationPointsBar", "cancelButton", "finishButtonWarningBadge", "finishOrNextButton")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("5")
+script = ExtResource("1")
+structureTabButton = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/TabButtons/Structure")
+reproductionTabButton = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/TabButtons/Reproduction")
+behaviourTabButton = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/TabButtons/Behaviour")
+growthOrderTabButton = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/TabButtons/Growth")
+tolerancesTabButton = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/TabButtons/Tolerance")
+layoutTabButton = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/TabButtons/Layout")
+structureTab = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure")
+reproductionTab = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction")
+behaviourEditor = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Behaviour")
+growthOrderTab = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Growth")
+growthOrderGUI = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Growth/ScrollContainer/MarginContainer/GrowthContainer/GrowthOrderPicker")
+showGrowthOrderCoordinates = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Growth/ScrollContainer/MarginContainer/GrowthContainer/Coordinates")
+tolerancesEditor = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Tolerance/ScrollContainer/MarginContainer/TolerancesEditor")
+toleranceTab = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Tolerance")
+toleranceWarningsPanel = NodePath("MarginContainer/ToleranceWarningsPanel")
+layoutTab = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Layout")
+automaticLayoutButton = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Layout/ScrollContainer/MarginContainer/VBoxContainer/AutomaticLayout")
+reapplyAutomaticLayoutButton = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Layout/ScrollContainer/MarginContainer/VBoxContainer/ReapplyAutomaticLayout")
+layoutExplanationLabel = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Layout/ScrollContainer/MarginContainer/VBoxContainer/LayoutExplanation")
+layoutShiftNoteLabel = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Layout/ScrollContainer/MarginContainer/VBoxContainer/LayoutShiftNote")
+layoutCalculationSpinner = NodePath("LayoutSpinner")
+layoutErrorLabel = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Layout/ScrollContainer/MarginContainer/VBoxContainer/LayoutError")
+cellTypeSelectionList = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure/ScrollContainer/MarginContainer/PartsSelection/Cells")
+modifyTypeButton = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure/ScrollContainer/MarginContainer/PartsSelection/VBoxContainer/HBoxContainer/Modify")
+deleteTypeButton = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure/ScrollContainer/MarginContainer/PartsSelection/VBoxContainer/HBoxContainer/Delete")
+duplicateTypeButton = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure/ScrollContainer/MarginContainer/PartsSelection/VBoxContainer/Duplicate")
+endosymbiosisButton = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure/ScrollContainer/MarginContainer/PartsSelection/Endosymbiosis")
+endosymbiosisPopup = NodePath("EndosymbiosisPopup")
+pendingEndosymbiosisPopup = NodePath("CompleteEndosymbiosisWarning")
+generalDataErrorPopup = NodePath("GeneralDataErrorPopup")
+cannotDeleteInUseTypeDialog = NodePath("CannotDeleteInUseType")
+unusedCellTypePopup = NodePath("UnusedCellTypePopup")
+duplicateCellTypeDialog = NodePath("NewCellTypeSetup")
+duplicateCellTypeName = NodePath("NewCellTypeSetup/VBoxContainer2/NewName")
+cellPopupMenu = NodePath("CellPopupMenu")
+organismStatisticsPanel = NodePath("RightPanel/VBoxContainer/OrganismStatisticsPanel")
+autoEvoPredictionPanel = NodePath("RightPanel/VBoxContainer/AutoEvoInfoPanel")
+rightPanelScrollContainer = NodePath("RightPanel/VBoxContainer/OrganismStatisticsPanel/VBoxContainer/Body/ScrollContainer")
+negativeAtpPopup = NodePath("NegativeAtpWarning")
+wrongGrowthOrderPopup = NodePath("WrongGrowthOrderError")
+specialCellTypeUnsetPopup = NodePath("SpecialCellTypeUnset")
+reproductionMethodDropdown = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/HBoxContainer/OptionButton")
+sporeCellTypeMakerButton = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SporeOptions/CellTypePicker")
+gameteACellTypeMakerButton = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/VBoxContainer/CellTypeMakerButton")
+gameteBCellTypeMakerButton = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/SecondGameteSelection/CellTypeMakerButton")
+cellTypePickerPopup = NodePath("CellTypePickerPopup")
+massBuddingCellCountSlider = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/MassBuddingOptions/HBoxContainer/HSlider")
+massBuddingCellCountLabel = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/MassBuddingOptions/HBoxContainer/Label2")
+massBuddingMinSizeLabel = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/MassBuddingOptions/MassBuddingMinSize")
+buddingReproductionSection = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/BuddingOptions")
+sporeReproductionSection = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SporeOptions")
+sexualReproductionSection = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions")
+sexualAnisogamyUpgradeButton = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/AnisogamyUpgrade")
+sexualBenefitsExplanationLabel = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/SexualBenefitsDescription")
+sexualBenefitsActiveLabel = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/SexualBonusActive")
+anisogamySettingsContainer = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/SecondGameteSelection")
+playerGameteSelectionA = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/VBoxContainer/PlayerGameteA")
+gameteSelectionALabel = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/VBoxContainer/GameteALabel")
+playerGameteSelectionB = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/SecondGameteSelection/PlayerGameteB")
+massBuddingReproductionSection = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/MassBuddingOptions")
+macroscopicConditionsViewButton = NodePath("RightPanel/VBoxContainer/OrganismStatisticsPanel/VBoxContainer/Body/ScrollContainer/MarginContainer/VBoxContainer/MacroscopicCheck")
+macroscopicConditionsView = NodePath("MacroscopicConditionsPopup")
+hexPositionEffectsContainer = NodePath("AdjacencyFactorsContainer")
+hexEffectFont = ExtResource("4_h03u7")
+floatingLabelContainer = NodePath("GrowthOrderNumberContainer")
+islandPopup = NodePath("IslandError")
+growthOrderLabelSettings = ExtResource("4_5baas")
+componentBottomLeftButtons = NodePath("EditorComponentBottomLeftButtons")
+mutationPointsBar = NodePath("LeftPanel/MainPanel/VBoxContainer/MarginContainer2/MutationPointsBar")
+cancelButton = NodePath("BottomRight/HBoxContainer/CancelButton")
+finishButtonWarningBadge = NodePath("BottomRight/HBoxContainer/ConfirmButton/MarginContainer/WarningBadge")
+finishOrNextButton = NodePath("BottomRight/HBoxContainer/ConfirmButton")
+
+[node name="GrowthOrderNumberContainer" type="Control" parent="." unique_id=390900625]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="AdjacencyFactorsContainer" type="Control" parent="." unique_id=337223688]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TopPanel" type="MarginContainer" parent="." unique_id=158895418]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -218.0
+offset_top = 10.0
+offset_right = 278.0
+offset_bottom = 64.0
+grow_horizontal = 2
+
+[node name="LightConfiguration" parent="TopPanel" unique_id=890941162 instance=ExtResource("3_nj0t6")]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=246108099]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -281.0
+offset_top = 75.0
+offset_right = 345.0
+offset_bottom = 230.0
+grow_horizontal = 2
+mouse_filter = 2
+
+[node name="ToleranceWarningsPanel" parent="MarginContainer" unique_id=749578005 instance=ExtResource("6_cmivo")]
+layout_mode = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_cmivo")
+
+[node name="LeftPanel" type="MarginContainer" parent="." unique_id=1196894992]
+custom_minimum_size = Vector2(350, 0)
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_top = 40.0
+offset_right = 350.0
+offset_bottom = -50.0
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="MainPanel" type="PanelContainer" parent="LeftPanel" unique_id=104865581]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_force_pass_scroll_events = false
+
+[node name="VBoxContainer" type="VBoxContainer" parent="LeftPanel/MainPanel" unique_id=521857362]
+layout_mode = 2
+
+[node name="MarginContainer2" type="MarginContainer" parent="LeftPanel/MainPanel/VBoxContainer" unique_id=1637903949]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 5
+
+[node name="MutationPointsBar" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer2" unique_id=1041117994 instance=ExtResource("12")]
+layout_mode = 2
+
+[node name="HSeparator" type="HSeparator" parent="LeftPanel/MainPanel/VBoxContainer" unique_id=1831040519]
+layout_mode = 2
+mouse_filter = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="LeftPanel/MainPanel/VBoxContainer" unique_id=1661893586]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="EditingPanel" type="VBoxContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer" unique_id=1698170755]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TabButtons" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel" unique_id=149080662 instance=ExtResource("15")]
+layout_mode = 2
+LevelOnScreen = 1
+
+[node name="Structure" type="Button" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/TabButtons" unique_id=1216900030]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("5")
+theme_override_styles/pressed = SubResource("3")
+theme_override_styles/hover = SubResource("2")
+theme_override_styles/disabled = SubResource("4")
+toggle_mode = true
+button_pressed = true
+action_mode = 0
+button_group = SubResource("ButtonGroup_j7atr")
+text = "STRUCTURE"
+
+[node name="Reproduction" type="Button" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/TabButtons" unique_id=1496531521]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("5")
+theme_override_styles/pressed = SubResource("3")
+theme_override_styles/hover = SubResource("2")
+theme_override_styles/disabled = SubResource("4")
+toggle_mode = true
+action_mode = 0
+button_group = SubResource("ButtonGroup_j7atr")
+text = "REPRODUCTION"
+
+[node name="Behaviour" type="Button" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/TabButtons" unique_id=677351373]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0.870588, 0.870588, 0.870588, 1)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("5")
+theme_override_styles/pressed = SubResource("3")
+theme_override_styles/hover = SubResource("2")
+theme_override_styles/disabled = SubResource("4")
+toggle_mode = true
+action_mode = 0
+button_group = SubResource("ButtonGroup_j7atr")
+text = "BEHAVIOUR"
+
+[node name="Growth" type="Button" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/TabButtons" unique_id=114883981]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0.870588, 0.870588, 0.870588, 1)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("5")
+theme_override_styles/pressed = SubResource("3")
+theme_override_styles/hover = SubResource("2")
+theme_override_styles/disabled = SubResource("4")
+toggle_mode = true
+action_mode = 0
+button_group = SubResource("ButtonGroup_j7atr")
+text = "GROWTH_ORDER"
+
+[node name="Tolerance" type="Button" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/TabButtons" unique_id=246859697]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0.870588, 0.870588, 0.870588, 1)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("5")
+theme_override_styles/pressed = SubResource("3")
+theme_override_styles/hover = SubResource("2")
+theme_override_styles/disabled = SubResource("4")
+toggle_mode = true
+action_mode = 0
+button_group = SubResource("ButtonGroup_j7atr")
+text = "ENVIRONMENT_TOLERANCE"
+
+[node name="Layout" type="Button" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/TabButtons" unique_id=1668907671]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0.870588, 0.870588, 0.870588, 1)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("5")
+theme_override_styles/pressed = SubResource("3")
+theme_override_styles/hover = SubResource("2")
+theme_override_styles/disabled = SubResource("4")
+toggle_mode = true
+action_mode = 0
+button_group = SubResource("ButtonGroup_j7atr")
+text = "LAYOUT_TAB"
+
+[node name="Structure" type="PanelContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel" unique_id=1998025270]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 1
+theme_override_styles/panel = SubResource("7")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure" unique_id=2004375761]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure/ScrollContainer" unique_id=1965256117]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_right = 10
+
+[node name="PartsSelection" type="VBoxContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure/ScrollContainer/MarginContainer" unique_id=1758040776]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+theme_override_constants/separation = 10
+
+[node name="Cells" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure/ScrollContainer/MarginContainer/PartsSelection" unique_id=532543329 instance=ExtResource("11")]
+layout_mode = 2
+DisplayName = "CELLS"
+Columns = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure/ScrollContainer/MarginContainer/PartsSelection" unique_id=419119702]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure/ScrollContainer/MarginContainer/PartsSelection/VBoxContainer" unique_id=1900098345]
+layout_mode = 2
+
+[node name="Modify" type="Button" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure/ScrollContainer/MarginContainer/PartsSelection/VBoxContainer/HBoxContainer" unique_id=816757795]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+disabled = true
+text = "MODIFY_TYPE"
+
+[node name="Control" type="Control" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure/ScrollContainer/MarginContainer/PartsSelection/VBoxContainer/HBoxContainer" unique_id=779589948]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Delete" type="Button" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure/ScrollContainer/MarginContainer/PartsSelection/VBoxContainer/HBoxContainer" unique_id=1192911290]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+disabled = true
+text = "DELETE"
+
+[node name="Duplicate" type="Button" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure/ScrollContainer/MarginContainer/PartsSelection/VBoxContainer" unique_id=330158098]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+disabled = true
+text = "DUPLICATE_TYPE"
+
+[node name="Spacer" type="Control" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure/ScrollContainer/MarginContainer/PartsSelection" unique_id=265468029]
+layout_mode = 2
+
+[node name="Endosymbiosis" type="Button" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure/ScrollContainer/MarginContainer/PartsSelection" unique_id=816402877]
+layout_mode = 2
+size_flags_vertical = 8
+text = "ENDOSYMBIOSIS_BUTTON"
+
+[node name="Reproduction" type="PanelContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel" unique_id=364460517]
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 1
+theme_override_styles/panel = SubResource("8")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction" unique_id=982791170]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer" unique_id=859002693]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_right = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer" unique_id=1958751027]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="HBoxContainer" type="HBoxContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer" unique_id=877671191]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=49394824]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "REPRODUCTION_METHOD"
+label_settings = ExtResource("11_yn8ep")
+autowrap_mode = 3
+
+[node name="OptionButton" type="OptionButton" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1393943288]
+layout_mode = 2
+selected = 0
+item_count = 4
+popup/item_0/text = "REPRODUCTION_BUDDING"
+popup/item_0/id = 0
+popup/item_1/text = "REPRODUCTION_MASS_BUDDING"
+popup/item_1/id = 2
+popup/item_2/text = "REPRODUCTION_SPORE"
+popup/item_2/id = 1
+popup/item_3/text = "REPRODUCTION_SEXUAL"
+popup/item_3/id = 3
+
+[node name="BuddingOptions" type="VBoxContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer" unique_id=929510710]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="Label" type="Label" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/BuddingOptions" unique_id=790223342]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "BUDDING_REPRODUCTION_METHOD_EXPLANATION"
+label_settings = ExtResource("9_hioid")
+autowrap_mode = 3
+
+[node name="SporeOptions" type="VBoxContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer" unique_id=1065842935]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="Label" type="Label" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SporeOptions" unique_id=415972135]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "SPORE_REPRODUCTION_METHOD_EXPLANATION"
+label_settings = ExtResource("9_hioid")
+autowrap_mode = 3
+
+[node name="CellTypePicker" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SporeOptions" unique_id=1923596412 instance=ExtResource("11_kypsq")]
+layout_mode = 2
+
+[node name="MassBuddingOptions" type="VBoxContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer" unique_id=734059329]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="Label" type="Label" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/MassBuddingOptions" unique_id=88169692]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "MASS_BUDDING_REPRODUCTION_METHOD_EXPLANATION"
+label_settings = ExtResource("9_hioid")
+autowrap_mode = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/MassBuddingOptions" unique_id=1604561210]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/MassBuddingOptions/HBoxContainer" unique_id=713662367]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "MASS_BUDDING_CELL_COUNT"
+label_settings = ExtResource("10_kypsq")
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="HSlider" type="HSlider" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/MassBuddingOptions/HBoxContainer" unique_id=703401679]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+min_value = 1.0
+max_value = 1.0
+value = 1.0
+rounded = true
+
+[node name="Label2" type="Label" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/MassBuddingOptions/HBoxContainer" unique_id=225121192]
+layout_mode = 2
+label_settings = ExtResource("10_kypsq")
+
+[node name="MassBuddingMinSize" type="Label" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/MassBuddingOptions" unique_id=1334715282]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "MASS_BUDDING_MINIMUM_SIZE_EXPLANATION"
+label_settings = ExtResource("9_hioid")
+autowrap_mode = 3
+
+[node name="SexualOptions" type="VBoxContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer" unique_id=1620224562]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="Label" type="Label" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions" unique_id=286515128]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "SEXUAL_REPRODUCTION_METHOD_EXPLANATION"
+label_settings = ExtResource("9_hioid")
+autowrap_mode = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions" unique_id=1276339526]
+layout_mode = 2
+
+[node name="GameteALabel" type="Label" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/VBoxContainer" unique_id=516779224]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "GAMETE_CELL_TYPE"
+label_settings = ExtResource("10_kypsq")
+autowrap_mode = 3
+
+[node name="CellTypeMakerButton" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/VBoxContainer" unique_id=1666244987 instance=ExtResource("11_kypsq")]
+layout_mode = 2
+
+[node name="PlayerGameteA" type="CheckBox" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/VBoxContainer" unique_id=148611283]
+layout_mode = 2
+tooltip_text = "GAMETE_TYPE_USED_BY_PLAYER_TOOLTIP"
+button_pressed = true
+button_group = SubResource("ButtonGroup_mpm3q")
+text = "OPTION_USED_FOR_PLAYER"
+
+[node name="AnisogamyUpgrade" type="Button" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions" unique_id=2112537341]
+layout_mode = 2
+text = "SEXUAL_REPRODUCTION_UPGRADE_ANISOGAMY"
+autowrap_mode = 2
+
+[node name="Label2" type="Label" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions" unique_id=1861062998]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "SEXUAL_REPRODUCTION_ANISOGAMY_METHOD_EXPLANATION"
+label_settings = ExtResource("9_hioid")
+autowrap_mode = 3
+
+[node name="SecondGameteSelection" type="VBoxContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions" unique_id=1843073678]
+layout_mode = 2
+
+[node name="GameteBLabel" type="Label" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/SecondGameteSelection" unique_id=1177493969]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "GAMETE_CELL_TYPE_B"
+label_settings = ExtResource("10_kypsq")
+autowrap_mode = 3
+
+[node name="CellTypeMakerButton" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/SecondGameteSelection" unique_id=904768222 instance=ExtResource("11_kypsq")]
+layout_mode = 2
+
+[node name="PlayerGameteB" type="CheckBox" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/SecondGameteSelection" unique_id=348452921]
+layout_mode = 2
+tooltip_text = "GAMETE_TYPE_USED_BY_PLAYER_TOOLTIP"
+button_group = SubResource("ButtonGroup_mpm3q")
+text = "OPTION_USED_FOR_PLAYER"
+
+[node name="Spacer" type="Control" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions" unique_id=779114911]
+layout_mode = 2
+
+[node name="SexualBenefitsDescription" type="Label" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions" unique_id=74473851]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "SEXUAL_REPRODUCTION_BENEFITS_EXPLANATION"
+label_settings = ExtResource("9_hioid")
+autowrap_mode = 3
+
+[node name="SexualBonusActive" type="Label" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions" unique_id=1985460740]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "SEXUAL_REPRODUCTION_BENEFITS_EXPLANATION_ACTIVE"
+label_settings = ExtResource("9_hioid")
+autowrap_mode = 3
+
+[node name="Behaviour" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel" unique_id=766902860 instance=ExtResource("9")]
+visible = false
+layout_mode = 2
+
+[node name="Growth" type="PanelContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel" unique_id=274104732]
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 1
+theme_override_styles/panel = SubResource("StyleBoxEmpty_50jhs")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Growth" unique_id=1407588080]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Growth/ScrollContainer" unique_id=430975929]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_right = 10
+
+[node name="GrowthContainer" type="VBoxContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Growth/ScrollContainer/MarginContainer" unique_id=147586658]
+layout_mode = 2
+
+[node name="GrowthOrderPicker" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Growth/ScrollContainer/MarginContainer/GrowthContainer" unique_id=1401973884 instance=ExtResource("9_okt2s")]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Coordinates" type="CheckBox" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Growth/ScrollContainer/MarginContainer/GrowthContainer" unique_id=2097312047]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "SHOW_ITEM_COORDINATES"
+autowrap_mode = 3
+
+[node name="Spacer" type="Control" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Growth/ScrollContainer/MarginContainer/GrowthContainer" unique_id=1641709717]
+layout_mode = 2
+
+[node name="Explanation" type="Label" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Growth/ScrollContainer/MarginContainer/GrowthContainer" unique_id=603547626]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "COLONY_GROWTH_ORDER_EXPLANATION"
+label_settings = ExtResource("6_pwhoj")
+autowrap_mode = 3
+
+[node name="Tolerance" type="PanelContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel" unique_id=1893283159]
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 1
+theme_override_styles/panel = SubResource("14")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Tolerance" unique_id=738087664]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Tolerance/ScrollContainer" unique_id=750115727]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_right = 10
+
+[node name="TolerancesEditor" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Tolerance/ScrollContainer/MarginContainer" unique_id=1336617322 instance=ExtResource("10_50jhs")]
+layout_mode = 2
+
+[node name="Layout" type="PanelContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel" unique_id=1804417192]
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 1
+theme_override_styles/panel = SubResource("14")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Layout" unique_id=84249690]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Layout/ScrollContainer" unique_id=1071924686]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_right = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Layout/ScrollContainer/MarginContainer" unique_id=2004295307]
+layout_mode = 2
+
+[node name="LayoutInfoLabel" type="Label" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Layout/ScrollContainer/MarginContainer/VBoxContainer" unique_id=1991898443]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "CELL_BODY_MANUAL_LAYOUT_INFO"
+label_settings = ExtResource("6_pwhoj")
+autowrap_mode = 3
+
+[node name="AutomaticLayout" type="CheckButton" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Layout/ScrollContainer/MarginContainer/VBoxContainer" unique_id=1249881385]
+layout_mode = 2
+tooltip_text = "USE_SPECIES_AUTOMATIC_LAYOUT_EXPLANATION"
+button_pressed = true
+text = "USE_SPECIES_AUTOMATIC_LAYOUT"
+
+[node name="ReapplyAutomaticLayout" type="Button" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Layout/ScrollContainer/MarginContainer/VBoxContainer" unique_id=270829903]
+visible = false
+layout_mode = 2
+tooltip_text = "REAPPLY_AUTOMATIC_LAYOUT_TOOLTIP"
+text = "REAPPLY_AUTOMATIC_LAYOUT"
+
+[node name="LayoutError" type="Label" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Layout/ScrollContainer/MarginContainer/VBoxContainer" unique_id=646474018]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "CELL_BODY_MANUAL_LAYOUT_ERROR_OVERLAP_AND_DISCONNECT"
+label_settings = ExtResource("16_338po")
+autowrap_mode = 3
+
+[node name="LayoutExplanation" type="Label" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Layout/ScrollContainer/MarginContainer/VBoxContainer" unique_id=1585136331]
+visible = false
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "CELL_BODY_MANUAL_LAYOUT_INSTRUCTIONS"
+label_settings = ExtResource("6_pwhoj")
+autowrap_mode = 3
+
+[node name="Spacer" type="Control" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Layout/ScrollContainer/MarginContainer/VBoxContainer" unique_id=955813472]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="LayoutShiftNote" type="Label" parent="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Layout/ScrollContainer/MarginContainer/VBoxContainer" unique_id=367884718]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "CELL_BODY_LAYOUT_SHIFT_NOTE"
+label_settings = ExtResource("6_pwhoj")
+autowrap_mode = 3
+
+[node name="LayoutSpinner" parent="." unique_id=972236951 instance=ExtResource("18_ya10v")]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -32.0
+offset_top = -32.0
+offset_right = 32.0
+offset_bottom = 32.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="RightPanel" type="MarginContainer" parent="." unique_id=1592655845]
+custom_minimum_size = Vector2(285, 657)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -285.0
+offset_bottom = 657.0
+grow_horizontal = 0
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RightPanel" unique_id=19674921]
+layout_mode = 2
+mouse_filter = 0
+mouse_force_pass_scroll_events = false
+
+[node name="OrganismStatisticsPanel" parent="RightPanel/VBoxContainer" unique_id=1147404361 node_paths=PackedStringArray("processList", "processListWindow", "lightConfigurationPanel") instance=ExtResource("10_al7uh")]
+layout_mode = 2
+IsMulticellularEditor = true
+ShowStorageStat = true
+ShowSpeedStat = true
+ShowRotationSpeedStat = true
+ShowOrganellesCostStat = true
+processList = NodePath("../../../ProcessPanel/VBoxContainer/ScrollContainer/ProcessList")
+processListWindow = NodePath("../../../ProcessPanel")
+lightConfigurationPanel = NodePath("../../../TopPanel/LightConfiguration")
+
+[node name="MacroscopicCheck" type="Button" parent="RightPanel/VBoxContainer/OrganismStatisticsPanel/VBoxContainer/Body/ScrollContainer/MarginContainer/VBoxContainer" parent_id_path=PackedInt32Array(1147404361, 743924629) index="23" unique_id=958512207]
+layout_mode = 2
+text = "CHECK_MACROSCOPIC_REQUIREMENTS"
+autowrap_mode = 3
+
+[node name="AutoEvoInfoPanel" parent="RightPanel/VBoxContainer" unique_id=1135255199 instance=ExtResource("prediction_panel")]
+
+[node name="HBoxContainer" parent="RightPanel/VBoxContainer/AutoEvoInfoPanel/VBoxContainer/Body/MarginContainer/VBoxContainer" parent_id_path=PackedInt32Array(1135255199, 1190554232) index="2" unique_id=1718240059]
+visible = false
+
+[node name="PredictionExplanation" parent="RightPanel/VBoxContainer/AutoEvoInfoPanel" index="1" unique_id=841824435]
+layout_mode = 2
+
+[node name="PopupMicheViewer" parent="RightPanel/VBoxContainer/AutoEvoInfoPanel" index="2" unique_id=657349085]
+layout_mode = 2
+
+[node name="EditorComponentBottomLeftButtons" parent="." unique_id=1138987653 instance=ExtResource("13")]
+layout_mode = 1
+offset_top = -53.0
+offset_right = 641.0
+grow_vertical = 0
+ShowNewButton = false
+
+[node name="BottomRight" type="MarginContainer" parent="." unique_id=1596828428]
+layout_mode = 0
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -162.0
+offset_top = -50.0
+offset_right = -10.0
+offset_bottom = -9.0
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="BottomRight" unique_id=634268005]
+layout_mode = 2
+alignment = 2
+
+[node name="FocusGrabber" parent="BottomRight/HBoxContainer" unique_id=125641974 instance=ExtResource("18_7qvdx")]
+layout_mode = 2
+NodeToGiveFocusTo = NodePath("../ConfirmButton")
+
+[node name="CancelButton" type="Button" parent="BottomRight/HBoxContainer" unique_id=1769596731]
+visible = false
+custom_minimum_size = Vector2(140, 40)
+layout_mode = 2
+mouse_force_pass_scroll_events = false
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_disabled_color = Color(0.498039, 0.529412, 0.541176, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_h03u7")
+theme_override_styles/pressed = SubResource("13")
+theme_override_styles/hover = SubResource("12")
+theme_override_styles/focus = SubResource("StyleBoxFlat_55mmr")
+shortcut_in_tooltip = false
+text = "CANCEL_ACTION_CAPITAL"
+
+[node name="ConfirmButton" type="Button" parent="BottomRight/HBoxContainer" unique_id=639046982]
+custom_minimum_size = Vector2(140, 40)
+layout_mode = 2
+mouse_force_pass_scroll_events = false
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("16")
+theme_override_styles/hover = SubResource("15")
+theme_override_styles/focus = SubResource("41")
+text = "NEXT_CAPITAL"
+
+[node name="MarginContainer" type="MarginContainer" parent="BottomRight/HBoxContainer/ConfirmButton" unique_id=1510947184]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -21.0
+offset_top = -10.0
+offset_bottom = 11.0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_bottom = 0
+
+[node name="WarningBadge" type="TextureRect" parent="BottomRight/HBoxContainer/ConfirmButton/MarginContainer" unique_id=1060006185]
+visible = false
+custom_minimum_size = Vector2(21, 21)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+texture = ExtResource("16")
+expand_mode = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="BottomRight/HBoxContainer/ConfirmButton/MarginContainer/WarningBadge" unique_id=1801267847]
+libraries/ = SubResource("AnimationLibrary_1nh8x")
+
+[node name="IslandError" parent="." unique_id=1836343245 instance=ExtResource("7")]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 0
+offset_right = 600.0
+offset_bottom = 85.0
+HideCancelButton = true
+DialogText = "DISCONNECTED_CELLS_TEXT"
+WindowTitle = "DISCONNECTED_CELLS"
+
+[node name="NegativeAtpWarning" parent="." unique_id=18042120 instance=ExtResource("7")]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 0
+offset_right = 500.0
+offset_bottom = 85.0
+DialogText = "NEGATIVE_ATP_BALANCE_TEXT"
+WindowTitle = "NEGATIVE_ATP_BALANCE"
+
+[node name="WrongGrowthOrderError" parent="." unique_id=2103565032 instance=ExtResource("7")]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 0
+offset_right = 600.0
+offset_bottom = 85.0
+HideCancelButton = true
+DialogText = "WRONG_GROWTH_ORDER_TEXT"
+WindowTitle = "WRONG_GROWTH_ORDER"
+
+[node name="CannotDeleteInUseType" parent="." unique_id=551020640 instance=ExtResource("7")]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 0
+offset_right = 0.0
+offset_bottom = 0.0
+HideCancelButton = true
+DialogText = "CANNOT_DELETE_USED_CELL_TYPE"
+WindowTitle = "CANNOT_DELETE_USED_CELL_TYPE_TITLE"
+
+[node name="UnusedCellTypePopup" parent="." unique_id=119113247 instance=ExtResource("7")]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 0
+script = ExtResource("unused_cell_type_popup")
+HideCancelButton = true
+WindowTitle = "UNUSED_CELL_TYPE_IN_BODY_PLAN_ERROR_TITLE"
+
+[node name="SpecialCellTypeUnset" parent="." unique_id=1617431317 instance=ExtResource("7")]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 0
+offset_right = 500.0
+offset_bottom = 0.0
+script = ExtResource("21_b2byg")
+HideCancelButton = true
+DialogText = "NO_SPORE_CELL_TYPE_SET"
+WindowTitle = "NO_SPORE_CELL_TYPE_SET_TITLE"
+
+[node name="GeneralDataErrorPopup" parent="." unique_id=2069579738 instance=ExtResource("7")]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 0
+offset_right = 500.0
+offset_bottom = 0.0
+HideCancelButton = true
+DialogText = "EDITOR_SPECIES_DATA_ERROR_EXPLANATION"
+WindowTitle = "EDITOR_SPECIES_DATA_ERROR"
+
+[node name="NewCellTypeSetup" parent="." unique_id=1287647733 instance=ExtResource("7")]
+custom_minimum_size = Vector2(550, 90)
+layout_mode = 0
+HideOnOk = false
+NodeToGiveFocusOnOpen = NodePath("VBoxContainer2/NewName")
+WindowTitle = "CREATE_NEW_CELL_TYPE"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="NewCellTypeSetup" unique_id=690265416]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+
+[node name="Description" type="Label" parent="NewCellTypeSetup/VBoxContainer2" unique_id=309268079]
+custom_minimum_size = Vector2(350, 0)
+layout_mode = 2
+text = "CREATE_NEW_CELL_TYPE_DESCRIPTION"
+label_settings = ExtResource("11_yn8ep")
+autowrap_mode = 3
+
+[node name="Spacer" type="Control" parent="NewCellTypeSetup/VBoxContainer2" unique_id=1800251120]
+custom_minimum_size = Vector2(0, 5)
+layout_mode = 2
+
+[node name="NewNameLabel" type="Label" parent="NewCellTypeSetup/VBoxContainer2" unique_id=1081281828]
+layout_mode = 2
+text = "NEW_NAME_COLON"
+label_settings = ExtResource("12_fuxeh")
+
+[node name="NewName" type="LineEdit" parent="NewCellTypeSetup/VBoxContainer2" unique_id=1621463572]
+layout_mode = 2
+placeholder_text = "NEW_NAME"
+max_length = 100
+
+[node name="BottomButtonSpacer" type="Control" parent="NewCellTypeSetup/VBoxContainer2" unique_id=705121122]
+custom_minimum_size = Vector2(0, 45)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="CellPopupMenu" parent="." unique_id=595549499 instance=ExtResource("3")]
+layout_mode = 0
+
+[node name="CellTypePickerPopup" parent="." unique_id=471568737 instance=ExtResource("21_hoe4k")]
+layout_mode = 0
+
+[node name="ProcessPanel" parent="." unique_id=1448159968 instance=ExtResource("30_4y6am")]
+custom_minimum_size = Vector2(400, 400)
+layout_mode = 0
+WindowTitle = "PROCESS_PANEL_TITLE"
+Resizable = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ProcessPanel" unique_id=835783286]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="ProcessPanel/VBoxContainer" unique_id=719923317]
+layout_mode = 2
+size_flags_vertical = 3
+follow_focus = true
+
+[node name="ProcessList" parent="ProcessPanel/VBoxContainer/ScrollContainer" unique_id=1988556249 instance=ExtResource("31_iccom")]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+ShowSpinners = false
+ShowToggles = false
+
+[node name="HelpButtonContainer" type="HBoxContainer" parent="ProcessPanel/VBoxContainer" unique_id=885133865]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 2
+
+[node name="TextureButton" type="TextureButton" parent="ProcessPanel/VBoxContainer/HelpButtonContainer" unique_id=914859222]
+process_mode = 3
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+texture_normal = ExtResource("33_761hc")
+texture_pressed = ExtResource("34_ydu4u")
+texture_hover = ExtResource("35_c6gy5")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="ExplanationPanel" parent="ProcessPanel" unique_id=1821874255 instance=ExtResource("30_4y6am")]
+custom_minimum_size = Vector2(550, 150)
+layout_mode = 0
+WindowTitle = "PROCESS_PANEL_EXPLANATION_TITLE"
+Resizable = true
+BoundToScreenArea = false
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ProcessPanel/ExplanationPanel" unique_id=124592092]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="MainExplanation" type="Label" parent="ProcessPanel/ExplanationPanel/VBoxContainer" unique_id=69130864]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_vertical = 0
+text = "PROCESS_PANEL_EXPLANATION"
+label_settings = ExtResource("6_pwhoj")
+autowrap_mode = 2
+
+[node name="MulticellularExplanation" type="Label" parent="ProcessPanel/ExplanationPanel/VBoxContainer" unique_id=1750303790]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_vertical = 0
+text = "MULTICELLULAR_PROCESS_PANEL_EXPLANATION"
+label_settings = ExtResource("6_pwhoj")
+autowrap_mode = 2
+
+[node name="MacroscopicConditionsPopup" parent="." unique_id=1890631163 instance=ExtResource("7")]
+custom_minimum_size = Vector2(500, 250)
+layout_mode = 0
+CenterText = false
+HideCancelButton = true
+DialogText = "MACROSCOPIC_CONDITIONS_INTRO"
+WindowTitle = "MACROSCOPIC_CONDITIONS_TITLE"
+
+[node name="CompleteEndosymbiosisWarning" parent="." unique_id=1481082194 instance=ExtResource("7")]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 0
+offset_right = 500.0
+offset_bottom = 85.0
+NodeToGiveFocusOnOpen = NodePath("VBoxContainer/HBoxContainer/ConfirmButton")
+DialogText = "PENDING_ENDOSYMBIOSIS_EXPLANATION_MULTICELLULAR"
+ConfirmText = "VIEW_PENDING_ACTIONS"
+CancelText = "EXIT_EDITOR"
+WindowTitle = "PENDING_ENDOSYMBIOSIS_TITLE"
+
+[node name="EndosymbiosisPopup" parent="." unique_id=1781593876 instance=ExtResource("23_hoe4k")]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 460.0
+offset_bottom = 400.0
+IsMulticellular = true
+
+[connection signal="gui_input" from="." to="." method="OnHexEditorGuiInput"]
+[connection signal="mouse_entered" from="." to="." method="OnHexEditorMouseEntered"]
+[connection signal="mouse_exited" from="." to="." method="OnHexEditorMouseExited"]
+[connection signal="OnLightButtonClick" from="TopPanel/LightConfiguration" to="RightPanel/VBoxContainer/OrganismStatisticsPanel" method="OnLightLevelButtonPressed"]
+[connection signal="pressed" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/TabButtons/Structure" to="." method="SetSelectionMenuTab" binds= ["Structure"]]
+[connection signal="pressed" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/TabButtons/Reproduction" to="." method="SetSelectionMenuTab" binds= ["Reproduction"]]
+[connection signal="pressed" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/TabButtons/Behaviour" to="." method="SetSelectionMenuTab" binds= ["Behaviour"]]
+[connection signal="pressed" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/TabButtons/Growth" to="." method="SetSelectionMenuTab" binds= ["GrowthOrder"]]
+[connection signal="pressed" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/TabButtons/Tolerance" to="." method="SetSelectionMenuTab" binds= ["Tolerance"]]
+[connection signal="pressed" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/TabButtons/Layout" to="." method="SetSelectionMenuTab" binds= ["Layout"]]
+[connection signal="pressed" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure/ScrollContainer/MarginContainer/PartsSelection/VBoxContainer/HBoxContainer/Modify" to="." method="OnModifyCurrentCellTypePressed"]
+[connection signal="pressed" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure/ScrollContainer/MarginContainer/PartsSelection/VBoxContainer/HBoxContainer/Delete" to="." method="OnDeleteCellTypePressed"]
+[connection signal="pressed" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure/ScrollContainer/MarginContainer/PartsSelection/VBoxContainer/Duplicate" to="." method="OnTypeDuplicateStartPressed"]
+[connection signal="pressed" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Structure/ScrollContainer/MarginContainer/PartsSelection/Endosymbiosis" to="." method="OnEndosymbiosisButtonPressed"]
+[connection signal="item_selected" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/HBoxContainer/OptionButton" to="." method="OnReproductionMethodSelected"]
+[connection signal="OnClicked" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SporeOptions/CellTypePicker" to="." method="OnSpecialCellTypeEditClicked" binds= [0]]
+[connection signal="OnResetClicked" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SporeOptions/CellTypePicker" to="." method="OnSpecialCellTypeResetClicked" binds= [0]]
+[connection signal="value_changed" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/MassBuddingOptions/HBoxContainer/HSlider" to="." method="OnMassBuddingCellCountChanged"]
+[connection signal="OnClicked" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/VBoxContainer/CellTypeMakerButton" to="." method="OnSpecialCellTypeEditClicked" binds= [1]]
+[connection signal="OnResetClicked" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/VBoxContainer/CellTypeMakerButton" to="." method="OnSpecialCellTypeResetClicked" binds= [1]]
+[connection signal="toggled" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/VBoxContainer/PlayerGameteA" to="." method="OnPlayerSetGameteA"]
+[connection signal="pressed" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/AnisogamyUpgrade" to="." method="UpdateToAnisogamy"]
+[connection signal="OnClicked" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/SecondGameteSelection/CellTypeMakerButton" to="." method="OnSpecialCellTypeEditClicked" binds= [2]]
+[connection signal="OnResetClicked" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/SecondGameteSelection/CellTypeMakerButton" to="." method="OnSpecialCellTypeResetClicked" binds= [2]]
+[connection signal="toggled" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Reproduction/ScrollContainer/MarginContainer/VBoxContainer/SexualOptions/SecondGameteSelection/PlayerGameteB" to="." method="OnPlayerSetGameteB"]
+[connection signal="OnBehaviourChanged" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Behaviour" to="." method="OnBehaviourChanged"]
+[connection signal="OnGrowthOrderChanged" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Growth/ScrollContainer/MarginContainer/GrowthContainer/GrowthOrderPicker" to="." method="OnGrowthOrderChanged"]
+[connection signal="OrderAutoCalculate" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Growth/ScrollContainer/MarginContainer/GrowthContainer/GrowthOrderPicker" to="." method="OnAutoCalculateGrowthOrderPressed"]
+[connection signal="OrderReset" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Growth/ScrollContainer/MarginContainer/GrowthContainer/GrowthOrderPicker" to="." method="OnResetGrowthOrderPressed"]
+[connection signal="toggled" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Growth/ScrollContainer/MarginContainer/GrowthContainer/Coordinates" to="." method="OnGrowthOrderCoordinatesToggled"]
+[connection signal="OnTolerancesChanged" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Tolerance/ScrollContainer/MarginContainer/TolerancesEditor" to="." method="OnTolerancesEditorChangedData"]
+[connection signal="toggled" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Layout/ScrollContainer/MarginContainer/VBoxContainer/AutomaticLayout" to="." method="OnAutomaticLayoutModeUpdated"]
+[connection signal="pressed" from="LeftPanel/MainPanel/VBoxContainer/MarginContainer/EditingPanel/Layout/ScrollContainer/MarginContainer/VBoxContainer/ReapplyAutomaticLayout" to="." method="OnReapplyAutomaticLayoutButtonPressed"]
+[connection signal="OnEnergyBalanceOptionsChanged" from="RightPanel/VBoxContainer/OrganismStatisticsPanel" to="." method="OnEnergyBalanceOptionsChanged"]
+[connection signal="OnLightLevelChanged" from="RightPanel/VBoxContainer/OrganismStatisticsPanel" to="." method="SetLightLevelOption"]
+[connection signal="OnResourceLimitingModeChanged" from="RightPanel/VBoxContainer/OrganismStatisticsPanel" to="." method="OnResourceLimitingModeChanged"]
+[connection signal="pressed" from="RightPanel/VBoxContainer/OrganismStatisticsPanel/VBoxContainer/Body/ScrollContainer/MarginContainer/VBoxContainer/MacroscopicCheck" to="." method="OpenMacroscopicRequirementsDialog"]
+[connection signal="OnNameSet" from="EditorComponentBottomLeftButtons" to="." method="OnSpeciesNameChanged"]
+[connection signal="OnRedo" from="EditorComponentBottomLeftButtons" to="." method="Redo"]
+[connection signal="OnSymmetryChanged" from="EditorComponentBottomLeftButtons" to="." method="OnSymmetryPressed"]
+[connection signal="OnUndo" from="EditorComponentBottomLeftButtons" to="." method="Undo"]
+[connection signal="pressed" from="BottomRight/HBoxContainer/CancelButton" to="." method="OnCancelActionClicked"]
+[connection signal="pressed" from="BottomRight/HBoxContainer/ConfirmButton" to="." method="NextOrFinishClicked"]
+[connection signal="animation_finished" from="BottomRight/HBoxContainer/ConfirmButton/MarginContainer/WarningBadge/AnimationPlayer" to="." method="HideFinishButtonWarningAfterAnimation"]
+[connection signal="Confirmed" from="NegativeAtpWarning" to="." method="ConfirmFinishEditingWithNegativeATPPressed"]
+[connection signal="Confirmed" from="NewCellTypeSetup" to="." method="OnNewCellTypeConfirmed"]
+[connection signal="text_changed" from="NewCellTypeSetup/VBoxContainer2/NewName" to="." method="OnNewCellTypeNameChanged"]
+[connection signal="text_submitted" from="NewCellTypeSetup/VBoxContainer2/NewName" to="." method="OnNewCellTextAccepted"]
+[connection signal="CavityToggled" from="CellPopupMenu" to="." method="OnCellCavityToggled"]
+[connection signal="DeletePressed" from="CellPopupMenu" to="." method="OnDeletePressed"]
+[connection signal="ModifyPressed" from="CellPopupMenu" to="." method="OnModifyPressed"]
+[connection signal="MovePressed" from="CellPopupMenu" to="." method="OnMovePressed"]
+[connection signal="pressed" from="ProcessPanel/VBoxContainer/HelpButtonContainer/TextureButton" to="ProcessPanel/ExplanationPanel" method="PopupCenteredShrink" binds= [true]]
+[connection signal="Canceled" from="CompleteEndosymbiosisWarning" to="." method="ConfirmFinishEditingWithEndosymbiosis"]
+[connection signal="Confirmed" from="CompleteEndosymbiosisWarning" to="." method="OnEndosymbiosisButtonPressed"]
+[connection signal="EndosymbiosisCancelled" from="EndosymbiosisPopup" to="." method="OnAbandonEndosymbiosisOperation"]
+[connection signal="SpeciesSelected" from="EndosymbiosisPopup" to="." method="OnEndosymbiosisSelected"]
+
+[editable path="RightPanel/VBoxContainer/OrganismStatisticsPanel"]
+[editable path="RightPanel/VBoxContainer/AutoEvoInfoPanel"]
+[editable path="CompleteEndosymbiosisWarning"]

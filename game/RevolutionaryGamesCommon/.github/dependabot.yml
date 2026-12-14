@@ -1,0 +1,17 @@
+version: 2
+updates:
+  - package-ecosystem: "nuget"
+    directory: "/"
+    schedule:
+      interval: "daily"
+    labels:
+      - "review"
+      - "dependencies"
+    groups:
+      microsoft-packages:
+        patterns:
+          - "Microsoft.*"
+      xunit:
+        patterns:
+          - "xunit*"
+

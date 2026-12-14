@@ -1,0 +1,1677 @@
+﻿{
+  "pilus": {
+    "MPCost": 30,
+    "InitialComposition": {
+      "ammonia": 1,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {},
+    "FeatureTags": [
+      "Pilus"
+    ],
+    "ShouldScale": false,
+    "Density": 1500,
+    "RelativeDensityVolume": 0,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Pilus.tscn"
+    },
+    "PositionedExternally": true,
+    "Name": "ORGANELLE_PILUS",
+    "Description": "ORGANELLE_PILUS_DESCRIPTION",
+    "ProcessesDescription": "ORGANELLE_PILUS_PROCESSES_DESCRIPTION",
+    "IconPath": "res://assets/textures/gui/bevel/parts/PilusIcon.png",
+    "UnlockConditions": [
+      {
+        "EngulfedMicrobesAbove": {
+          "Required": 5
+        }
+      },
+      {
+        "PlayerDeathsAbove": {
+          "Required": 5
+        }
+      }
+    ],
+    "EditorButtonGroup": "External",
+    "EditorButtonOrder": 2,
+    "AvailableUpgrades": {
+      "none": {
+        "IsDefault": true,
+        "Name": "UPGRADE_NAME_NONE",
+        "Description": "UPGRADE_DESCRIPTION_NONE",
+        "MPCost": 15
+      },
+      "injectisome": {
+        "Name": "UPGRADE_PILUS_INJECTISOME",
+        "Description": "UPGRADE_PILUS_INJECTISOME_DESCRIPTION",
+        "MPCost": 25,
+        "IconPath": "res://assets/textures/gui/bevel/parts/InjectisomeIcon.png",
+        "OverrideGraphics": {
+          "ScenePath": "res://assets/models/organelles/PilusInjector.tscn"
+        }
+      }
+    },
+    "SuggestionPlacement": "Front"
+  },
+  "rusticyanin": {
+    "MPCost": 45,
+    "InitialComposition": {
+      "ammonia": 1,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {
+      "iron_chemolithoautotrophy": 1
+    },
+    "Components": {
+      "Storage": {
+        "Capacity": 0.25
+      }
+    },
+    "Enzymes": {
+      "rusticyanin": 1
+    },
+    "Density": 1100,
+    "IronBreakdownEfficiency": 1,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Rusticyanin.tscn"
+    },
+    "Name": "RUSTICYANIN",
+    "Description": "RUSTICYANIN_DESCRIPTION",
+    "ProcessesDescription": "RUSTICYANIN_PROCESSES_DESCRIPTION",
+    "ProductionColour": "#3293f7",
+    "ConsumptionColour": "#f04681",
+    "IconPath": "res://assets/textures/gui/bevel/parts/RusticyaninIcon.png",
+    "EditorButtonGroup": "Protein",
+    "EditorButtonOrder": 4,
+    "EndosymbiosisUnlocks": "ferroplast",
+    "EquivalentInSpecializationTo": "ferroplast"
+  },
+  "nitrogenase": {
+    "MPCost": 55,
+    "InitialComposition": {
+      "ammonia": 1,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {
+      "glycolysis": 1,
+      "nitrogenaseReaction": 1
+    },
+    "Components": {
+      "Storage": {
+        "Capacity": 0.25
+      }
+    },
+    "ToleranceEffects": {
+      "Oxygen": -0.01
+    },
+    "Density": 1100,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Nitrogenase.tscn"
+    },
+    "Name": "NITROGENASE",
+    "Description": "NITROGENASE_DESCRIPTION",
+    "ProcessesDescription": "NITROGENASE_PROCESSES_DESCRIPTION",
+    "ProductionColour": "#3feb67",
+    "ConsumptionColour": "#ff8425",
+    "IconPath": "res://assets/textures/gui/bevel/parts/NitrogenaseIcon.png",
+    "UnlockConditions": [
+      {
+        "PatchCompound": {
+          "Compound": "ammonia",
+          "Max": 13
+        }
+      }
+    ],
+    "EditorButtonGroup": "Protein",
+    "EditorButtonOrder": 5,
+    "EndosymbiosisUnlocks": "nitrogenfixingplastid",
+    "EquivalentInSpecializationTo": "nitrogenfixingplastid"
+  },
+  "chemoSynthesizingProteins": {
+    "MPCost": 45,
+    "InitialComposition": {
+      "ammonia": 1,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {
+      "glycolysis": 1,
+      "bacterial_ChemoSynthesis": 1
+    },
+    "Components": {
+      "Storage": {
+        "Capacity": 0.25
+      }
+    },
+    "FeatureTags": [
+      "HydrogenSulfideProtection"
+    ],
+    "Density": 1100,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/ChemoSynthesizingProteins.tscn"
+    },
+    "Name": "CHEMOSYNTHESIZING_PROTEINS",
+    "Description": "CHEMOSYNTHESIZING_PROTEINS_DESCRIPTION",
+    "ProcessesDescription": "CHEMOSYNTHESIZING_PROTEINS_PROCESSES_DESCRIPTION",
+    "ProductionColour": "#64f995",
+    "ConsumptionColour": "#ff7248",
+    "IconPath": "res://assets/textures/gui/bevel/parts/ChemoproteinsIcon.png",
+    "EditorButtonGroup": "Protein",
+    "EditorButtonOrder": 3,
+    "EndosymbiosisUnlocks": "chemoplast",
+    "EquivalentInSpecializationTo": "chemoplast"
+  },
+  "oxytoxyProteins": {
+    "MPCost": 55,
+    "InitialComposition": {
+      "ammonia": 1,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {
+      "glycolysis": 1,
+      "bacterial_cytotoxinSynthesis": 1
+    },
+    "Components": {
+      "Storage": {
+        "Capacity": 1
+      },
+      "AgentVacuole": {
+        "Process": "bacterial_cytotoxinSynthesis",
+        "Compound": "oxytoxy"
+      }
+    },
+    "ToleranceEffects": {
+      "Oxygen": 0.005
+    },
+    "Density": 1100,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/OxytoxyProteins.tscn"
+    },
+    "Name": "TOXISOME",
+    "Description": "TOXISOME_DESCRIPTION",
+    "ProcessesDescription": "OXYTOXISOME_PROCESSES_DESCRIPTION",
+    "ProductionColour": "#834acb",
+    "ConsumptionColour": "#c4303d",
+    "IconPath": "res://assets/textures/gui/bevel/parts/OxytoxisomeIcon.png",
+    "UnlockConditions": [
+      {
+        "EngulfedMicrobesAbove": {
+          "Required": 5
+        }
+      },
+      {
+        "PlayerDeathsAbove": {
+          "Required": 3
+        }
+      }
+    ],
+    "EditorButtonGroup": "Protein",
+    "UpgradeGUI": "res://src/microbe_stage/editor/upgrades/ToxinUpgradeGUI.tscn",
+    "UpgraderSkipDefaultControls": true,
+    "AvailableUpgrades": {
+      "none": {
+        "IsDefault": true,
+        "Name": "TOXIN_CYTOTOXIN",
+        "Description": "TOXIN_CYTOTOXIN_DESCRIPTION",
+        "MPCost": 10
+      },
+      "oxytoxy": {
+        "Name": "OXYTOXY_NT",
+        "Description": "TOXIN_OXYTOXY_DESCRIPTION",
+        "MPCost": 10,
+        "IconPath": "res://assets/textures/gui/bevel/parts/OxytoxisomeIcon.png",
+        "OverrideProcesses": {
+          "glycolysis": 1,
+          "bacterial_oxytoxySynthesis": 1
+        }
+      },
+      "macrolide": {
+        "Name": "TOXIN_MACROLIDE",
+        "Description": "TOXIN_MACROLIDE_DESCRIPTION",
+        "MPCost": 15,
+        "IconPath": "res://assets/textures/gui/bevel/parts/OxytoxisomeIcon.png",
+        "OverrideProcesses": {
+          "glycolysis": 1,
+          "bacterial_macrolideSynthesis": 1
+        }
+      },
+      "channel": {
+        "Name": "TOXIN_CHANNEL_INHIBITOR",
+        "Description": "TOXIN_CHANNEL_INHIBITOR_DESCRIPTION",
+        "MPCost": 25,
+        "IconPath": "res://assets/textures/gui/bevel/parts/OxytoxisomeIcon.png",
+        "OverrideProcesses": {
+          "glycolysis": 1,
+          "bacterial_channelInhibitorSynthesis": 1
+        }
+      },
+      "oxygen_inhibitor": {
+        "Name": "TOXIN_OXYGEN_METABOLISM_INHIBITOR",
+        "Description": "TOXIN_OXYGEN_METABOLISM_INHIBITOR_DESCRIPTION",
+        "MPCost": 20,
+        "IconPath": "res://assets/textures/gui/bevel/parts/OxytoxisomeIcon.png",
+        "OverrideProcesses": {
+          "glycolysis": 1,
+          "bacterial_oxygenInhibitorSynthesis": 1
+        }
+      }
+    },
+    "EditorButtonOrder": 6,
+    "EndosymbiosisUnlocks": "oxytoxy",
+    "EquivalentInSpecializationTo": "oxytoxy"
+  },
+  "chromatophore": {
+    "MPCost": 50,
+    "InitialComposition": {
+      "ammonia": 1,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {
+      "glycolysis": 1,
+      "chromatophore_photosynthesis": 1
+    },
+    "Components": {
+      "Storage": {
+        "Capacity": 0.25
+      }
+    },
+    "ToleranceEffects": {
+      "UV": 0.05,
+      "Oxygen": 0.015
+    },
+    "Density": 1600,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Chromatophore.tscn"
+    },
+    "Name": "THYLAKOIDS",
+    "Description": "THYLAKOIDS_DESCRIPTION",
+    "ProcessesDescription": "CHROMATOPHORE_PROCESSES_DESCRIPTION",
+    "ProductionColour": "#40f0ac",
+    "ConsumptionColour": "#fbae3a",
+    "IconPath": "res://assets/textures/gui/bevel/parts/ChromatophoreIcon.png",
+    "UnlockConditions": [
+      {
+        "PatchCompound": {
+          "Compound": "sunlight",
+          "Min": 20
+        }
+      }
+    ],
+    "EditorButtonGroup": "Protein",
+    "EditorButtonOrder": 2,
+    "EndosymbiosisUnlocks": "chloroplast",
+    "EquivalentInSpecializationTo": "chloroplast"
+  },
+  "metabolosome": {
+    "MPCost": 45,
+    "InitialComposition": {
+      "ammonia": 1,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {
+      "protein_respiration": 1
+    },
+    "Components": {
+      "Storage": {
+        "Capacity": 0.25
+      }
+    },
+    "ToleranceEffects": {
+      "Oxygen": 0.035
+    },
+    "Density": 1000,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Metabolosome.tscn"
+    },
+    "Name": "METABOLOSOMES",
+    "Description": "METABOLOSOMES_DESCRIPTION",
+    "ProcessesDescription": "METABOLOSOMES_PROCESSES_DESCRIPTION",
+    "ProductionColour": "#26e0ff",
+    "ConsumptionColour": "#ff5649",
+    "IconPath": "res://assets/textures/gui/bevel/parts/MetabolosomeIcon.png",
+    "UnlockConditions": [
+      {
+        "PatchCompound": {
+          "Compound": "oxygen",
+          "Min": 1
+        }
+      }
+    ],
+    "EditorButtonGroup": "Protein",
+    "EditorButtonOrder": 1,
+    "EndosymbiosisUnlocks": "mitochondrion",
+    "EquivalentInSpecializationTo": "mitochondrion"
+  },
+  "hydrogenase": {
+    "MPCost": 45,
+    "InitialComposition": {
+      "ammonia": 1,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {
+      "clostridial_fermentation": 1
+    },
+    "Components": {
+      "Storage": {
+        "Capacity": 0.25
+      }
+    },
+    "ToleranceEffects": {
+      "Oxygen": -0.04
+    },
+    "Density": 1000,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Hydrogenase.tscn"
+    },
+    "Name": "HYDROGENASE",
+    "Description": "HYDROGENASE_DESCRIPTION",
+    "ProcessesDescription": "HYDROGENASE_PROCESSES_DESCRIPTION",
+    "ProductionColour": "#aa291f",
+    "ConsumptionColour": "#ff5649",
+    "IconPath": "res://assets/textures/gui/bevel/parts/HydrogenaseIcon.svg",
+    "EditorButtonGroup": "Protein",
+    "EditorButtonOrder": 0,
+    "EndosymbiosisUnlocks": "hydrogenosome",
+    "EquivalentInSpecializationTo": "hydrogenosome"
+  },
+  "hydrogenosome": {
+    "MPCost": 45,
+    "InitialComposition": {
+      "ammonia": 2,
+      "phosphates": 2
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      },
+      {
+        "q": 0,
+        "r": -1
+      }
+    ],
+    "Processes": {
+      "hydrogenosome_fermentation": 1
+    },
+    "Components": {
+      "Storage": {
+        "Capacity": 1.0
+      }
+    },
+    "ToleranceEffects": {
+      "Oxygen": -0.07
+    },
+    "Density": 1000,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Hydrogenosome.tscn"
+    },
+    "Name": "HYDROGENOSOME",
+    "Description": "HYDROGENOSOME_DESCRIPTION",
+    "ProcessesDescription": "HYDROGENOSOME_PROCESSES_DESCRIPTION",
+    "ProductionColour": "#aa291f",
+    "ConsumptionColour": "#ff5649",
+    "IconPath": "res://assets/textures/gui/bevel/parts/HydrogenosomeIcon.svg",
+    "UnlockConditions": [
+      {
+        "AtpProductionAbove": {
+          "Atp": 10
+        },
+        "ReproduceWithOrganelle": {
+          "Organelle": "hydrogenase",
+          "Generations": 5,
+          "MinimumCount": 4,
+          "InARow": true
+        }
+      }
+    ],
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Organelle",
+    "EditorButtonOrder": 3
+  },
+  "nitrogenfixingplastid": {
+    "MPCost": 50,
+    "InitialComposition": {
+      "ammonia": 2,
+      "phosphates": 2
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      },
+      {
+        "q": 0,
+        "r": -1
+      }
+    ],
+    "Processes": {
+      "nitrogenFixing": 1
+    },
+    "Components": {
+      "Storage": {
+        "Capacity": 0.5
+      }
+    },
+    "ToleranceEffects": {
+      "Oxygen": -0.02
+    },
+    "Density": 1100,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/NitrogenFixingPlastid.tscn"
+    },
+    "Name": "NITROPLAST",
+    "Description": "NITROPLAST_DESCRIPTION",
+    "ProcessesDescription": "NITROPLAST_PROCESSES_DESCRIPTION",
+    "ProductionColour": "#4fc9ff",
+    "ConsumptionColour": "#ffb74f",
+    "IconPath": "res://assets/textures/gui/bevel/parts/NitroplastidIcon.png",
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Organelle",
+    "EditorButtonOrder": 11
+  },
+  "thermosynthase": {
+    "MPCost": 50,
+    "InitialComposition": {
+      "ammonia": 1,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {
+      "bacterial_thermosynthesis": 1,
+      "glycolysis": 1
+    },
+    "Components": {
+      "Storage": {
+        "Capacity": 0.25
+      }
+    },
+    "FeatureTags": [
+      "HeatCollecting"
+    ],
+    "ToleranceEffects": {
+      "TemperatureRange": 2
+    },
+    "Density": 1200,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Thermosynthase.tscn"
+    },
+    "Name": "THERMOSYNTHASE",
+    "Description": "THERMOSYNTHASE_DESCRIPTION",
+    "ProcessesDescription": "THERMOSYNTHASE_PROCESSES_DESCRIPTION",
+    "ProductionColour": "#6a5cc6",
+    "ConsumptionColour": "#ad5161",
+    "IconPath": "res://assets/textures/gui/bevel/parts/ThermosynthaseIcon.png",
+    "UnlockConditions": [
+      {
+        "PatchCompound": {
+          "Compound": "temperature",
+          "Min": 5000
+        }
+      }
+    ],
+    "EditorButtonGroup": "Protein",
+    "EditorButtonOrder": 8,
+    "LAWK": false,
+    "EndosymbiosisUnlocks": "thermoplast",
+    "EquivalentInSpecializationTo": "thermoplast"
+  },
+  "chemoplast": {
+    "MPCost": 45,
+    "InitialComposition": {
+      "ammonia": 2,
+      "phosphates": 2
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      },
+      {
+        "q": 0,
+        "r": -1
+      }
+    ],
+    "Processes": {
+      "chemoSynthesis": 1
+    },
+    "Components": {
+      "Storage": {
+        "Capacity": 0.25
+      }
+    },
+    "FeatureTags": [
+      "HydrogenSulfideProtection"
+    ],
+    "Density": 1100,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Chemoplast.tscn"
+    },
+    "Name": "CHEMOPLAST",
+    "Description": "CHEMOPLAST_DESCRIPTION",
+    "ProcessesDescription": "CHEMOPLAST_PROCESSES_DESCRIPTION",
+    "IconPath": "res://assets/textures/gui/bevel/parts/ChemoplastIcon.png",
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Organelle",
+    "EditorButtonOrder": 10
+  },
+  "flagellum": {
+    "MPCost": 55,
+    "InitialComposition": {
+      "ammonia": 1,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {},
+    "Components": {
+      "Movement": {
+        "Momentum": 50
+      }
+    },
+    "Density": 1100,
+    "RelativeDensityVolume": 1,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Flagellum.tscn",
+      "ModelPath": "Armature_001/Skeleton3D/FlagellumMesh",
+      "AnimationPlayerPath": "AnimationPlayer"
+    },
+    "PositionedExternally": true,
+    "Name": "FLAGELLUM",
+    "Description": "FLAGELLUM_DESCRIPTION",
+    "ProcessesDescription": "FLAGELLUM_PROCESSES_DESCRIPTION",
+    "ProductionColour": "#ff9721",
+    "ConsumptionColour": "#ff9721",
+    "IconPath": "res://assets/textures/gui/bevel/parts/FlagellumIcon.png",
+    "UnlockConditions": [
+      {
+        "SpeedBelow": {
+          "Threshold": 15
+        }
+      },
+      {
+        "ExcessAtpAbove": {
+          "Atp": 10
+        }
+      }
+    ],
+    "UpgradeGUI": "res://src/microbe_stage/editor/upgrades/FlagellumUpgradeGUI.tscn",
+    "EditorButtonGroup": "External",
+    "EditorButtonOrder": 1,
+    "SuggestionPlacement": "Back"
+  },
+  "vacuole": {
+    "MPCost": 50,
+    "InitialComposition": {
+      "ammonia": 1,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {},
+    "Components": {
+      "Storage": {
+        "Capacity": 5
+      }
+    },
+    "ToleranceEffects": {
+      "PressureTolerance": 400000
+    },
+    "Density": 1200,
+    "RelativeDensityVolume": 1,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Vacuole.tscn"
+    },
+    "Name": "VACUOLE",
+    "Description": "VACUOLE_DESCRIPTION",
+    "ProcessesDescription": "VACUOLE_PROCESSES_DESCRIPTION",
+    "IconPath": "res://assets/textures/gui/bevel/parts/VacuoleIcon.png",
+    "UpgradeGUI": "res://src/microbe_stage/editor/upgrades/VacuoleUpgradeGUI.tscn",
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Organelle",
+    "EditorButtonOrder": 12
+  },
+  "mitochondrion": {
+    "MPCost": 45,
+    "InitialComposition": {
+      "ammonia": 2,
+      "phosphates": 2
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      },
+      {
+        "q": 0,
+        "r": -1
+      }
+    ],
+    "Processes": {
+      "respiration": 1
+    },
+    "Components": {
+      "Storage": {
+        "Capacity": 0.5
+      }
+    },
+    "ToleranceEffects": {
+      "Oxygen": 0.08
+    },
+    "Density": 1000,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Mitochondrion.tscn"
+    },
+    "Name": "MITOCHONDRION",
+    "Description": "MITOCHONDRION_DESCRIPTION",
+    "ProcessesDescription": "MITOCHONDRION_PROCESSES_DESCRIPTION",
+    "ProductionColour": "#26ffce",
+    "ConsumptionColour": "#ff2653",
+    "IconPath": "res://assets/textures/gui/bevel/parts/MitochondrionIcon.png",
+    "UnlockConditions": [
+      {
+        "AtpProductionAbove": {
+          "Atp": 20
+        },
+        "ReproduceWithOrganelle": {
+          "Organelle": "metabolosome",
+          "Generations": 5,
+          "MinimumCount": 4,
+          "InARow": true
+        }
+      }
+    ],
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Organelle",
+    "EditorButtonOrder": 5
+  },
+  "oxytoxy": {
+    "MPCost": 55,
+    "InitialComposition": {
+      "ammonia": 1,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {
+      "cytotoxinSynthesis": 1
+    },
+    "Components": {
+      "Storage": {
+        "Capacity": 1.5
+      },
+      "AgentVacuole": {
+        "Process": "cytotoxinSynthesis",
+        "Compound": "oxytoxy"
+      }
+    },
+    "ToleranceEffects": {
+      "Oxygen": 0.02
+    },
+    "Density": 1100,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Oxytoxy.tscn"
+    },
+    "Name": "TOXIN_VACUOLE",
+    "Description": "TOXIN_VACUOLE_DESCRIPTION",
+    "ProcessesDescription": "TOXIN_VACUOLE_PROCESSES_DESCRIPTION",
+    "ProductionColour": "#624acb",
+    "ConsumptionColour": "#c4307b",
+    "IconPath": "res://assets/textures/gui/bevel/parts/ToxinVacuoleIcon.png",
+    "UnlockConditions": [
+      {
+        "EngulfedMicrobesAbove": {
+          "Required": 10
+        },
+        "ReproduceWithOrganelle": {
+          "Organelle": "oxytoxyProteins",
+          "Generations": 5,
+          "MinimumCount": 3
+        }
+      }
+    ],
+    "RequiresNucleus": true,
+    "UpgradeGUI": "res://src/microbe_stage/editor/upgrades/ToxinUpgradeGUI.tscn",
+    "UpgraderSkipDefaultControls": true,
+    "AvailableUpgrades": {
+      "none": {
+        "IsDefault": true,
+        "Name": "TOXIN_CYTOTOXIN",
+        "Description": "TOXIN_CYTOTOXIN_DESCRIPTION",
+        "MPCost": 10,
+        "IconPath": "res://assets/textures/gui/bevel/parts/OxytoxisomeIcon.png"
+      },
+      "oxytoxy": {
+        "Name": "OXYTOXY_NT",
+        "Description": "TOXIN_OXYTOXY_DESCRIPTION",
+        "MPCost": 10,
+        "IconPath": "res://assets/textures/gui/bevel/parts/OxytoxisomeIcon.png",
+        "OverrideProcesses": {
+          "oxytoxySynthesis": 1
+        }
+      },
+      "macrolide": {
+        "Name": "TOXIN_MACROLIDE",
+        "Description": "TOXIN_MACROLIDE_DESCRIPTION",
+        "MPCost": 15,
+        "IconPath": "res://assets/textures/gui/bevel/parts/OxytoxisomeIcon.png",
+        "OverrideProcesses": {
+          "macrolideSynthesis": 1
+        }
+      },
+      "channel": {
+        "Name": "TOXIN_CHANNEL_INHIBITOR",
+        "Description": "TOXIN_CHANNEL_INHIBITOR_DESCRIPTION",
+        "MPCost": 25,
+        "IconPath": "res://assets/textures/gui/bevel/parts/OxytoxisomeIcon.png",
+        "OverrideProcesses": {
+          "channelInhibitorSynthesis": 1
+        }
+      },
+      "oxygen_inhibitor": {
+        "Name": "TOXIN_OXYGEN_METABOLISM_INHIBITOR",
+        "Description": "TOXIN_OXYGEN_METABOLISM_INHIBITOR_DESCRIPTION",
+        "MPCost": 20,
+        "IconPath": "res://assets/textures/gui/bevel/parts/OxytoxisomeIcon.png",
+        "OverrideProcesses": {
+          "oxygenInhibitorSynthesis": 1
+        }
+      }
+    },
+    "EditorButtonGroup": "Organelle",
+    "EditorButtonOrder": 13
+  },
+  "bindingAgent": {
+    "MPCost": 55,
+    "InitialComposition": {
+      "ammonia": 1,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {},
+    "Components": {
+      "Storage": {
+        "Capacity": 1
+      }
+    },
+    "FeatureTags": [
+      "BindingAgent"
+    ],
+    "Density": 1100,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/BindingAgent.tscn"
+    },
+    "Name": "BINDING_AGENT",
+    "Description": "BINDING_AGENT_DESCRIPTION",
+    "ProcessesDescription": "BINDING_AGENT_PROCESSES_DESCRIPTION",
+    "IconPath": "res://assets/textures/gui/bevel/parts/BindingAgentIcon.png",
+    "UnlockConditions": [
+      {
+        "ReproduceWithOrganelle": {
+          "Organelle": "nucleus",
+          "Generations": 5
+        },
+        "ExcessAtpAbove": {
+          "Atp": 15
+        }
+      }
+    ],
+    "RequiresNucleus": true,
+    "Unique": true,
+    "EditorButtonGroup": "Organelle",
+    "EditorButtonOrder": 2
+  },
+  "chloroplast": {
+    "MPCost": 50,
+    "InitialComposition": {
+      "ammonia": 2,
+      "phosphates": 2
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      },
+      {
+        "q": 0,
+        "r": -1
+      },
+      {
+        "q": 1,
+        "r": -1
+      }
+    ],
+    "Processes": {
+      "photosynthesis": 1
+    },
+    "Components": {
+      "Storage": {
+        "Capacity": 0.5
+      }
+    },
+    "ToleranceEffects": {
+      "UV": 0.25,
+      "Oxygen": 0.035
+    },
+    "Density": 1800,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Chloroplast.tscn"
+    },
+    "Name": "CHLOROPLAST",
+    "Description": "CHLOROPLAST_DESCRIPTION",
+    "ProcessesDescription": "CHLOROPLAST_PROCESSES_DESCRIPTION",
+    "IconPath": "res://assets/textures/gui/bevel/parts/ChloroplastIcon.png",
+    "UnlockConditions": [
+      {
+        "ReproduceWithOrganelle": {
+          "Organelle": "chromatophore",
+          "Generations": 6,
+          "InARow": true,
+          "MinimumCount": 5
+        }
+      }
+    ],
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Organelle",
+    "EditorButtonOrder": 7
+  },
+  "cytoplasm": {
+    "MPCost": 22,
+    "InitialComposition": {
+      "ammonia": 1,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {
+      "glycolysis_cytoplasm": 1
+    },
+    "Components": {
+      "Storage": {
+        "Capacity": 0.5
+      }
+    },
+    "ToleranceEffects": {
+      "UV": 0.025
+    },
+    "Density": 800,
+    "CorpseChunkGraphics": {
+      "ScenePath": "res://assets/models/organelles/Cytoplasm.tscn"
+    },
+    "Name": "CYTOPLASM",
+    "Description": "CYTOPLASM_DESCRIPTION",
+    "ProcessesDescription": "CYTOPLASM_PROCESSES_DESCRIPTION",
+    "ProductionColour": "#1db7c5",
+    "ConsumptionColour": "#c51d38",
+    "IconPath": "res://assets/textures/gui/bevel/parts/CytoplasmIcon.png",
+    "EditorButtonGroup": "Structural",
+    "EditorButtonOrder": 1
+  },
+  "nucleus": {
+    "MPCost": 70,
+    "InitialComposition": {
+      "ammonia": 2,
+      "phosphates": 2
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      },
+      {
+        "q": 1,
+        "r": 0
+      },
+      {
+        "q": 0,
+        "r": 1
+      },
+      {
+        "q": 0,
+        "r": -1
+      },
+      {
+        "q": 1,
+        "r": -1
+      },
+      {
+        "q": -1,
+        "r": 1
+      },
+      {
+        "q": -1,
+        "r": 0
+      },
+      {
+        "q": 1,
+        "r": 1
+      },
+      {
+        "q": 0,
+        "r": 2
+      },
+      {
+        "q": -1,
+        "r": 2
+      }
+    ],
+    "Processes": {},
+    "Components": {
+      "Storage": {
+        "Capacity": 2
+      }
+    },
+    "FeatureTags": [
+      "Nucleus"
+    ],
+    "ShouldScale": false,
+    "Density": 500,
+    "RelativeDensityVolume": 1,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Nucleus.tscn"
+    },
+    "Name": "NUCLEUS",
+    "Description": "NUCLEUS_DESCRIPTION",
+    "ProcessesDescription": "NUCLEUS_SMALL_DESCRIPTION",
+    "IconPath": "res://assets/textures/gui/bevel/parts/NucleusIcon.png",
+    "Unique": true,
+    "EditorButtonGroup": "Organelle",
+    "EditorButtonOrder": 1
+  },
+  "chemoreceptor": {
+    "MPCost": 45,
+    "InitialComposition": {
+      "ammonia": 1,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {},
+    "Components": {
+      "Chemoreceptor": {}
+    },
+    "Density": 1100,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Chemoreceptor.tscn"
+    },
+    "PositionedExternally": true,
+    "Name": "CHEMORECEPTOR",
+    "Description": "CHEMORECEPTOR_DESCRIPTION",
+    "ProcessesDescription": "CHEMORECEPTOR_PROCESSES_DESCRIPTION",
+    "IconPath": "res://assets/textures/gui/bevel/parts/ChemoreceptorIcon.png",
+    "UpgradeGUI": "res://src/microbe_stage/editor/upgrades/ChemoreceptorUpgradeGUI.tscn",
+    "EditorButtonGroup": "External",
+    "EditorButtonOrder": 3
+  },
+  "slimeJet": {
+    "MPCost": 60,
+    "InitialComposition": {
+      "ammonia": 1,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {
+      "mucilage_synthesis": 1
+    },
+    "Components": {
+      "Storage": {
+        "Capacity": 0.5
+      },
+      "SlimeJet": {}
+    },
+    "ToleranceEffects": {
+      "UV": 0.06
+    },
+    "Density": 1100,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/SlimeJet.tscn",
+      "ModelPath": "Armature/Skeleton3D/Mesh",
+      "AnimationPlayerPath": "AnimationPlayer"
+    },
+    "PositionedExternally": true,
+    "Name": "SLIME_JET",
+    "Description": "SLIME_JET_DESCRIPTION",
+    "ProcessesDescription": "SLIME_JET_PROCESSES_DESCRIPTION",
+    "ConsumptionColour": "#00ffcc",
+    "IconPath": "res://assets/textures/gui/bevel/parts/SlimeJetIcon.png",
+    "EditorButtonGroup": "External",
+    "EditorButtonOrder": 4,
+    "AvailableUpgrades": {
+      "none": {
+        "IsDefault": true,
+        "Name": "UPGRADE_NAME_NONE",
+        "Description": "UPGRADE_DESCRIPTION_NONE",
+        "MPCost": 20
+      },
+      "mucocyst": {
+        "Name": "UPGRADE_SLIME_JET_MUCOCYST",
+        "Description": "UPGRADE_SLIME_JET_MUCOCYST_DESCRIPTION",
+        "MPCost": 40,
+        "IconPath": "res://assets/textures/gui/bevel/part_upgrades/MucocystIcon.svg",
+        "OverrideGraphics": {
+          "ScenePath": "res://assets/models/organelles/Mucocyst.tscn"
+        }
+      }
+    },
+    "SuggestionPlacement": "Back"
+  },
+  "signalingAgent": {
+    "MPCost": 45,
+    "InitialComposition": {
+      "ammonia": 1,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {},
+    "FeatureTags": [
+      "SignalingAgent"
+    ],
+    "Density": 1100,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/SignalingAgent.tscn"
+    },
+    "Name": "SIGNALING_AGENT",
+    "Description": "SIGNALING_AGENT_DESCRIPTION",
+    "ProcessesDescription": "SIGNALING_AGENT_PROCESSES_DESCRIPTION",
+    "IconPath": "res://assets/textures/gui/bevel/parts/SignalingAgentIcon.png",
+    "RequiresNucleus": true,
+    "Unique": true,
+    "EditorButtonGroup": "Organelle",
+    "EditorButtonOrder": 15
+  },
+  "bioluminescentVacuole": {
+    "MPCost": 40,
+    "InitialComposition": {
+      "ammonia": 1,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {
+      "luciferaseSynthesis": 1
+    },
+    "Components": {
+      "Bioluminescence": {
+        "Consumption": 1,
+        "EmissionStrength": 20.5,
+        "LightStrength": 5,
+        "LightColour": {
+          "r": 0.33,
+          "g": 0.79,
+          "b": 1
+        }
+      }
+    },
+    "ToleranceEffects": {
+      "Oxygen": 0.15
+    },
+    "Density": 1100,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/BioluminescentVacuole.tscn"
+    },
+    "Name": "BIOLUMINESCENT_VACUOLE",
+    "Description": "BIOLUMINESCENT_VACUOLE_DESCRIPTION",
+    "ProcessesDescription": "BIOLUMINESCENT_VACUOLE_PROCESSES_DESCRIPTION",
+    "ProductionColour": "#45f0ff",
+    "ConsumptionColour": "#2fa2ac",
+    "IconPath": "res://assets/textures/gui/bevel/parts/BioluminescentIcon.png",
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Organelle",
+    "EditorButtonOrder": 16
+  },
+  "thermoplast": {
+    "MPCost": 55,
+    "InitialComposition": {
+      "ammonia": 2,
+      "phosphates": 2
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      },
+      {
+        "q": 0,
+        "r": -1
+      }
+    ],
+    "Processes": {
+      "thermosynthesis": 1
+    },
+    "Components": {
+      "Storage": {
+        "Capacity": 0.5
+      }
+    },
+    "FeatureTags": [
+      "HeatCollecting"
+    ],
+    "ToleranceEffects": {
+      "TemperatureRange": 5
+    },
+    "Density": 1200,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Thermoplast.tscn"
+    },
+    "Name": "THERMOPLAST",
+    "Description": "THERMOPLAST_DESCRIPTION",
+    "ProcessesDescription": "THERMOPLAST_PROCESSES_DESCRIPTION",
+    "ProductionColour": "#9168b5",
+    "ConsumptionColour": "#d15378",
+    "IconPath": "res://assets/textures/gui/bevel/parts/ThermoplastIcon.png",
+    "UnlockConditions": [
+      {
+        "ReproduceWithOrganelle": {
+          "Organelle": "thermosynthase",
+          "Generations": 5,
+          "InARow": true,
+          "MinimumCount": 3
+        }
+      }
+    ],
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Organelle",
+    "EditorButtonOrder": 9,
+    "LAWK": false
+  },
+  "cilia": {
+    "MPCost": 40,
+    "InitialComposition": {
+      "ammonia": 1,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {},
+    "Components": {
+      "Cilia": {}
+    },
+    "Density": 1100,
+    "RelativeDensityVolume": 1,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Cilia.tscn",
+      "ModelPath": "Armature/Skeleton3D/CiliaMesh",
+      "AnimationPlayerPath": "AnimationPlayer"
+    },
+    "PositionedExternally": true,
+    "Name": "CILIA",
+    "Description": "CILIA_DESCRIPTION",
+    "ProcessesDescription": "CILIA_PROCESSES_DESCRIPTION",
+    "ProductionColour": "#ffae21",
+    "ConsumptionColour": "#ffae21",
+    "IconPath": "res://assets/textures/gui/bevel/parts/CiliaIcon.png",
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "External",
+    "EditorButtonOrder": 5,
+    "AvailableUpgrades": {
+      "none": {
+        "IsDefault": true,
+        "Name": "UPGRADE_NAME_NONE",
+        "Description": "UPGRADE_DESCRIPTION_NONE"
+      },
+      "pull": {
+        "Name": "UPGRADE_CILIA_PULL",
+        "Description": "UPGRADE_CILIA_PULL_DESCRIPTION",
+        "MPCost": 25,
+        "IconPath": "res://assets/textures/gui/bevel/part_upgrades/CiliaPullIcon.png"
+      }
+    }
+  },
+  "lysosome": {
+    "MPCost": 45,
+    "InitialComposition": {
+      "ammonia": 1,
+      "phosphates": 1
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      }
+    ],
+    "Processes": {},
+    "Components": {
+      "Storage": {
+        "Capacity": 0.5
+      },
+      "Lysosome": {}
+    },
+    "Enzymes": {
+      "lipase": 1
+    },
+    "Density": 1000,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Lysosome.tscn"
+    },
+    "Name": "LYSOSOME",
+    "Description": "LYSOSOME_DESCRIPTION",
+    "ProcessesDescription": "LYSOSOME_PROCESSES_DESCRIPTION",
+    "IconPath": "res://assets/textures/gui/bevel/parts/LysosomeIcon.png",
+    "UnlockConditions": [
+      {
+        "EngulfedMicrobesAbove": {
+          "Required": 20
+        }
+      },
+      {
+        "DigestedMicrobesAbove": {
+          "Required": 10
+        }
+      }
+    ],
+    "UpgradeGUI": "res://src/microbe_stage/editor/upgrades/LysosomeUpgradeGUI.tscn",
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Organelle",
+    "EditorButtonOrder": 8
+  },
+  "ferroplast": {
+    "MPCost": 45,
+    "InitialComposition": {
+      "ammonia": 2,
+      "phosphates": 2
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      },
+      {
+        "q": 0,
+        "r": -1
+      }
+    ],
+    "Processes": {
+      "ferrosynthesis": 1
+    },
+    "Components": {
+      "Storage": {
+        "Capacity": 0.5
+      }
+    },
+    "Enzymes": {
+      "rusticyanin": 1
+    },
+    "Density": 1100,
+    "IronBreakdownEfficiency": 2,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Ferroplast.tscn"
+    },
+    "Name": "FERROPLAST",
+    "Description": "FERROPLAST_DESCRIPTION",
+    "ProcessesDescription": "FERROPLAST_PROCESSES_DESCRIPTION",
+    "ProductionColour": "#3d9eff",
+    "ConsumptionColour": "#f04681",
+    "IconPath": "res://assets/textures/gui/bevel/parts/FerroplastIcon.png",
+    "UnlockConditions": [
+      {
+        "ReproduceWithOrganelle": {
+          "Organelle": "rusticyanin",
+          "Generations": 6,
+          "InARow": true
+        }
+      }
+    ],
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Organelle",
+    "EditorButtonOrder": 6
+  },
+  "melanosome": {
+    "MPCost": 45,
+    "InitialComposition": {
+      "ammonia": 2,
+      "phosphates": 2
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      },
+      {
+        "q": 0,
+        "r": -1
+      }
+    ],
+    "Processes": {
+      "radiosynthesis": 1
+    },
+    "Components": {
+      "Storage": {
+        "Capacity": 0.5
+      }
+    },
+    "FeatureTags": [
+      "RadiationBlock"
+    ],
+    "ToleranceEffects": {
+      "UV": 0.35
+    },
+    "Density": 1300,
+    "RelativeDensityVolume": 1,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Melanosome.tscn"
+    },
+    "Name": "MELANOSOME",
+    "Description": "MELANOSOME_DESCRIPTION",
+    "ProcessesDescription": "MELANOSOME_PROCESSES_DESCRIPTION",
+    "ProductionColour": "#9158c5",
+    "ConsumptionColour": "#d15378",
+    "IconPath": "res://assets/textures/gui/bevel/parts/MelanosomeIcon.png",
+    "UnlockConditions": [
+      {
+        "DamageFromSource": {
+          "SourceName": "radiation",
+          "Amount": 1
+        }
+      },
+      {
+        "PatchCompound": {
+          "Compound": "sunlight",
+          "Min": 100
+        }
+      }
+    ],
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Organelle",
+    "EditorButtonOrder": 14
+  },
+  "actomyosin": {
+    "MPCost": 80,
+    "InitialComposition": {
+      "ammonia": 7,
+      "phosphates": 7
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      },
+      {
+        "q": 1,
+        "r": 0
+      },
+      {
+        "q": 0,
+        "r": 1
+      },
+      {
+        "q": 0,
+        "r": -1
+      },
+      {
+        "q": 1,
+        "r": -1
+      },
+      {
+        "q": -1,
+        "r": 1
+      },
+      {
+        "q": -1,
+        "r": 0
+      }
+    ],
+    "Processes": {},
+    "Components": {
+      "Actomyosin": {}
+    },
+    "ToleranceEffects": {
+      "PressureTolerance": 1000
+    },
+    "Density": 1200,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Actomyosin.tscn",
+      "ModelPath": "Armature/Skeleton3D/Actomyosin",
+      "AnimationPlayerPath": "AnimationPlayer"
+    },
+    "Name": "ACTOMYOSIN",
+    "Description": "ACTOMYOSIN_DESCRIPTION",
+    "ProcessesDescription": "ACTOMYOSIN_PROCESSES_DESCRIPTION",
+    "ProductionColour": "#ff9721",
+    "ConsumptionColour": "#ff9721",
+    "IconPath": "res://assets/textures/gui/bevel/parts/ActomyosinIcon.svg",
+    "UnlockConditions": [
+      {
+        "SpeedBelow": {
+          "Threshold": 16
+        }
+      }
+    ],
+    "RequiresNucleus": true,
+    "Unique": true,
+    "EditorButtonGroup": "Multicellular",
+    "EditorButtonOrder": 1,
+    "IncompatibleMembraneNames": [
+      "cellulose",
+      "chitin",
+      "calciumCarbonate",
+      "silica"
+    ]
+  },
+  "axon": {
+    "MPCost": 100,
+    "InitialComposition": {
+      "ammonia": 7,
+      "phosphates": 7
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      },
+      {
+        "q": 1,
+        "r": 0
+      },
+      {
+        "q": 0,
+        "r": 1
+      },
+      {
+        "q": 0,
+        "r": -1
+      },
+      {
+        "q": 1,
+        "r": -1
+      },
+      {
+        "q": -1,
+        "r": 1
+      },
+      {
+        "q": -1,
+        "r": 0
+      }
+    ],
+    "Processes": {},
+    "FeatureTags": [
+      "Axon"
+    ],
+    "ToleranceEffects": {
+      "UV": -0.1
+    },
+    "Density": 1100,
+    "RelativeDensityVolume": 1,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Axon.tscn",
+      "ModelPath": "Armature/AxonMesh"
+    },
+    "PositionedExternally": true,
+    "Name": "ORGANELLE_AXON",
+    "Description": "ORGANELLE_AXON_DESCRIPTION",
+    "ProcessesDescription": "ORGANELLE_AXON_PROCESSES_DESCRIPTION",
+    "ProductionColour": "#ff9721",
+    "ConsumptionColour": "#ff9721",
+    "IconPath": "res://assets/textures/gui/bevel/parts/AxonIcon.png",
+    "UnlockConditions": [
+      {
+        "ReproduceWithOrganelle": {
+          "Organelle": "actomyosin",
+          "Generations": 1,
+          "MinimumCount": 5
+        }
+      },
+      {
+        "ReproduceWithOrganelle": {
+          "Organelle": "flagellum",
+          "Generations": 1,
+          "MinimumCount": 5
+        }
+      },
+      {
+        "ReproduceWithOrganelle": {
+          "Organelle": "cilia",
+          "Generations": 1,
+          "MinimumCount": 5
+        }
+      }
+    ],
+    "RequiresNucleus": true,
+    "Unique": true,
+    "EditorButtonGroup": "Multicellular",
+    "EditorButtonOrder": 2
+  },
+  "myofibril": {
+    "MPCost": 50,
+    "InitialComposition": {
+      "ammonia": 6,
+      "phosphates": 6
+    },
+    "Hexes": [
+      {
+        "q": 0,
+        "r": 0
+      },
+      {
+        "q": 0,
+        "r": 1
+      },
+      {
+        "q": 0,
+        "r": 2
+      },
+      {
+        "q": 0,
+        "r": -1
+      },
+      {
+        "q": 0,
+        "r": -2
+      }
+    ],
+    "Processes": {},
+    "FeatureTags": [
+      "Myofibril"
+    ],
+    "Density": 1200,
+    "Graphics": {
+      "ScenePath": "res://assets/models/organelles/Myofibril.tscn"
+    },
+    "Name": "ORGANELLE_MYOFIBRIL",
+    "Description": "ORGANELLE_MYOFIBRIL_DESCRIPTION",
+    "IconPath": "res://assets/textures/gui/bevel/parts/MyofibrilIcon.png",
+    "RequiresNucleus": true,
+    "EditorButtonGroup": "Macroscopic",
+    "EditorButtonOrder": 1,
+    "IncompatibleMembraneNames": [
+      "cellulose",
+      "chitin",
+      "calciumCarbonate",
+      "silica"
+    ]
+  }
+}

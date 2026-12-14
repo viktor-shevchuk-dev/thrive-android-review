@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dodp28iio21ld"]
+
+[ext_resource type="Shader" uid="uid://bhlssj4wkbid0" path="res://shaders/SelectDistinctFromBackgroundColor.gdshader" id="1"]
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/backgroundColour = Color(0.75, 0.36, 0.92, 1)
+shader_parameter/mainColour = Color(0.0705882, 0.168627, 0.211765, 1)
+shader_parameter/secondaryColour = Color(0.55, 0.78, 0.87, 1)

@@ -1,0 +1,276 @@
+﻿using System;
+using System.Collections.Generic;
+using Godot;
+
+/// <summary>
+///   Base class for more specialized right click popup menus for the editor
+/// </summary>
+[GodotAbstract]
+public partial class HexPopupMenu : CustomPopupMenu
+{
+#pragma warning disable CA2213
+    [Export]
+    protected Label? titleLabel;
+
+    [Export]
+    protected Button? deleteButton;
+
+    [Export]
+    protected Button? moveButton;
+
+    [Export]
+    protected Button? modifyButton;
+#pragma warning restore CA2213
+
+    private bool showPopup;
+    private bool enableDelete = true;
+    private bool showDelete = true;
+    private bool enableMove = true;
+    private bool enableModify;
+    private bool showModify = true;
+
+    private string? deleteTooltip;
+
+    protected HexPopupMenu()
+    {
+    }
+
+    [Signal]
+    public delegate void DeletePressedEventHandler();
+
+    [Signal]
+    public delegate void MovePressedEventHandler();
+
+    [Signal]
+    public delegate void ModifyPressedEventHandler();
+
+    /// <summary>
+    ///   Right click menus are closed when any other popup opens so that they cannot get stuck open at the same time
+    ///   as another popup (for example the endosymbiosis popup)
+    /// </summary>
+    public override bool CloseWhenOtherModalOpens => true;
+
+    public Func<IEnumerable<EditorCombinableActionData>, double>? GetActionPrice { get; set; }
+
+    public bool ShowPopup
+    {
+        get => showPopup;
+        set
+        {
+            showPopup = value;
+
+            // Popups should work with the pause menu
+            // TODO: See #1857
+            if (ShowPopup)
+            {
+                Position = GetViewport().GetMousePosition();
+                OpenModal();
+            }
+            else
+            {
+                Close();
+            }
+
+            UpdateDeleteButton();
+            UpdateMoveButton();
+        }
+    }
+
+    public bool EnableDeleteOption
+    {
+        get => enableDelete;
+        set
+        {
+            enableDelete = value;
+            UpdateDeleteButton();
+        }
+    }
+
+    public bool ShowDeleteOption
+    {
+        get => showDelete;
+        set
+        {
+            showDelete = value;
+            UpdateDeleteButton();
+        }
+    }
+
+    public bool ShowModifyOption
+    {
+        get => showModify;
+        set
+        {
+            showModify = value;
+            UpdateModifyButton();
+        }
+    }
+
+    public bool EnableMoveOption
+    {
+        get => enableMove;
+        set
+        {
+            enableMove = value;
+            UpdateMoveButton();
+        }
+    }
+
+    public virtual bool EnableModifyOption
+    {
+        get => enableModify;
+        set
+        {
+            enableModify = value;
+            UpdateModifyButton();
+        }
+    }
+
+    public string? DeleteOptionTooltip
+    {
+        get => deleteTooltip;
+        set
+        {
+            deleteTooltip = value;
+            UpdateDeleteButton();
+        }
+    }
+
+    private bool IsInteractable => Visible && !Closing;
+
+    public override void _Ready()
+    {
+        base._Ready();
+
+        UpdateModifyButton();
+    }
+
+    public override void _EnterTree()
+    {
+        InputManager.RegisterReceiver(this);
+        base._EnterTree();
+    }
+
+    public override void _ExitTree()
+    {
+        InputManager.UnregisterReceiver(this);
+        base._ExitTree();
+    }
+
+    [RunOnKeyDown("e_delete", Priority = 1)]
+    public bool OnDeleteKeyPressed()
+    {
+        if (IsInteractable)
+        {
+            EmitSignal(SignalName.DeletePressed);
+
+            Close();
+
+            return true;
+        }
+
+        // Return false to indicate that the key input wasn't handled.
+        return false;
+    }
+
+    [RunOnKeyDown("e_move", Priority = 1)]
+    public bool OnMoveKeyPressed()
+    {
+        if (IsInteractable)
+        {
+            EmitSignal(SignalName.MovePressed);
+
+            Close();
+
+            return true;
+        }
+
+        // Return false to indicate that the key input wasn't handled.
+        return false;
+    }
+
+    protected override void ResolveNodeReferences()
+    {
+    }
+
+    protected virtual void UpdateTitleLabel()
+    {
+        throw new GodotAbstractMethodNotOverriddenException();
+    }
+
+    protected virtual void UpdateDeleteButton()
+    {
+        throw new GodotAbstractMethodNotOverriddenException();
+    }
+
+    protected virtual void UpdateMoveButton()
+    {
+        throw new GodotAbstractMethodNotOverriddenException();
+    }
+
+    private void UpdateModifyButton()
+    {
+        if (modifyButton == null)
+            return;
+
+        modifyButton.Visible = showModify;
+        modifyButton.Disabled = !EnableModifyOption;
+    }
+
+    private void UpdateButtonContentsColour(string optionName, bool pressed)
+    {
+        var prefix = "PanelContainer/VBoxContainer/";
+        var icon = GetNode<TextureRect>(prefix + optionName + "/MarginContainer/HBoxContainer/Icon");
+        var nameLabel = GetNode<Label>(prefix + optionName + "/MarginContainer/HBoxContainer/Name");
+        var mpLabel = GetNode<Label>(prefix + optionName + "/MarginContainer/HBoxContainer/MpCost");
+
+        if (pressed)
+        {
+            icon.Modulate = new Color(0, 0, 0);
+            nameLabel.AddThemeColorOverride("font_color", new Color(0, 0, 0));
+            mpLabel.AddThemeColorOverride("font_color", new Color(0, 0, 0));
+        }
+        else
+        {
+            icon.Modulate = new Color(1, 1, 1);
+            nameLabel.AddThemeColorOverride("font_color", new Color(1, 1, 1));
+            mpLabel.AddThemeColorOverride("font_color", new Color(1, 1, 1));
+        }
+    }
+
+    private void OnDeletePressed()
+    {
+        if (!IsInteractable)
+            return;
+
+        GUICommon.Instance.PlayButtonPressSound();
+
+        EmitSignal(SignalName.DeletePressed);
+
+        Close();
+    }
+
+    private void OnMovePressed()
+    {
+        if (!IsInteractable)
+            return;
+
+        GUICommon.Instance.PlayButtonPressSound();
+
+        EmitSignal(SignalName.MovePressed);
+
+        Close();
+    }
+
+    private void OnModifyPressed()
+    {
+        if (!IsInteractable)
+            return;
+
+        GUICommon.Instance.PlayButtonPressSound();
+
+        EmitSignal(SignalName.ModifyPressed);
+
+        Close();
+    }
+}

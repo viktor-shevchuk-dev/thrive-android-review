@@ -1,0 +1,18 @@
+* text=auto
+*.po text linguist-generated=true merge=po-smart
+en.po text linguist-generated=false
+*.pot text merge=po-smart
+*.rb text
+*.sln text
+*.csproj text
+*.json text
+*.md text
+*.txt text
+*.cs text
+*.yml text
+*.tscn text
+*.tres text
+*.shader text
+*.xml text
+*.*.import text eol=lf
+project.godot text eol=lf

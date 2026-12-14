@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+
+  <!-- Ignore projects using their own build files -->
+  <PropertyGroup>
+    <DefaultItemExcludes>
+      $(DefaultItemExcludes);Arch\**\*;Arch.Extended\**\*;GodotPckTool\**\*
+    </DefaultItemExcludes>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Optimize>true</Optimize>
+    <WarningLevel>1</WarningLevel>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <NoWarn>1701;1702</NoWarn>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <OutputPath>../.godot/mono/temp/bin/$(Configuration)/</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="boost\**" />
+    <Compile Remove="JoltPhysics\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Remove="boost\**" />
+    <EmbeddedResource Remove="JoltPhysics\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="boost\**" />
+    <None Remove="JoltPhysics\**" />
+  </ItemGroup>
+
+  <!-- StyleCop Analyzers configuration and NetAnalyzers enabling -->
+  <PropertyGroup>
+    <CodeAnalysisRuleSet>$(MSBuildThisFileDirectory)StyleCop.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <AdditionalFiles Include="$(MSBuildThisFileDirectory)../RevolutionaryGamesCommon/stylecop.json"
+                     Link="stylecop.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="StyleCop.Analyzers" Version="1.3.180" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.CodeAnalysis.NetAnalyzers" Version="11.0.101" PrivateAssets="all" />
+  </ItemGroup>
+
+</Project>

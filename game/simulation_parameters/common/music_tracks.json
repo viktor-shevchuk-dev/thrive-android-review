@@ -1,0 +1,350 @@
+﻿{
+  "Menu": {
+    "IsGlobalMenu": true,
+    "TrackLists": [
+      {
+        "TrackOrder": "Sequential",
+        "Tracks": [
+          {
+            "Volume": 0.4,
+            "ResourcePath": "res://assets/sounds/main-menu-theme-1.ogg"
+          },
+          {
+            "Volume": 0.4,
+            "ResourcePath": "res://assets/sounds/main-menu-theme-2.ogg"
+          }
+        ]
+      }
+    ]
+  },
+  "ArtGallery": {
+    "IsGlobalMenu": true,
+    "TrackLists": [
+      {
+        "Tracks": [
+          {
+            "Volume": 0.2,
+            "ResourcePath": "res://assets/sounds/main-menu-theme-jazz.ogg"
+          }
+        ]
+      }
+    ]
+  },
+  "MicrobeStage": {
+    "TrackLists": [
+      {
+        "Tracks": [
+          {
+            "ResourcePath": "res://assets/sounds/microbe-theme-1.ogg"
+          },
+          {
+            "Volume": 0.6,
+            "ResourcePath": "res://assets/sounds/microbe-theme-3.ogg"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-theme-4.ogg"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-theme-5.ogg"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-theme-6.ogg"
+          },
+          {
+            "Volume": 0.6,
+            "ResourcePath": "res://assets/sounds/microbe-theme-7.ogg"
+          },
+          {
+            "Volume": 1.2,
+            "ResourcePath": "res://assets/sounds/microbe-theme-8.ogg",
+            "ExclusiveToContexts": [
+              "PatchVents"
+            ]
+          },
+          {
+            "Volume": 1.2,
+            "ResourcePath": "res://assets/sounds/microbe-theme-9.ogg",
+            "ExclusiveToContexts": [
+              "PatchTidepool"
+            ]
+          },
+          {
+            "Volume": 0.6,
+            "ResourcePath": "res://assets/sounds/microbe-theme-10.ogg",
+            "ExclusiveToContexts": [
+              "PatchIceShelf"
+            ]
+          }
+        ]
+      },
+      {
+        "TrackBus": "Ambiance",
+        "TrackOrder": "EntirelyRandom",
+        "Tracks": [
+          {
+            "Volume": 0.5,
+            "ResourcePath": "res://assets/sounds/soundeffects/microbe-ambience.ogg"
+          },
+          {
+            "Volume": 0.5,
+            "ResourcePath": "res://assets/sounds/soundeffects/microbe-ambience2.ogg"
+          },
+          {
+            "Volume": 0.6,
+            "ResourcePath": "res://assets/sounds/soundeffects/microbe-ambience-3.ogg"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/soundeffects/ice-groans-ambience.ogg",
+            "ExclusiveToContexts": [
+              "PatchIceShelf"
+            ]
+          },
+          {
+            "ResourcePath": "res://assets/sounds/soundeffects/underwater-explosions-ambience.ogg",
+            "ExclusiveToContexts": [
+              "PatchVents"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "MicrobeEditor": {
+    "TrackLists": [
+      {
+        "Tracks": [
+          {
+            "ResourcePath": "res://assets/sounds/microbe-editor-theme-1.ogg"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-editor-theme-2.ogg"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-editor-theme-3.ogg"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-editor-theme-4.ogg"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-editor-theme-5.ogg"
+          }
+        ]
+      }
+    ]
+  },
+  "Extinction": {
+    "Return": "Reset",
+    "TrackLists": [
+      {
+        "Repeat": false,
+        "Tracks": [
+          {
+            "Volume": 0.25,
+            "ResourcePath": "res://assets/sounds/extinct2.ogg"
+          }
+        ]
+      }
+    ]
+  },
+  "MulticellularStage": {
+    "TrackLists": [
+      {
+        "Tracks": [
+          {
+            "ResourcePath": "res://assets/sounds/microbe-theme-4.ogg"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-theme-5.ogg"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-theme-6.ogg"
+          },
+          {
+            "Volume": 0.6,
+            "ResourcePath": "res://assets/sounds/multicellular-theme-1.ogg"
+          },
+          {
+            "Volume": 0.5,
+            "ResourcePath": "res://assets/sounds/multicellular-theme-2.ogg"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/multicellular-theme-3.ogg"
+          },
+          {
+            "Volume": 0.4,
+            "ResourcePath": "res://assets/sounds/multicellular-theme-4.ogg"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/multicellular-theme-6.ogg"
+          }
+        ]
+      },
+      {
+        "TrackBus": "Ambiance",
+        "TrackOrder": "EntirelyRandom",
+        "Tracks": [
+          {
+            "Volume": 0.5,
+            "ResourcePath": "res://assets/sounds/soundeffects/microbe-ambience.ogg"
+          },
+          {
+            "Volume": 0.5,
+            "ResourcePath": "res://assets/sounds/soundeffects/microbe-ambience2.ogg"
+          },
+          {
+            "Volume": 0.6,
+            "ResourcePath": "res://assets/sounds/soundeffects/microbe-ambience-3.ogg"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/soundeffects/ice-groans-ambience.ogg",
+            "ExclusiveToContexts": [
+              "PatchIceShelf"
+            ]
+          },
+          {
+            "ResourcePath": "res://assets/sounds/soundeffects/underwater-explosions-ambience.ogg",
+            "ExclusiveToContexts": [
+              "PatchVents"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "MulticellularEditor": {
+    "TrackLists": [
+      {
+        "Tracks": [
+          {
+            "Volume": 0.9,
+            "ResourcePath": "res://assets/sounds/multicellular-editor-theme-1.ogg"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-editor-theme-1.ogg"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/microbe-editor-theme-5.ogg"
+          }
+        ]
+      }
+    ]
+  },
+  "MacroscopicStage": {
+    "TrackLists": [
+      {
+        "Tracks": [
+          {
+            "ResourcePath": "res://assets/sounds/multicellular-theme-3.ogg"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/macroscopic-theme-1.ogg"
+          }
+        ]
+      },
+      {
+        "TrackBus": "Ambiance",
+        "TrackOrder": "EntirelyRandom",
+        "Tracks": [
+          {
+            "Volume": 0.3,
+            "ResourcePath": "res://assets/sounds/soundeffects/microbe-ambience.ogg"
+          },
+          {
+            "Volume": 0.3,
+            "ResourcePath": "res://assets/sounds/soundeffects/microbe-ambience-3.ogg"
+          }
+        ]
+      }
+    ]
+  },
+  "MacroscopicEditor": {
+    "TrackLists": [
+      {
+        "Tracks": [
+          {
+            "Volume": 0.9,
+            "ResourcePath": "res://assets/sounds/multicellular-editor-theme-1.ogg"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/macroscopic-editor-theme-1.ogg"
+          }
+        ]
+      }
+    ]
+  },
+  "AwareStage": {
+    "TrackLists": [
+      {
+        "Tracks": [
+          {
+            "ResourcePath": "res://assets/sounds/aware-theme-1.ogg"
+          }
+        ]
+      }
+    ]
+  },
+  "AwakeningStage": {
+    "TrackLists": [
+      {
+        "Tracks": [
+          {
+            "ResourcePath": "res://assets/sounds/awakening-theme-1.ogg"
+          }
+        ]
+      }
+    ]
+  },
+  "SocietyStage": {
+    "TrackLists": [
+      {
+        "Tracks": [
+          {
+            "ResourcePath": "res://assets/sounds/society-theme-1.ogg"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/society-theme-2.ogg"
+          }
+        ]
+      }
+    ]
+  },
+  "IndustrialStage": {
+    "TrackLists": [
+      {
+        "Tracks": [
+          {
+            "ResourcePath": "res://assets/sounds/industrial-theme-1.ogg"
+          }
+        ]
+      }
+    ]
+  },
+  "SpaceStage": {
+    "TrackLists": [
+      {
+        "Tracks": [
+          {
+            "ResourcePath": "res://assets/sounds/space-theme-1.ogg"
+          },
+          {
+            "ResourcePath": "res://assets/sounds/space-theme-2.ogg"
+          }
+        ]
+      }
+    ]
+  },
+  "Credits": {
+    "IsGlobalMenu": true,
+    "TrackLists": [
+      {
+        "TrackOrder": "Sequential",
+        "Tracks": [
+          {
+            "Volume": 0.3,
+            "ResourcePath": "res://assets/sounds/main-menu-theme-jazz.ogg"
+          }
+        ]
+      }
+    ]
+  }
+}

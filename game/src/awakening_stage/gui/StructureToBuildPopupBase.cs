@@ -1,0 +1,139 @@
+﻿using System;
+using System.Text;
+using Godot;
+
+/// <summary>
+///   Base type for all menus where selecting a building / structure to be built can be done
+/// </summary>
+/// <typeparam name="TSelection">The type of object this is allowing selecting from</typeparam>
+[GodotAbstract]
+public partial class StructureToBuildPopupBase<TSelection> : Control
+{
+    // Cached string builders used to generate the structure button labels
+    protected readonly StringBuilder StringBuilder = new();
+    protected readonly StringBuilder StringBuilder2 = new();
+
+#pragma warning disable CA2213
+    [Export]
+    protected CustomWindow popup = null!;
+
+    [Export]
+    protected Container buttonsContainer = null!;
+
+    [Export]
+    protected Button cancelButton = null!;
+
+    protected PackedScene richTextScene = null!;
+#pragma warning restore CA2213
+
+    protected IStructureSelectionReceiver<TSelection>? receiver;
+
+    protected StructureToBuildPopupBase()
+    {
+    }
+
+    public override void _Ready()
+    {
+        richTextScene = GD.Load<PackedScene>("res://src/gui_common/CustomRichTextLabel.tscn");
+
+        // This is invisible in the editor to make it nicer to edit things
+        Visible = true;
+    }
+
+    public void Close()
+    {
+        popup.Close();
+    }
+
+    protected void ForwardSelectionToReceiver(TSelection selected)
+    {
+        GUICommon.Instance.PlayButtonPressSound();
+        popup.Visible = false;
+
+        if (receiver == null)
+        {
+            GD.PrintErr("No structure receiver set");
+            return;
+        }
+
+        receiver.OnStructureTypeSelected(selected);
+    }
+
+    protected void OpenWithButtonSelected(Control? firstButton)
+    {
+        popup.PopupCenteredShrink();
+
+        if (firstButton == null)
+        {
+            cancelButton.GrabFocusInOpeningPopup();
+        }
+        else
+        {
+            firstButton.GrabFocusInOpeningPopup();
+        }
+    }
+
+    protected (HBoxContainer StructureContent, Button Button, CustomRichTextLabel RichText) CreateStructureSelectionGUI(
+        Texture2D icon)
+    {
+        var structureContent = new HBoxContainer
+        {
+            SizeFlagsHorizontal = SizeFlags.ExpandFill,
+        };
+
+        // TODO: adjust the button visuals / make the text clickable like for a crafting recipe selection
+        var button = new Button
+        {
+            SizeFlagsHorizontal = 0,
+            SizeFlagsVertical = SizeFlags.ShrinkCenter,
+            Icon = icon,
+            IconAlignment = HorizontalAlignment.Center,
+            ExpandIcon = true,
+            CustomMinimumSize = new Vector2(42, 42),
+        };
+
+        structureContent.AddChild(button);
+        structureContent.AddChild(new Control
+        {
+            CustomMinimumSize = new Vector2(5, 0),
+        });
+
+        var richText = richTextScene.Instantiate<CustomRichTextLabel>();
+        richText.SizeFlagsHorizontal = SizeFlags.ExpandFill;
+        richText.FitContent = true;
+
+        structureContent.AddChild(richText);
+        return (structureContent, button, richText);
+    }
+
+    protected void HandleAddingStructureSelector(HBoxContainer structureContent, bool registerPress,
+        Action callback, Button button, ref Control? firstButton)
+    {
+        buttonsContainer.AddChild(structureContent);
+
+        if (registerPress)
+        {
+            button.Connect(BaseButton.SignalName.Pressed, Callable.From(callback));
+
+            firstButton ??= button;
+        }
+    }
+
+    protected abstract class CreatedButtonBase
+    {
+        protected readonly Button NativeNode;
+        protected readonly CustomRichTextLabel CustomRichTextLabel;
+
+        protected CreatedButtonBase(Button nativeNode, CustomRichTextLabel customRichTextLabel)
+        {
+            NativeNode = nativeNode;
+            CustomRichTextLabel = customRichTextLabel;
+        }
+
+        public bool Disabled
+        {
+            get => NativeNode.Disabled;
+            protected set => NativeNode.Disabled = value;
+        }
+    }
+}

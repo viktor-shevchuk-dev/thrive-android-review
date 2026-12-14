@@ -1,0 +1,4 @@
+The Steam release of Thrive may contain LICENSE.txt file in the game
+data archive(s). This file is included as it is part of the source
+code but the updated LICENSE as seen in the game and the root of the
+game folder overrides the terms from the main license file.

@@ -1,0 +1,35 @@
+diff --git a/src/saving/SaveList.cs b/src/saving/SaveList.cs
+index fd5a5b8..ab3d6df 100644
+--- a/src/saving/SaveList.cs
++++ b/src/saving/SaveList.cs
+@@ -275,7 +275,7 @@ public partial class SaveList : ScrollContainer
+         item.Connect(SaveListItem.SignalName.OnDifferentVersionPrototypeLoaded,
+             new Callable(this, nameof(OnDifferentVersionPrototypeLoaded)));
+         item.Connect(SaveListItem.SignalName.OnProblemFreeSaveLoaded,
+-            Callable.From(() => OnProblemFreeLoaded(save)));
++            Callable.From<string>(OnProblemFreeLoaded));
+ 
+         item.SaveName = save;
+         savesList.AddChild(item);
+diff --git a/src/saving/SaveListItem.cs b/src/saving/SaveListItem.cs
+index 2229316..b75885d 100644
+--- a/src/saving/SaveListItem.cs
++++ b/src/saving/SaveListItem.cs
+@@ -349,7 +349,7 @@ public partial class SaveListItem : PanelContainer
+         {
+             if (isKnownCompatible)
+             {
+-                EmitSignal(SignalName.OnProblemFreeSaveLoaded);
++                EmitSignal(SignalName.OnProblemFreeSaveLoaded, SaveName);
+             }
+             else
+             {
+@@ -365,7 +365,7 @@ public partial class SaveListItem : PanelContainer
+             return;
+         }
+ 
+-        EmitSignal(SignalName.OnProblemFreeSaveLoaded);
++        EmitSignal(SignalName.OnProblemFreeSaveLoaded, SaveName);
+     }
+ 
+     private void LoadSaveData()

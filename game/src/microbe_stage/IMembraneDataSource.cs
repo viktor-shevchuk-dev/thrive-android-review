@@ -1,0 +1,260 @@
+﻿using System;
+using System.Buffers;
+using System.Collections.Generic;
+using Godot;
+
+/// <summary>
+///   Access to membrane properties that are needed for generating and caching generated membrane shapes
+/// </summary>
+public interface IMembraneDataSource
+{
+    public Vector2[] HexPositions { get; }
+    public int HexPositionCount { get; }
+    public MembraneType Type { get; }
+    public bool IsPreMulticellularStretch { get; }
+}
+
+public readonly struct MulticellularMembraneGenerationCellData : IEquatable<MulticellularMembraneGenerationCellData>
+{
+    public MulticellularMembraneGenerationCellData(Vector2 position, int orientation)
+    {
+        Position = position;
+        Orientation = orientation;
+    }
+
+    public Vector2 Position { get; }
+    public int Orientation { get; }
+
+    public static bool operator ==(MulticellularMembraneGenerationCellData left,
+        MulticellularMembraneGenerationCellData right)
+    {
+        return left.Equals(right);
+    }
+
+    public static bool operator !=(MulticellularMembraneGenerationCellData left,
+        MulticellularMembraneGenerationCellData right)
+    {
+        return !left.Equals(right);
+    }
+
+    public bool Equals(MulticellularMembraneGenerationCellData other)
+    {
+        return Position.Equals(other.Position) && Orientation == other.Orientation;
+    }
+
+    public override bool Equals(object? obj)
+    {
+        return obj is MulticellularMembraneGenerationCellData other && Equals(other);
+    }
+
+    public override int GetHashCode()
+    {
+        return HashCode.Combine(Position, Orientation);
+    }
+}
+
+/// <summary>
+///   Struct that holds parameters about a membrane generation request
+/// </summary>
+public struct MembraneGenerationParameters : IMembraneDataSource
+{
+    public MembraneGenerationParameters(Vector2[] hexPositions, int hexPositionCount, MembraneType type,
+        MulticellularMembraneGenerationCellData currentCellMulticellularMembraneGenerationCellData,
+        MulticellularMembraneGenerationCellData[] grownCellsData, long leaderCellKey, long cellKey,
+        bool isPreMulticellularStretch = false)
+        : this(hexPositions, hexPositionCount, type)
+    {
+        CurrentCellMulticellularMembraneGenerationCellData = currentCellMulticellularMembraneGenerationCellData;
+        GrownCellsData = grownCellsData;
+        LeaderCellKey = leaderCellKey;
+        CellKey = cellKey;
+        IsPreMulticellularStretch = isPreMulticellularStretch;
+        IsMulticellularMembraneDataValid = true;
+    }
+
+    public MembraneGenerationParameters(Vector2[] hexPositions, int hexPositionCount, MembraneType type)
+    {
+        HexPositions = hexPositions;
+        HexPositionCount = hexPositionCount;
+        Type = type;
+    }
+
+    public Vector2[] HexPositions { get; }
+
+    public MulticellularMembraneGenerationCellData CurrentCellMulticellularMembraneGenerationCellData { get; }
+
+    public MulticellularMembraneGenerationCellData[] GrownCellsData { get; } = [];
+
+    public MembraneType Type { get; }
+
+    public long CellKey { get; }
+
+    public long LeaderCellKey { get; }
+
+    public int HexPositionCount { get; }
+
+    public bool IsPreMulticellularStretch { get; set; }
+
+    public bool IsMulticellularMembraneDataValid { get; }
+}
+
+/// <summary>
+///   Helpers related to the source data needed to be fed into the membrane generation algorithm
+/// </summary>
+public static class MembraneComputationHelpers
+{
+    private static readonly HexPositionComparer HexComparer = new();
+
+    public static Vector2[] PrepareHexPositionsForMembraneCalculations(IReadOnlyList<IPositionedOrganelle> organelles,
+        out int length)
+    {
+        // First calculate needed size and then allocate the memory and fill it
+        length = 0;
+
+        var collectionCount = organelles.Count;
+
+        for (int i = 0; i < collectionCount; ++i)
+        {
+            length += organelles[i].Definition.HexCount;
+        }
+
+        var result = ArrayPool<Vector2>.Shared.Rent(length);
+        int resultWriteIndex = 0;
+
+        for (int i = 0; i < collectionCount; ++i)
+        {
+            // The membrane needs hex positions (rather than organelle positions) to handle cells with multihex
+            // organelles
+            var entry = organelles[i];
+
+            var rotatedHexes = entry.Definition.GetRotatedHexes(entry.Orientation);
+            int hexCount = rotatedHexes.Count;
+
+            // Manual loop to reduce memory allocations in this often called method
+            for (int j = 0; j < hexCount; ++j)
+            {
+                var hexCartesian = Hex.AxialToCartesian(entry.Position + rotatedHexes[j]);
+                result[resultWriteIndex++] = new Vector2(hexCartesian.X, hexCartesian.Z);
+            }
+        }
+
+        if (resultWriteIndex != length)
+            throw new Exception("Logic error in membrane hex position copy");
+
+        // Points are sorted to ensure same shape but different order of organelles results in reusable data
+        // TODO: check if this is actually a good idea or it is better to not sort and let duplicate membrane data
+        // just be generated. Also this seems to allocate memory a bit.
+        Array.Sort(result, 0, length, HexComparer);
+
+        return result;
+    }
+
+    public static MembranePointData GetOrComputeMembraneShape(IReadOnlyList<IPositionedOrganelle> organelles,
+        MembraneType membraneType)
+    {
+        var hexes = PrepareHexPositionsForMembraneCalculations(organelles, out var length);
+
+        var cache = ProceduralDataCache.Instance;
+
+        var hash = new MembraneGenerationParameters(hexes, length, membraneType).ComputeMembraneDataHash();
+
+        var result = cache.ReadMembraneData(hash);
+
+        if (result != null)
+        {
+            // Return the no longer necessary hex positions to the cache (when we need to generate new data, the hexes
+            // will get owned by the cache entry)
+            ArrayPool<Vector2>.Shared.Return(hexes);
+
+            return result;
+        }
+
+        // Need to compute the data now, it doesn't exist in the cache
+        var generator = MembraneShapeGenerator.GetThreadSpecificGenerator();
+
+        result = generator.GenerateMicrobeShape(hexes, length, membraneType);
+
+        cache.WriteMembraneData(ref result);
+        return result;
+    }
+
+    public static long ComputeMembraneDataHash(this IMembraneDataSource dataSource)
+    {
+        const long prime1 = 1099511628211L;
+        const long prime2 = 1409;
+        const long prime3 = 7793;
+
+        var nameHash = dataSource.Type.InternalName.GetHashCode();
+
+        unchecked
+        {
+            long hash = prime2 + nameHash + ((long)nameHash << 28);
+
+            hash ^= (dataSource.HexPositionCount + 1) * prime3;
+
+            for (int i = 0; i < dataSource.HexPositionCount; ++i)
+            {
+                var position = dataSource.HexPositions[i];
+                hash = (hash * prime1) ^ BitConverter.SingleToInt32Bits(position.X);
+                hash = (hash * prime1) ^ BitConverter.SingleToInt32Bits(position.Y);
+            }
+
+            if (dataSource.IsPreMulticellularStretch)
+            {
+                hash = (hash * prime1) ^ 1;
+            }
+
+            return hash;
+        }
+    }
+
+    public static bool MembraneDataFieldsEqual(this IMembraneDataSource dataSource, IMembraneDataSource other)
+    {
+        return dataSource.MembraneDataFieldsEqual(other.HexPositions, other.HexPositionCount, other.Type);
+    }
+
+    public static bool MembraneDataFieldsEqual(this IMembraneDataSource dataSource, Vector2[] otherPoints,
+        int otherPointCount, MembraneType otherType)
+    {
+        if (!dataSource.Type.Equals(otherType))
+        {
+            GD.PrintErr($"Membrane cache Type mismatch: {dataSource.Type} != {otherType}");
+            return false;
+        }
+
+        if (dataSource.HexPositionCount != otherPointCount)
+        {
+            GD.PrintErr("Membrane cache HexPositionCount mismatch: " +
+                $"{dataSource.HexPositionCount} != {otherPointCount}");
+            return false;
+        }
+
+        var count = dataSource.HexPositionCount;
+
+        var sourcePoints = dataSource.HexPositions;
+
+        for (int i = 0; i < count; ++i)
+        {
+            if (sourcePoints[i] != otherPoints[i])
+            {
+                GD.PrintErr($"Membrane cache HexPositions[{i}] mismatch: " +
+                    $"{sourcePoints[i]} != {otherPoints[i]}");
+                return false;
+            }
+        }
+
+        return true;
+    }
+
+    private class HexPositionComparer : IComparer<Vector2>
+    {
+        public int Compare(Vector2 first, Vector2 second)
+        {
+            var xComparison = first.X.CompareTo(second.X);
+            if (xComparison != 0)
+                return xComparison;
+
+            return first.Y.CompareTo(second.Y);
+        }
+    }
+}

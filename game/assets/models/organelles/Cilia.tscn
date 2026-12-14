@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://yxuatqlicwtn"]
+
+[ext_resource type="PackedScene" uid="uid://d2keheblwnnfe" path="res://assets/models/organelles/Cilia.glb" id="1_3y8uh"]
+[ext_resource type="Shader" uid="uid://bpdtg8smolq32" path="res://shaders/OrganelleTransparent.gdshader" id="2_dkpan"]
+[ext_resource type="Texture2D" uid="uid://baxuoyeo83r2u" path="res://assets/textures/dissolve_noise.tres" id="3_uptes"]
+[ext_resource type="Texture2D" uid="uid://1cvtjasc84ub" path="res://assets/textures/FilamentousOrganelle.png" id="4_52435"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_u7slg"]
+resource_local_to_scene = true
+render_priority = 0
+shader = ExtResource("2_dkpan")
+shader_parameter/texture = ExtResource("4_52435")
+shader_parameter/dissolveTexture = ExtResource("3_uptes")
+shader_parameter/dissolveValue = 0.0
+shader_parameter/dissolveScale = 1.0
+shader_parameter/fresnelValue = 1.0
+shader_parameter/fresnelActive = false
+shader_parameter/outlineWidth = 0.0
+shader_parameter/growColor = Color(0.5, 0.5, 0.5, 1)
+shader_parameter/tint = Color(1, 1, 1, 1)
+shader_parameter/jiggleAmount = 0.0
+
+[node name="Cilia" unique_id=2127076671 instance=ExtResource("1_3y8uh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.128127)
+
+[node name="Skeleton3D" parent="Armature" parent_id_path=PackedInt32Array(484513148) index="0" unique_id=288432206]
+bones/0/rotation = Quaternion(0.00725351, -0.723076, -0.00759352, 0.690688)
+bones/1/rotation = Quaternion(-0.00406095, -0.0784843, -0.146779, 0.986042)
+bones/2/rotation = Quaternion(-0.0267779, -0.113322, -0.0598286, 0.991394)
+bones/3/rotation = Quaternion(0.0200702, 0.208145, 0.098232, 0.972946)
+bones/3/scale = Vector3(1, 1, 1)
+bones/4/rotation = Quaternion(-0.0251332, 0.300555, 0.0605301, 0.95151)
+bones/5/rotation = Quaternion(-0.0769956, -0.163386, 0.0971606, 0.978742)
+bones/6/rotation = Quaternion(-0.0346544, -0.138487, 0.212578, 0.96666)
+bones/6/scale = Vector3(1, 1, 1)
+bones/7/rotation = Quaternion(-0.0291426, -0.134586, 0.143836, 0.979974)
+bones/7/scale = Vector3(1, 1, 1)
+bones/8/rotation = Quaternion(0.0469107, 0.0911712, 0.250107, 0.962774)
+bones/8/scale = Vector3(1, 1, 1)
+bones/9/rotation = Quaternion(-0.0234258, 0.663388, -0.0280769, 0.747382)
+bones/9/scale = Vector3(1, 1, 1)
+bones/10/rotation = Quaternion(0.087049, 0.268526, -0.140924, 0.948924)
+bones/11/rotation = Quaternion(0.0638744, -0.107675, -0.227062, 0.9658)
+bones/11/scale = Vector3(1, 1, 1)
+bones/12/rotation = Quaternion(0.0419051, -0.165545, -0.164275, 0.971521)
+bones/13/rotation = Quaternion(0.00155651, 0.162287, -0.133275, 0.977701)
+bones/14/rotation = Quaternion(-0.00339819, 0.130045, -0.0368417, 0.990818)
+bones/14/scale = Vector3(1, 1, 1)
+bones/15/rotation = Quaternion(-0.0144584, 0.194441, 0.0159522, 0.980678)
+bones/16/rotation = Quaternion(-0.019944, -0.0555706, 0.0309134, 0.997777)
+bones/17/rotation = Quaternion(-0.0848186, 0.703251, -0.0844622, 0.700793)
+bones/17/scale = Vector3(1, 1, 1)
+bones/18/rotation = Quaternion(0.0126939, 0.128431, 0.0230852, 0.991368)
+bones/18/scale = Vector3(1, 1, 1)
+bones/19/rotation = Quaternion(-0.0174936, -0.10195, 0.064275, 0.992557)
+bones/20/rotation = Quaternion(0.0187206, -0.153898, 0.166147, 0.973838)
+bones/20/scale = Vector3(1, 1, 1)
+bones/21/rotation = Quaternion(0.0234958, -0.02778, 0.0446901, 0.998338)
+bones/22/rotation = Quaternion(-0.00509515, 0.223582, 0.0359652, 0.974008)
+bones/23/rotation = Quaternion(0.00162125, 0.115492, 0.00921006, 0.993264)
+bones/24/rotation = Quaternion(-0.00903337, -0.101841, 0.00500631, 0.994747)
+
+[node name="CiliaMesh" parent="Armature/Skeleton3D" index="0" unique_id=1992635252]
+material_override = SubResource("ShaderMaterial_u7slg")
+
+[node name="AnimationPlayer" parent="." index="1" unique_id=1086509473]
+autoplay = &"wiggle"
+speed_scale = 0.2

@@ -1,0 +1,833 @@
+[gd_scene format=3 uid="uid://cahegn58i768h"]
+
+[ext_resource type="Script" uid="uid://cpv8736sj42ui" path="res://src/tutorial/microbe_editor/MicrobeEditorTutorialGUI.cs" id="1"]
+[ext_resource type="Theme" uid="uid://b4cx0o110g4b6" path="res://src/gui_common/thrive_theme.tres" id="2"]
+[ext_resource type="PackedScene" uid="uid://c46wnild4hluc" path="res://src/gui_common/ControlHighlight.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://bhpjtbtaeunat" path="res://src/gui_common/CustomRichTextLabel.tscn" id="5"]
+[ext_resource type="Script" uid="uid://c22vgu2gpm74j" path="res://src/gui_common/dialogs/TutorialDialog.cs" id="7"]
+[ext_resource type="PackedScene" uid="uid://cy5puaxnv8e2a" path="res://src/gui_common/dialogs/TutorialDialog.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://du8sc8kjirguk" path="res://src/gui_common/dialogs/CustomWindow.tscn" id="9"]
+[ext_resource type="FontVariation" uid="uid://cqork3l186w1c" path="res://assets/fonts/variants/Jura-Bold.tres" id="9_jkhed"]
+[ext_resource type="PackedScene" uid="uid://tna206f2gtkv" path="res://src/gui_common/AddWindowReorderingSupportToSiblings.tscn" id="10"]
+
+[node name="MicrobeEditorTutorialGUI" type="Control" unique_id=1798015826 node_paths=PackedStringArray("editorEntryReport", "patchMap", "cellEditorIntroduction", "cellEditorUndo", "cellEditorRedo", "cellEditorClosingWords", "autoEvoPrediction", "staySmallTutorial", "negativeAtpBalanceTutorial", "chemoreceptorPlacementTutorial", "madeNoChangesTutorial", "flagellumPlacementTutorial", "modifyOrganelleTutorial", "atpBalanceIntroduction", "nucleusTutorial", "specializationTutorial", "bindingAgentsTutorial", "tolerancesTabTutorial", "openTolerancesTabTutorial", "earlyGameGoalTutorial", "compoundBalanceTutorial", "migrationTutorial", "foodChainTutorial", "digestionStatTutorial", "CellEditorUndoHighlight", "CellEditorRedoHighlight", "AutoEvoPredictionHighlight", "AtpBalanceBarHighlight", "CompoundBalanceHighlight")]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("2")
+script = ExtResource("1")
+editorEntryReport = NodePath("EditorEntryReport")
+patchMap = NodePath("PatchMapTutorial")
+cellEditorIntroduction = NodePath("CellEditorIntro")
+cellEditorUndo = NodePath("UndoTutorial")
+cellEditorRedo = NodePath("RedoTutorial")
+cellEditorClosingWords = NodePath("CellEditorClosingWords")
+autoEvoPrediction = NodePath("AutoEvoPrediction")
+staySmallTutorial = NodePath("StaySmall")
+negativeAtpBalanceTutorial = NodePath("NegativeAtpBalanceTutorial")
+chemoreceptorPlacementTutorial = NodePath("ChemoreceptorPlacementTutorial")
+madeNoChangesTutorial = NodePath("MadeNoChangesTutorial")
+flagellumPlacementTutorial = NodePath("FlagellumPlacementTutorial")
+modifyOrganelleTutorial = NodePath("ModifyOrganelleTutorial")
+atpBalanceIntroduction = NodePath("AtpBalanceIntroduction")
+nucleusTutorial = NodePath("NucleusTutorial")
+specializationTutorial = NodePath("SpecializationTutorial")
+bindingAgentsTutorial = NodePath("BindingAgentsTutorial")
+tolerancesTabTutorial = NodePath("TolerancesTabTutorial")
+openTolerancesTabTutorial = NodePath("OpenTolerancesTabTutorial")
+earlyGameGoalTutorial = NodePath("EarlyGoalTutorial")
+compoundBalanceTutorial = NodePath("CompoundBalanceTutorial")
+migrationTutorial = NodePath("MigrationTutorial")
+foodChainTutorial = NodePath("FoodChainTutorial")
+digestionStatTutorial = NodePath("DigestionStat")
+CellEditorUndoHighlight = NodePath("UndoButtonHighlight")
+CellEditorRedoHighlight = NodePath("RedoButtonHighlight")
+AutoEvoPredictionHighlight = NodePath("AutoEvoPredictionHighlight")
+AtpBalanceBarHighlight = NodePath("AtpBalanceBarHighlight")
+CompoundBalanceHighlight = NodePath("CompoundBalanceHighlight")
+
+[node name="AddWindowReorderingSupportToSiblings" parent="." unique_id=1225748536 instance=ExtResource("10")]
+layout_mode = 0
+
+[node name="EditorEntryReport" parent="." unique_id=1875822943 instance=ExtResource("8")]
+custom_minimum_size = Vector2(390, 280)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -563.0
+offset_top = -184.0
+offset_right = -173.0
+offset_bottom = 188.0
+grow_horizontal = 0
+grow_vertical = 2
+Description = "EDITOR_TUTORIAL_EDITOR_TEXT"
+ShowDelay = 0.7
+PreventsMouseCaptureWhileOpen = true
+
+[node name="PatchMapTutorial" parent="." unique_id=1666293128 instance=ExtResource("8")]
+custom_minimum_size = Vector2(360, 360)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -362.0
+offset_top = -187.0
+offset_right = -2.0
+offset_bottom = 193.0
+grow_horizontal = 0
+grow_vertical = 2
+Description = "TUTORIAL_MICROBE_EDITOR_PATCH_TEXT"
+PreventsMouseCaptureWhileOpen = true
+
+[node name="MigrationTutorial" parent="." unique_id=121674772 instance=ExtResource("8")]
+custom_minimum_size = Vector2(360, 455)
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 5.0
+offset_top = -223.0
+offset_right = 365.0
+offset_bottom = 226.0
+grow_vertical = 2
+Description = "TUTORIAL_MICROBE_EDITOR_MIGRATION"
+PreventsMouseCaptureWhileOpen = true
+
+[node name="CellEditorIntro" parent="." unique_id=787149182 instance=ExtResource("8")]
+custom_minimum_size = Vector2(360, 415)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -403.0
+offset_top = -204.0
+offset_right = -43.0
+offset_bottom = 206.0
+grow_horizontal = 0
+grow_vertical = 2
+Description = "TUTORIAL_MICROBE_EDITOR_CELL_TEXT"
+ShowDelay = 0.7
+PreventsMouseCaptureWhileOpen = true
+
+[node name="UndoTutorial" parent="." unique_id=720267595 instance=ExtResource("8")]
+custom_minimum_size = Vector2(360, 340)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -403.0
+offset_top = -134.0
+offset_right = -43.0
+offset_bottom = 206.0
+grow_horizontal = 0
+grow_vertical = 2
+Description = "TUTORIAL_MICROBE_EDITOR_REMOVE_ORGANELLE_TEXT"
+ShowDelay = 0.3
+ShowCloseButton = false
+PreventsMouseCaptureWhileOpen = true
+
+[node name="UndoButtonHighlight" parent="." unique_id=1342164935 instance=ExtResource("3")]
+visible = false
+layout_mode = 0
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="RedoTutorial" parent="." unique_id=1811237981 instance=ExtResource("8")]
+custom_minimum_size = Vector2(370, 20)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -183.0
+offset_top = 120.0
+offset_right = 187.0
+offset_bottom = 585.0
+grow_horizontal = 2
+Description = "TUTORIAL_MICROBE_EDITOR_SELECT_ORGANELLE_TEXT"
+ShowDelay = 0.3
+ShowCloseButton = false
+PreventsMouseCaptureWhileOpen = true
+
+[node name="RedoButtonHighlight" parent="." unique_id=757447462 instance=ExtResource("3")]
+visible = false
+layout_mode = 0
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="CellEditorClosingWords" parent="." unique_id=1731552674 node_paths=PackedStringArray("label") instance=ExtResource("9")]
+custom_minimum_size = Vector2(360, 390)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -179.0
+offset_top = -244.0
+offset_right = 181.0
+offset_bottom = 240.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("7")
+label = NodePath("ScrollContainer/VBoxContainer/CustomRichTextLabel")
+Description = "TUTORIAL_MICROBE_EDITOR_ENDING_TEXT"
+DescriptionForController = ""
+ShowDelay = 0.7
+WindowTitle = "TUTORIAL"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CellEditorClosingWords" unique_id=565718934]
+custom_minimum_size = Vector2(230, 230)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CellEditorClosingWords/ScrollContainer" unique_id=502189882]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="CustomRichTextLabel" parent="CellEditorClosingWords/ScrollContainer/VBoxContainer" unique_id=732261268 instance=ExtResource("5")]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 15
+fit_content = true
+
+[node name="Control" type="Control" parent="CellEditorClosingWords/ScrollContainer/VBoxContainer" unique_id=374778965]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Button" type="Button" parent="CellEditorClosingWords/ScrollContainer/VBoxContainer" unique_id=1600133782]
+custom_minimum_size = Vector2(110, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("9_jkhed")
+theme_override_font_sizes/font_size = 18
+text = "CLOSE"
+
+[node name="AutoEvoPredictionHighlight" parent="." unique_id=2098033453 instance=ExtResource("3")]
+visible = false
+layout_mode = 0
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="AutoEvoPrediction" parent="." unique_id=2019144650 instance=ExtResource("8")]
+custom_minimum_size = Vector2(450, 430)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -210.0
+offset_top = -220.0
+offset_right = 240.0
+offset_bottom = 210.0
+grow_horizontal = 2
+grow_vertical = 2
+Description = "TUTORIAL_MICROBE_EDITOR_AUTO-EVO_PREDICTION"
+ShowDelay = 0.7
+ShowCloseButton = false
+PreventsMouseCaptureWhileOpen = true
+
+[node name="ModifyOrganelleTutorial" parent="." unique_id=808506820 instance=ExtResource("8")]
+custom_minimum_size = Vector2(360, 330)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 263.143
+offset_top = -143.877
+offset_right = 623.143
+offset_bottom = 136.123
+grow_horizontal = 2
+grow_vertical = 2
+Description = "TUTORIAL_MICROBE_EDITOR_MODIFY_ORGANELLE"
+ShowDelay = 0.7
+ShowCloseButton = false
+PreventsMouseCaptureWhileOpen = true
+
+[node name="FlagellumPlacementTutorial" parent="." unique_id=1487138007 node_paths=PackedStringArray("label") instance=ExtResource("9")]
+custom_minimum_size = Vector2(390, 395)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 205.0
+offset_top = -160.0
+offset_right = 595.0
+offset_bottom = 235.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("7")
+label = NodePath("ScrollContainer/VBoxContainer/CustomRichTextLabel")
+Description = "TUTORIAL_MICROBE_EDITOR_FLAGELLUM"
+DescriptionForController = ""
+ShowDelay = 0.7
+WindowTitle = "TUTORIAL"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="FlagellumPlacementTutorial" unique_id=223607149]
+custom_minimum_size = Vector2(230, 230)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="FlagellumPlacementTutorial/ScrollContainer" unique_id=912021699]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="CustomRichTextLabel" parent="FlagellumPlacementTutorial/ScrollContainer/VBoxContainer" unique_id=1293811907 instance=ExtResource("5")]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 15
+fit_content = true
+
+[node name="Control" type="Control" parent="FlagellumPlacementTutorial/ScrollContainer/VBoxContainer" unique_id=2078585298]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Button" type="Button" parent="FlagellumPlacementTutorial/ScrollContainer/VBoxContainer" unique_id=704221885]
+custom_minimum_size = Vector2(110, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("9_jkhed")
+theme_override_font_sizes/font_size = 18
+text = "CLOSE"
+
+[node name="ChemoreceptorPlacementTutorial" parent="." unique_id=1652066602 instance=ExtResource("8")]
+custom_minimum_size = Vector2(360, 300)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 216.0
+offset_top = -150.612
+offset_right = 576.0
+offset_bottom = 149.388
+grow_horizontal = 2
+grow_vertical = 2
+Description = "TUTORIAL_MICROBE_EDITOR_CHEMORECEPTOR"
+ShowDelay = 0.7
+PreventsMouseCaptureWhileOpen = true
+
+[node name="StaySmall" parent="." unique_id=223594010 node_paths=PackedStringArray("label") instance=ExtResource("9")]
+custom_minimum_size = Vector2(375, 420)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -227.0
+offset_top = -299.0
+offset_right = 290.0
+offset_bottom = 298.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("7")
+label = NodePath("ScrollContainer/VBoxContainer/CustomRichTextLabel")
+Description = "TUTORIAL_MICROBE_EDITOR_STAY_SMALL"
+DescriptionForController = ""
+ShowDelay = 0.7
+WindowTitle = "TUTORIAL"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="StaySmall" unique_id=687844588]
+custom_minimum_size = Vector2(230, 230)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="StaySmall/ScrollContainer" unique_id=1581096382]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="CustomRichTextLabel" parent="StaySmall/ScrollContainer/VBoxContainer" unique_id=640768268 instance=ExtResource("5")]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 15
+fit_content = true
+
+[node name="Control" type="Control" parent="StaySmall/ScrollContainer/VBoxContainer" unique_id=805553102]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Button" type="Button" parent="StaySmall/ScrollContainer/VBoxContainer" unique_id=1427955025]
+custom_minimum_size = Vector2(110, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("9_jkhed")
+theme_override_font_sizes/font_size = 18
+text = "GOT_IT"
+
+[node name="MadeNoChangesTutorial" parent="." unique_id=2042269402 node_paths=PackedStringArray("label") instance=ExtResource("9")]
+custom_minimum_size = Vector2(375, 270)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -185.0
+offset_top = -99.1827
+offset_right = 190.0
+offset_bottom = 130.817
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("7")
+label = NodePath("ScrollContainer/VBoxContainer/CustomRichTextLabel")
+Description = "TUTORIAL_MICROBE_EDITOR_NO_CHANGES_MADE"
+DescriptionForController = ""
+ShowDelay = 0.1
+WindowTitle = "TUTORIAL"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MadeNoChangesTutorial" unique_id=793635515]
+custom_minimum_size = Vector2(375, 230)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -155.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MadeNoChangesTutorial/ScrollContainer" unique_id=2108748691]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="CustomRichTextLabel" parent="MadeNoChangesTutorial/ScrollContainer/VBoxContainer" unique_id=2129455321 instance=ExtResource("5")]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 15
+fit_content = true
+
+[node name="Control" type="Control" parent="MadeNoChangesTutorial/ScrollContainer/VBoxContainer" unique_id=707593078]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Button" type="Button" parent="MadeNoChangesTutorial/ScrollContainer/VBoxContainer" unique_id=1787786723]
+custom_minimum_size = Vector2(110, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("9_jkhed")
+theme_override_font_sizes/font_size = 18
+text = "CLOSE"
+
+[node name="NegativeAtpBalanceTutorial" type="Control" parent="." unique_id=1970728207 node_paths=PackedStringArray("label")]
+visible = false
+custom_minimum_size = Vector2(260, 420)
+anchors_preset = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -170.0
+offset_top = 91.0
+offset_right = 170.0
+offset_bottom = 460.0
+theme = ExtResource("2")
+script = ExtResource("7")
+label = NodePath("ScrollContainer/VBoxContainer/CustomRichTextLabel")
+Description = "TUTORIAL_MICROBE_EDITOR_NEGATIVE_ATP_BALANCE"
+WindowTitle = "TUTORIAL"
+PreventsMouseCaptureWhileOpen = false
+
+[node name="ScrollContainer" type="ScrollContainer" parent="NegativeAtpBalanceTutorial" unique_id=239592453]
+custom_minimum_size = Vector2(230, 230)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="NegativeAtpBalanceTutorial/ScrollContainer" unique_id=1798002937]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="CustomRichTextLabel" parent="NegativeAtpBalanceTutorial/ScrollContainer/VBoxContainer" unique_id=1098526966 instance=ExtResource("5")]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 15
+fit_content = true
+
+[node name="Control" type="Control" parent="NegativeAtpBalanceTutorial/ScrollContainer/VBoxContainer" unique_id=415147509]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Button" type="Button" parent="NegativeAtpBalanceTutorial/ScrollContainer/VBoxContainer" unique_id=1042638817]
+custom_minimum_size = Vector2(110, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("9_jkhed")
+theme_override_font_sizes/font_size = 18
+text = "CLOSE"
+
+[node name="AtpBalanceBarHighlight" parent="." unique_id=1429962318 instance=ExtResource("3")]
+visible = false
+layout_mode = 0
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="AtpBalanceIntroduction" type="Control" parent="." unique_id=169917676 node_paths=PackedStringArray("label")]
+visible = false
+custom_minimum_size = Vector2(260, 442)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -198.0
+offset_top = 117.0
+offset_right = 202.0
+offset_bottom = 554.0
+grow_horizontal = 2
+theme = ExtResource("2")
+script = ExtResource("7")
+label = NodePath("ScrollContainer/VBoxContainer/CustomRichTextLabel")
+Description = "TUTORIAL_MICROBE_EDITOR_ATP_BALANCE_INTRO"
+WindowTitle = "TUTORIAL"
+PreventsMouseCaptureWhileOpen = false
+
+[node name="ScrollContainer" type="ScrollContainer" parent="AtpBalanceIntroduction" unique_id=1862512713]
+custom_minimum_size = Vector2(230, 230)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="AtpBalanceIntroduction/ScrollContainer" unique_id=1200468599]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="CustomRichTextLabel" parent="AtpBalanceIntroduction/ScrollContainer/VBoxContainer" unique_id=1529251519 instance=ExtResource("5")]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 15
+fit_content = true
+
+[node name="Control" type="Control" parent="AtpBalanceIntroduction/ScrollContainer/VBoxContainer" unique_id=1846970385]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Button" type="Button" parent="AtpBalanceIntroduction/ScrollContainer/VBoxContainer" unique_id=1557193291]
+custom_minimum_size = Vector2(110, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("9_jkhed")
+theme_override_font_sizes/font_size = 18
+text = "GOT_IT"
+
+[node name="TolerancesTabTutorial" parent="." unique_id=1322732219 instance=ExtResource("8")]
+custom_minimum_size = Vector2(360, 360)
+layout_mode = 0
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -495.0
+offset_top = -281.0
+offset_right = -8.0
+offset_bottom = 299.0
+grow_horizontal = 0
+grow_vertical = 2
+Description = "TUTORIAL_MICROBE_EDITOR_TOLERANCES_TAB"
+ShowDelay = 0.4
+PreventsMouseCaptureWhileOpen = true
+
+[node name="OpenTolerancesTabTutorial" parent="." unique_id=1772897689 instance=ExtResource("8")]
+custom_minimum_size = Vector2(360, 300)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -147.0
+offset_right = -40.0
+offset_bottom = 153.0
+grow_horizontal = 0
+grow_vertical = 2
+Description = "TUTORIAL_MICROBE_EDITOR_OPEN_TOLERANCES"
+ShowDelay = 0.3
+PreventsMouseCaptureWhileOpen = true
+
+[node name="EarlyGoalTutorial" parent="." unique_id=156584559 instance=ExtResource("8")]
+custom_minimum_size = Vector2(390, 360)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -563.0
+offset_top = -194.0
+offset_right = -160.0
+offset_bottom = 173.0
+grow_horizontal = 0
+grow_vertical = 2
+Description = "EDITOR_TUTORIAL_EARLY_GOAL"
+ShowDelay = 0.7
+PreventsMouseCaptureWhileOpen = true
+
+[node name="NucleusTutorial" parent="." unique_id=102270640 instance=ExtResource("8")]
+custom_minimum_size = Vector2(360, 300)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -179.0
+offset_right = -10.0
+offset_bottom = 181.0
+grow_horizontal = 0
+grow_vertical = 2
+Description = "EDITOR_TUTORIAL_MICROBE_EDITOR_NUCLEUS"
+ShowDelay = 0.7
+PreventsMouseCaptureWhileOpen = true
+
+[node name="SpecializationTutorial" parent="." unique_id=1429245187 instance=ExtResource("8")]
+custom_minimum_size = Vector2(360, 300)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -425.0
+offset_top = -123.0
+offset_right = -11.0
+offset_bottom = 216.0
+grow_horizontal = 0
+grow_vertical = 2
+Description = "EDITOR_TUTORIAL_MICROBE_EDITOR_SPECIALIZATION"
+ShowDelay = 0.7
+PreventsMouseCaptureWhileOpen = true
+
+[node name="BindingAgentsTutorial" type="Control" parent="." unique_id=926938060 node_paths=PackedStringArray("label")]
+visible = false
+custom_minimum_size = Vector2(360, 300)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -179.0
+offset_right = -10.0
+offset_bottom = 201.0
+grow_horizontal = 0
+grow_vertical = 2
+mouse_force_pass_scroll_events = false
+theme = ExtResource("2")
+script = ExtResource("7")
+label = NodePath("ScrollContainer/VBoxContainer/CustomRichTextLabel")
+Description = "EDITOR_TUTORIAL_MICROBE_EDITOR_BINDING_AGENTS"
+ShowDelay = 0.7
+WindowTitle = "TUTORIAL"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="BindingAgentsTutorial" unique_id=987527412]
+custom_minimum_size = Vector2(230, 230)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="BindingAgentsTutorial/ScrollContainer" unique_id=1430596589]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="CustomRichTextLabel" parent="BindingAgentsTutorial/ScrollContainer/VBoxContainer" unique_id=838793494 instance=ExtResource("5")]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 16
+fit_content = true
+
+[node name="Control" type="Control" parent="BindingAgentsTutorial/ScrollContainer/VBoxContainer" unique_id=359996242]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Button" type="Button" parent="BindingAgentsTutorial/ScrollContainer/VBoxContainer" unique_id=219798]
+custom_minimum_size = Vector2(110, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("9_jkhed")
+theme_override_font_sizes/font_size = 18
+text = "GOT_IT"
+
+[node name="CompoundBalanceTutorial" type="Control" parent="." unique_id=2067441045 node_paths=PackedStringArray("label")]
+visible = false
+custom_minimum_size = Vector2(260, 510)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -200.0
+offset_top = 91.0
+offset_right = 200.0
+offset_bottom = 586.0
+grow_horizontal = 2
+theme = ExtResource("2")
+script = ExtResource("7")
+label = NodePath("ScrollContainer/VBoxContainer/CustomRichTextLabel")
+Description = "TUTORIAL_MICROBE_EDITOR_COMPOUND_BALANCES"
+WindowTitle = "TUTORIAL"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="CompoundBalanceTutorial" unique_id=1089871743]
+custom_minimum_size = Vector2(230, 230)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CompoundBalanceTutorial/ScrollContainer" unique_id=1027639757]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="CustomRichTextLabel" parent="CompoundBalanceTutorial/ScrollContainer/VBoxContainer" unique_id=847527469 instance=ExtResource("5")]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 15
+fit_content = true
+
+[node name="Control" type="Control" parent="CompoundBalanceTutorial/ScrollContainer/VBoxContainer" unique_id=1001746810]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Button" type="Button" parent="CompoundBalanceTutorial/ScrollContainer/VBoxContainer" unique_id=1781810434]
+custom_minimum_size = Vector2(110, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("9_jkhed")
+theme_override_font_sizes/font_size = 18
+text = "GOT_IT"
+
+[node name="CompoundBalanceHighlight" parent="." unique_id=1027376527 instance=ExtResource("3")]
+visible = false
+layout_mode = 0
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="FoodChainTutorial" parent="." unique_id=1669301029 instance=ExtResource("8")]
+custom_minimum_size = Vector2(360, 360)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -365.0
+offset_top = -179.0
+offset_right = -5.0
+offset_bottom = 181.0
+grow_horizontal = 0
+grow_vertical = 2
+Description = "TUTORIAL_MICROBE_EDITOR_FOOD_CHAIN"
+PreventsMouseCaptureWhileOpen = true
+
+[node name="DigestionStat" parent="." unique_id=1166983769 node_paths=PackedStringArray("label") instance=ExtResource("9")]
+custom_minimum_size = Vector2(380, 420)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -181.0
+offset_top = -177.0
+offset_right = 179.0
+offset_bottom = 183.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("7")
+label = NodePath("ScrollContainer/VBoxContainer/CustomRichTextLabel")
+Description = "TUTORIAL_MICROBE_EDITOR_DIGESTION_STAT"
+DescriptionForController = ""
+ShowDelay = 0.7
+WindowTitle = "TUTORIAL"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="DigestionStat" unique_id=1906673262]
+custom_minimum_size = Vector2(230, 230)
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="DigestionStat/ScrollContainer" unique_id=964717942]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="CustomRichTextLabel" parent="DigestionStat/ScrollContainer/VBoxContainer" unique_id=300083906 instance=ExtResource("5")]
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 15
+fit_content = true
+
+[node name="Control" type="Control" parent="DigestionStat/ScrollContainer/VBoxContainer" unique_id=1501656897]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Button" type="Button" parent="DigestionStat/ScrollContainer/VBoxContainer" unique_id=1513293271]
+custom_minimum_size = Vector2(110, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("9_jkhed")
+theme_override_font_sizes/font_size = 18
+text = "GOT_IT"
+
+[connection signal="hidden" from="EditorEntryReport" to="." method="OnSpecificCloseClicked" binds= ["MicrobeEditorReport"]]
+[connection signal="hidden" from="PatchMapTutorial" to="." method="OnSpecificCloseClicked" binds= ["PatchMap"]]
+[connection signal="hidden" from="MigrationTutorial" to="." method="OnSpecificCloseClicked" binds= ["MigrationTutorial"]]
+[connection signal="hidden" from="CellEditorIntro" to="." method="OnSpecificCloseClicked" binds= ["CellEditorIntroduction"]]
+[connection signal="hidden" from="UndoTutorial" to="." method="OnSpecificCloseClicked" binds= ["CellEditorUndo"]]
+[connection signal="hidden" from="RedoTutorial" to="." method="OnSpecificCloseClicked" binds= ["CellEditorRedo"]]
+[connection signal="hidden" from="CellEditorClosingWords" to="." method="OnSpecificCloseClicked" binds= ["CellEditorClosingWords"]]
+[connection signal="pressed" from="CellEditorClosingWords/ScrollContainer/VBoxContainer/Button" to="." method="OnSpecificCloseClicked" binds= ["CellEditorClosingWords"]]
+[connection signal="hidden" from="AutoEvoPrediction" to="." method="OnSpecificCloseClicked" binds= ["AutoEvoPrediction"]]
+[connection signal="hidden" from="ModifyOrganelleTutorial" to="." method="OnSpecificCloseClicked" binds= ["ModifyOrganelleTutorial"]]
+[connection signal="hidden" from="FlagellumPlacementTutorial" to="." method="OnSpecificCloseClicked" binds= ["FlagellumPlacementTutorial"]]
+[connection signal="pressed" from="FlagellumPlacementTutorial/ScrollContainer/VBoxContainer/Button" to="." method="OnSpecificCloseClicked" binds= ["FlagellumPlacementTutorial"]]
+[connection signal="hidden" from="ChemoreceptorPlacementTutorial" to="." method="OnSpecificCloseClicked" binds= ["ChemoreceptorPlacementTutorial"]]
+[connection signal="hidden" from="StaySmall" to="." method="OnSpecificCloseClicked" binds= ["StaySmallTutorial"]]
+[connection signal="pressed" from="StaySmall/ScrollContainer/VBoxContainer/Button" to="." method="OnSpecificCloseClicked" binds= ["StaySmallTutorial"]]
+[connection signal="hidden" from="MadeNoChangesTutorial" to="." method="OnSpecificCloseClicked" binds= ["MadeNoChangesTutorial"]]
+[connection signal="pressed" from="MadeNoChangesTutorial/ScrollContainer/VBoxContainer/Button" to="." method="OnSpecificCloseClicked" binds= ["MadeNoChangesTutorial"]]
+[connection signal="hidden" from="NegativeAtpBalanceTutorial" to="." method="OnSpecificCloseClicked" binds= ["NegativeAtpBalanceTutorial"]]
+[connection signal="pressed" from="NegativeAtpBalanceTutorial/ScrollContainer/VBoxContainer/Button" to="." method="OnSpecificCloseClicked" binds= ["NegativeAtpBalanceTutorial"]]
+[connection signal="hidden" from="AtpBalanceIntroduction" to="." method="OnSpecificCloseClicked" binds= ["AtpBalanceIntroduction"]]
+[connection signal="pressed" from="AtpBalanceIntroduction/ScrollContainer/VBoxContainer/Button" to="." method="OnSpecificCloseClicked" binds= ["AtpBalanceIntroduction"]]
+[connection signal="hidden" from="TolerancesTabTutorial" to="." method="OnSpecificCloseClicked" binds= ["TolerancesTabTutorial"]]
+[connection signal="hidden" from="OpenTolerancesTabTutorial" to="." method="OnSpecificCloseClicked" binds= ["OpenTolerancesTabTutorial"]]
+[connection signal="hidden" from="EarlyGoalTutorial" to="." method="OnSpecificCloseClicked" binds= ["EarlyGameGoalTutorial"]]
+[connection signal="hidden" from="NucleusTutorial" to="." method="OnSpecificCloseClicked" binds= ["NucleusTutorial"]]
+[connection signal="hidden" from="SpecializationTutorial" to="." method="OnSpecificCloseClicked" binds= ["MicrobeSpecializationTutorial"]]
+[connection signal="hidden" from="BindingAgentsTutorial" to="." method="OnSpecificCloseClicked" binds= ["BindingAgentsTutorial"]]
+[connection signal="pressed" from="BindingAgentsTutorial/ScrollContainer/VBoxContainer/Button" to="." method="OnSpecificCloseClicked" binds= ["BindingAgentsTutorial"]]
+[connection signal="hidden" from="CompoundBalanceTutorial" to="." method="OnSpecificCloseClicked" binds= ["CompoundBalancesTutorial"]]
+[connection signal="pressed" from="CompoundBalanceTutorial/ScrollContainer/VBoxContainer/Button" to="." method="OnSpecificCloseClicked" binds= ["CompoundBalancesTutorial"]]
+[connection signal="hidden" from="FoodChainTutorial" to="." method="OnSpecificCloseClicked" binds= ["FoodChainTabTutorial"]]
+[connection signal="hidden" from="DigestionStat" to="." method="OnSpecificCloseClicked" binds= ["DigestionStatTutorial"]]
+[connection signal="pressed" from="DigestionStat/ScrollContainer/VBoxContainer/Button" to="." method="OnSpecificCloseClicked" binds= ["DigestionStatTutorial"]]

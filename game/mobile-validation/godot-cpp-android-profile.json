@@ -1,0 +1,6 @@
+{
+  "enabled_classes": [
+    "ArrayMesh", "Camera3D", "Control", "Engine", "ImmediateMesh", "Material",
+    "MeshInstance3D", "Mutex", "Object", "OS", "ResourceLoader", "SurfaceTool", "Viewport"
+  ]
+}

@@ -1,0 +1,179 @@
+[gd_scene format=3 uid="uid://dew8qwd0buvnb"]
+
+[ext_resource type="Script" uid="uid://dvtcoa6g3lkyn" path="res://src/thriveopedia/fossilisation/FossilisationDialog.cs" id="1"]
+[ext_resource type="PackedScene" uid="uid://bhpjtbtaeunat" path="res://src/gui_common/CustomRichTextLabel.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://bgeijgq7runaw" path="res://src/gui_common/FocusGrabber.tscn" id="3_5l8nu"]
+[ext_resource type="FontFile" uid="uid://dblvrxw3ue372" path="res://assets/fonts/Lato-Italic.ttf" id="3_cgult"]
+[ext_resource type="PackedScene" uid="uid://du8sc8kjirguk" path="res://src/gui_common/dialogs/CustomWindow.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://cl64wvnxs6ivs" path="res://src/gui_common/dialogs/CustomConfirmationDialog.tscn" id="4_confirm"]
+[ext_resource type="PackedScene" uid="uid://b1boea8qjx6xx" path="res://src/gui_common/SpeciesDetailsPanel.tscn" id="5"]
+[ext_resource type="Texture2D" uid="uid://baqkntjn5ng0y" path="res://assets/textures/gui/bevel/randomizeButton.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://c8qyts61c8a0y" path="res://assets/textures/gui/bevel/randomizeButtonActive.png" id="10"]
+[ext_resource type="FontVariation" uid="uid://cqork3l186w1c" path="res://assets/fonts/variants/Jura-Bold.tres" id="10_wkor0"]
+[ext_resource type="Texture2D" uid="uid://ch76ktrn1xy7r" path="res://assets/textures/gui/bevel/randomizeButtonDisabled.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://jm2munbr7078" path="res://assets/textures/gui/bevel/randomizeButtonHover.png" id="12"]
+
+[sub_resource type="Animation" id="1"]
+resource_name = "invalidSpeciesNameFlash"
+length = 0.8
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:theme_override_colors/font_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6, 0.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 0.301961, 0.301961, 1), Color(1, 1, 1, 1), Color(1, 0.301961, 0.301961, 1), Color(1, 1, 1, 1), Color(1, 0.301961, 0.301961, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_igpw6"]
+_data = {
+&"invalidSpeciesNameFlash": SubResource("1")
+}
+
+[node name="FossilisationDialog" unique_id=984753152 node_paths=PackedStringArray("speciesNameEdit", "speciesDetailsPanel", "fossiliseButton", "cancelButton", "overwriteNameConfirmationDialog", "fossilisationFailedDialog") instance=ExtResource("4")]
+custom_minimum_size = Vector2(364, 420)
+offset_right = 364.0
+offset_bottom = 420.0
+script = ExtResource("1")
+speciesNameEdit = NodePath("VBoxContainer2/HBoxContainer2/SpeciesName")
+speciesDetailsPanel = NodePath("VBoxContainer2/SpeciesDetails")
+fossiliseButton = NodePath("VBoxContainer2/HBoxContainer/FossiliseButton")
+cancelButton = NodePath("VBoxContainer2/HBoxContainer/CancelButton")
+overwriteNameConfirmationDialog = NodePath("OverwriteNameConfirmation")
+fossilisationFailedDialog = NodePath("FossilisationFailedDialog")
+WindowTitle = "FOSSILISATION"
+ExclusiveAllowCloseOnEscape = false
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="." index="0" unique_id=406948132]
+layout_mode = 0
+offset_left = 11.0
+offset_top = 11.0
+offset_right = 353.0
+offset_bottom = 409.0
+mouse_filter = 0
+mouse_force_pass_scroll_events = false
+
+[node name="FocusGrabber" parent="VBoxContainer2" index="0" unique_id=125641974 instance=ExtResource("3_5l8nu")]
+layout_mode = 2
+focus_mode = 2
+Priority = 3
+NodeToGiveFocusTo = NodePath("../HBoxContainer/CancelButton")
+GrabFocusWhenBecomingVisible = true
+
+[node name="Spacer2" type="Control" parent="VBoxContainer2" index="1" unique_id=1673557192]
+custom_minimum_size = Vector2(342, 15)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer2" index="2" unique_id=666012127]
+custom_minimum_size = Vector2(275, 0)
+layout_mode = 2
+
+[node name="SpeciesName" type="LineEdit" parent="VBoxContainer2/HBoxContainer2" index="0" unique_id=1436862999]
+custom_minimum_size = Vector2(240, 27)
+layout_mode = 2
+size_flags_vertical = 4
+focus_neighbor_left = NodePath(".")
+focus_neighbor_right = NodePath("../RandomizeButton")
+mouse_force_pass_scroll_events = false
+theme_override_fonts/font = ExtResource("3_cgult")
+placeholder_text = "SPECIES_NAME_DOT_DOT_DOT"
+max_length = 100
+caret_blink = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="VBoxContainer2/HBoxContainer2/SpeciesName" index="0" unique_id=786344404]
+libraries/ = SubResource("AnimationLibrary_igpw6")
+
+[node name="RandomizeButton" type="TextureButton" parent="VBoxContainer2/HBoxContainer2" index="1" unique_id=399239354]
+custom_minimum_size = Vector2(31, 31)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+focus_neighbor_left = NodePath("../SpeciesName")
+focus_neighbor_right = NodePath(".")
+texture_normal = ExtResource("9")
+texture_pressed = ExtResource("10")
+texture_hover = ExtResource("12")
+texture_disabled = ExtResource("11")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Spacer" type="Control" parent="VBoxContainer2" index="3" unique_id=275626661]
+custom_minimum_size = Vector2(342, 16)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="SpeciesDetails" parent="VBoxContainer2" index="4" unique_id=1584145580 instance=ExtResource("5")]
+layout_mode = 2
+
+[node name="Description" parent="VBoxContainer2" index="5" unique_id=1233779701 instance=ExtResource("3")]
+custom_minimum_size = Vector2(342, 44)
+layout_mode = 2
+fit_content = true
+ExtendedBbcode = "FOSSILISATION_EXPLANATION"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer2" index="6" unique_id=489759531]
+layout_mode = 2
+
+[node name="Spacer" type="Control" parent="VBoxContainer2/HBoxContainer" index="0" unique_id=1320714783]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CancelButton" type="Button" parent="VBoxContainer2/HBoxContainer" index="1" unique_id=19476337]
+layout_mode = 2
+focus_neighbor_left = NodePath(".")
+focus_neighbor_top = NodePath("../../HBoxContainer2/SpeciesName")
+focus_neighbor_right = NodePath("../FossiliseButton")
+focus_neighbor_bottom = NodePath(".")
+focus_next = NodePath("../FossiliseButton")
+focus_previous = NodePath("../../HBoxContainer2/SpeciesName")
+theme_override_font_sizes/font_size = 18
+text = "CANCEL"
+
+[node name="Spacer2" type="Control" parent="VBoxContainer2/HBoxContainer" index="2" unique_id=2060488545]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="FossiliseButton" type="Button" parent="VBoxContainer2/HBoxContainer" index="3" unique_id=1766889639]
+layout_mode = 2
+focus_neighbor_left = NodePath("../CancelButton")
+focus_neighbor_bottom = NodePath(".")
+focus_previous = NodePath("../CancelButton")
+theme_override_fonts/font = ExtResource("10_wkor0")
+theme_override_font_sizes/font_size = 18
+text = "FOSSILISE"
+
+[node name="Spacer3" type="Control" parent="VBoxContainer2/HBoxContainer" index="4" unique_id=1667696265]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="OverwriteNameConfirmation" parent="." index="1" unique_id=1179250609 instance=ExtResource("4_confirm")]
+custom_minimum_size = Vector2(440, 0)
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 935.0
+offset_bottom = 599.0
+WindowTitle = "CONFIRM_FOSSILISATION_OVERWRITE"
+
+[node name="FossilisationFailedDialog" parent="." index="2" unique_id=2095718850 instance=ExtResource("4_confirm")]
+custom_minimum_size = Vector2(440, 0)
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 935.0
+offset_bottom = 599.0
+HideCancelButton = true
+DialogText = "FOSSILISATION_FAILED_DESCRIPTION"
+WindowTitle = "FOSSILISATION_FAILED"
+
+[connection signal="text_changed" from="VBoxContainer2/HBoxContainer2/SpeciesName" to="." method="OnNameTextChanged"]
+[connection signal="text_submitted" from="VBoxContainer2/HBoxContainer2/SpeciesName" to="." method="OnNameTextEntered"]
+[connection signal="pressed" from="VBoxContainer2/HBoxContainer2/RandomizeButton" to="." method="OnRandomizeNamePressed"]
+[connection signal="pressed" from="VBoxContainer2/HBoxContainer/CancelButton" to="." method="OnCancelPressed"]
+[connection signal="pressed" from="VBoxContainer2/HBoxContainer/FossiliseButton" to="." method="OnFossilisePressed"]
+[connection signal="Confirmed" from="OverwriteNameConfirmation" to="." method="FossiliseSpecies"]

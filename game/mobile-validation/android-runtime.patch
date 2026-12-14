@@ -1,0 +1,275 @@
+diff --git a/Thrive.csproj b/Thrive.csproj
+index 3c6c217..04ec8b2 100644
+--- a/Thrive.csproj
++++ b/Thrive.csproj
+@@ -1,10 +1,8 @@
+ <?xml version="1.0" encoding="utf-8"?>
+-<Project Sdk="Godot.NET.Sdk/4.7.2">
++<Project Sdk="Godot.NET.Sdk/4.8.0">
+   <PropertyGroup>
+     <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+     <TargetFramework>net10.0</TargetFramework>
+-    <TargetFramework Condition=" '$(GodotTargetPlatform)' == 'android' ">net9.0</TargetFramework>
+-    <TargetFramework Condition=" '$(GodotTargetPlatform)' == 'ios' ">net8.0</TargetFramework>
+     <EnableDynamicLoading>true</EnableDynamicLoading>
+     <LangVersion>14</LangVersion>
+     <Nullable>enable</Nullable>
+diff --git a/export_presets.cfg b/export_presets.cfg
+index 9f18edb..47f7916 100644
+--- a/export_presets.cfg
++++ b/export_presets.cfg
+@@ -880,3 +880,30 @@ dotnet/include_scripts_content=false
+ dotnet/include_debug_symbols=true
+ dotnet/embed_build_outputs=false
+ application/min_macos_version="10.12"
++
++[preset.7]
++
++name="Android ARM64 Validation"
++platform="Android"
++runnable=true
++dedicated_server=false
++custom_features=""
++export_filter="all_resources"
++include_filter="*.json, *.txt, *.yml"
++exclude_filter="test/*, addons/gdUnit4/*, builds/*, build/*, build-debug/*, *mono_crash*, fast_build_mode.json, podman/*, Scripts/*, doc/steam*, steam*, RevolutionaryGamesCommon/*, *CMakeLists.txt, *CIConfiguration.yml, *inspect_results.json"
++export_path="builds/Thrive-Android-Validation.apk"
++script_export_mode=2
++
++[preset.7.options]
++
++gradle_build/use_gradle_build=false
++gradle_build/export_format=0
++architectures/armeabi-v7a=false
++architectures/arm64-v8a=true
++architectures/x86=false
++architectures/x86_64=false
++package/unique_name="org.example.thrivevalidation"
++package/name="Thrive Internal Validation"
++package/signed=true
++version/code=2
++command_line/extra_args="--disable-mods --disable-news-feed"
+diff --git a/lib/thrive_extension.gdextension b/lib/thrive_extension.gdextension
+index 34f972c..8c318a8 100644
+--- a/lib/thrive_extension.gdextension
++++ b/lib/thrive_extension.gdextension
+@@ -23,6 +23,7 @@ windows.debug.x86_64 = "res://lib/debug/libthrive_extension_without_avx.dll"
+ windows.release.x86_64 = "res://lib/libthrive_extension_without_avx.dll"
+ linux.debug.x86_64 = "res://lib/debug/libthrive_extension_without_avx.so" 
+ linux.release.x86_64 = "res://lib/libthrive_extension_without_avx.so"
++android.arm64 = "res://lib/android/arm64/libthrive_extension_without_avx.so"
+ 
+ # TODO: other architectures and phones
+ # linux.debug.arm64 = "res://lib/debug/libthrive_extension_without_avx.arm64.so"
+@@ -31,5 +32,7 @@ linux.release.x86_64 = "res://lib/libthrive_extension_without_avx.so"
+ # linux.release.rv64 = "res://lib/libthrive_extension_without_avx.rv64.so"
+ # android.debug.x86_64 = "res://lib/debug/libthrive_extension_without_avx.android.x86_64.so"
+ # android.release.x86_64 = "res://lib/libthrive_extension_without_avx.android.x86_64.so"
+-# android.debug.arm64 = "res://lib/debug/libthrive_extension_without_avx.android.arm64.so"
+-# android.release.arm64 = "res://lib/libthrive_extension_without_avx.android.arm64.so"
++
++[dependencies]
++
++android.arm64 = { "res://lib/android/arm64/libthrive_native_without_avx.so": "" }
+diff --git a/project.godot b/project.godot
+index b18f315..9325201 100644
+--- a/project.godot
++++ b/project.godot
+@@ -19,7 +19,7 @@ config/version="2.0.0.0"
+ run/main_scene="res://src/general/MainMenu.tscn"
+ config/use_custom_user_dir=true
+ config/custom_user_dir_name="Thrive"
+-config/features=PackedStringArray("4.7", "C#")
++config/features=PackedStringArray("4.8", "C#")
+ boot_splash/bg_color=Color(0, 0, 0, 1)
+ boot_splash/image="res://assets/misc/thrive_logo_big.png"
+ config/icon="res://assets/misc/icon.png"
+@@ -576,6 +576,7 @@ limits/message_queue/max_size_kb=8192
+ 3d/default_gravity=9.81
+ 
+ [rendering]
++renderer/rendering_method.mobile="gl_compatibility"
+ 
+ textures/canvas_textures/default_texture_filter=2
+ textures/vram_compression/import_etc2_astc=true
+diff --git a/src/engine/FeatureInformation.cs b/src/engine/FeatureInformation.cs
+index 40fdd65..a0de0df 100644
+--- a/src/engine/FeatureInformation.cs
++++ b/src/engine/FeatureInformation.cs
+@@ -12,6 +12,7 @@ public static class FeatureInformation
+     private const string PlatformLinux = "linux";
+ 
+     private const string PlatformMac = "macos";
++    private const string PlatformAndroid = "android";
+ 
+     private const string ExportTemplateFeature = "template";
+ 
+@@ -26,14 +27,14 @@ public static class FeatureInformation
+         PlatformLinux,
+         PlatformWindows,
+         PlatformMac,
++        PlatformAndroid,
+ 
+         // TODO: check that these are correct for Godot 4
+-        "android",
+         "html5",
+         "iOS",
+     };
+ 
+-    public static bool IsMobile => OperatingSystem.IsIOS() || OperatingSystem.IsAndroid();
++    public static bool IsMobile => OperatingSystem.IsIOS() || IsAndroid();
+ 
+     [MethodImpl(MethodImplOptions.AggressiveInlining)]
+     public static string GetOS()
+@@ -61,6 +62,11 @@ public static class FeatureInformation
+         return GetOS() == PlatformMac;
+     }
+ 
++    public static bool IsAndroid()
++    {
++        return OS.HasFeature(PlatformAndroid);
++    }
++
+     /// <summary>
+     ///   True when running an exported game instead of from the editor.
+     /// </summary>
+diff --git a/src/engine/LaunchOptions.cs b/src/engine/LaunchOptions.cs
+index 30daa79..1d65fec 100644
+--- a/src/engine/LaunchOptions.cs
++++ b/src/engine/LaunchOptions.cs
+@@ -10,6 +10,7 @@ public static class LaunchOptions
+ {
+     private static readonly Lazy<string[]> GodotLaunchOptions = new(OS.GetCmdlineArgs);
+     private static readonly Lazy<bool> DisableVideosOption = new(ReadDisableVideo);
++    private static readonly Lazy<bool> DisableNewsFeedOption = new(ReadDisableNewsFeed);
+     private static readonly Lazy<bool> SkipCPUCheckOption = new(ReadSkipCPUCheck);
+     private static readonly Lazy<bool> DisableAvxOption = new(ReadDisableAvx);
+     private static readonly Lazy<bool> DisableModsOption = new(ReadDisableMods);
+@@ -23,6 +24,8 @@ public static class LaunchOptions
+ 
+     public static bool VideosEnabled => !DisableVideosOption.Value;
+ 
++    public static bool NewsFeedEnabled => !DisableNewsFeedOption.Value;
++
+     public static bool SkipCPUCheck => SkipCPUCheckOption.Value;
+ 
+     public static bool ForceDisableAvx => DisableAvxOption.Value;
+@@ -50,6 +53,16 @@ public static class LaunchOptions
+         return value;
+     }
+ 
++    private static bool ReadDisableNewsFeed()
++    {
++        bool value = GodotLaunchOptions.Value.Contains("--disable-news-feed");
++
++        if (value)
++            GD.Print("News feed is disabled with a command line option");
++
++        return value;
++    }
++
+     private static bool ReadLaunchedThroughLauncher()
+     {
+         bool value =
+diff --git a/src/general/MainMenu.cs b/src/general/MainMenu.cs
+index c2dae53..a955b91 100644
+--- a/src/general/MainMenu.cs
++++ b/src/general/MainMenu.cs
+@@ -227,7 +227,7 @@ public partial class MainMenu : NodeWithInput
+         // Start this early here to make sure this is ready as soon as possible
+         // In the case where patch notes take up the news feed, this is still not a complete waste as if the player
+         // exits to the menu after playing a bit they'll see the news feed
+-        if (Settings.Instance.ThriveNewsFeedEnabled)
++        if (ThriveNewsFeed.IsEnabled)
+         {
+             ThriveNewsFeed.GetFeedContents();
+         }
+diff --git a/src/general/ThriveNewsFeed.cs b/src/general/ThriveNewsFeed.cs
+index 5b931c0..f9289dd 100644
+--- a/src/general/ThriveNewsFeed.cs
++++ b/src/general/ThriveNewsFeed.cs
+@@ -17,6 +17,8 @@ public static class ThriveNewsFeed
+ {
+     private static readonly Lazy<Task<IReadOnlyCollection<FeedItem>>> FeedItemsTask = new(StartFetchingFeed);
+ 
++    public static bool IsEnabled => LaunchOptions.NewsFeedEnabled && Settings.Instance.ThriveNewsFeedEnabled;
++
+     /// <summary>
+     ///   Gets the news feed contents. If already retrieved, returns the existing copy
+     /// </summary>
+diff --git a/src/general/utils/InputEventKeyUtils.cs b/src/general/utils/InputEventKeyUtils.cs
+index de4351e..2bf9665 100644
+--- a/src/general/utils/InputEventKeyUtils.cs
++++ b/src/general/utils/InputEventKeyUtils.cs
+@@ -38,8 +38,7 @@ public static class InputEventKeyUtils
+         {
+             if (!printedWarning)
+             {
+-                GD.Print("WARNING: Cannot get key code from physical key code. This is likely due to running " +
+-                    "in headless mode. If not there's a problem with the current platform.");
++                GD.Print("Using physical key labels on this display server");
+                 printedWarning = true;
+             }
+ 
+@@ -63,8 +62,9 @@ public static class InputEventKeyUtils
+         {
+             var serverName = DisplayServer.GetName();
+ 
+-            // TODO: add android / ios once we support those
+-            canUsePhysicalConversion = serverName != "headless" && serverName != "web";
++            // Android supports keyboard input but does not implement the layout lookup.
++            canUsePhysicalConversion = !FeatureInformation.IsAndroid() && serverName != "headless" &&
++                serverName != "web";
+             checkedKeyboardTranslationAccess = true;
+         }
+ 
+diff --git a/src/gui_common/ThriveFeedDisplayer.cs b/src/gui_common/ThriveFeedDisplayer.cs
+index f02ef2f..1fb6023 100644
+--- a/src/gui_common/ThriveFeedDisplayer.cs
++++ b/src/gui_common/ThriveFeedDisplayer.cs
+@@ -113,7 +113,7 @@ public partial class ThriveFeedDisplayer : VBoxContainer
+ 
+     public void CheckStartFetchNews(bool redoIfReady = false)
+     {
+-        if (Settings.Instance.ThriveNewsFeedEnabled)
++        if (ThriveNewsFeed.IsEnabled)
+         {
+             if (!redoIfReady && itemsCreated)
+                 return;
+diff --git a/src/native/interop/NativeInterop.cs b/src/native/interop/NativeInterop.cs
+index 9fbb2ee..bbc2f76 100644
+--- a/src/native/interop/NativeInterop.cs
++++ b/src/native/interop/NativeInterop.cs
+@@ -134,6 +134,19 @@ public static class NativeInterop
+     /// <returns>True if everything is fine and load can proceed</returns>
+     public static bool CheckCPU()
+     {
++        if (FeatureInformation.IsAndroid())
++        {
++            if (RuntimeInformation.ProcessArchitecture != Architecture.Arm64)
++            {
++                GD.PrintErr("The Android build requires an ARM64 runtime");
++                return false;
++            }
++
++            // The Android package includes the baseline ARM64 libraries.
++            disableAvx = true;
++            return true;
++        }
++
+         try
+         {
+             var result = CheckCPUFeaturesFull();
+@@ -484,6 +497,12 @@ public static class NativeInterop
+             return NativeLibrary.Load(libraryName, assembly, searchPath);
+         }
+ 
++        if (FeatureInformation.IsAndroid())
++        {
++            // Android makes the libraries from the app's ABI split available by name to the native loader.
++            return NativeLibrary.Load($"lib{libraryName}_without_avx.so", assembly, searchPath);
++        }
++
+         if (library == NativeConstants.Library.ThriveExtension)
+         {
+             if (!OperatingSystem.IsMacOS())

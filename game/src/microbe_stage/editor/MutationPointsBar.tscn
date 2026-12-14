@@ -1,0 +1,186 @@
+[gd_scene format=3 uid="uid://seoiqsheiljf"]
+
+[ext_resource type="Texture2D" uid="uid://drdwtf2f6qqch" path="res://assets/textures/gui/bevel/MP.png" id="2"]
+[ext_resource type="Material" uid="uid://dodp28iio21ld" path="res://src/microbe_stage/editor/MutationPointsTextMaterial.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://bembxnxct020" path="res://assets/textures/gui/bevel/WhiteArrow.png" id="4"]
+[ext_resource type="LabelSettings" uid="uid://dvqx73nhtr0y2" path="res://src/gui_common/fonts/Body-Regular-Small.tres" id="4_6f2eg"]
+[ext_resource type="Script" uid="uid://beu4j4dhccxju" path="res://src/microbe_stage/editor/MutationPointsBar.cs" id="5"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dqa1m"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cj4jd"]
+bg_color = Color(0.294118, 0.152941, 0.356863, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qheyi"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c1jjy"]
+bg_color = Color(0.745098, 0.356863, 0.921569, 1)
+
+[sub_resource type="Animation" id="7"]
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(2, 2, 2, 1), Color(1, 1, 1, 1), Color(2, 2, 2, 1), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../Background:color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0.54902), Color(0.537255, 0.0823529, 0.0823529, 0.54902), Color(0, 0, 0, 0.54902), Color(0.537255, 0.0823529, 0.0823529, 0.54902), Color(0, 0, 0, 0.54902)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../../MPIcon:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1.5, 1.5, 1.5, 1), Color(1, 1, 1, 1), Color(1.5, 1.5, 1.5, 1), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_g5nvi"]
+_data = {
+&"FlashBar": SubResource("7")
+}
+
+[node name="MutationPointsBar" type="HBoxContainer" unique_id=1253402411 node_paths=PackedStringArray("currentMutationPointsLabel", "mutationPointsArrow", "resultingMutationPointsLabel", "baseMutationPointsLabel", "mutationPointsBar", "mutationPointsSubtractBar", "animationPlayer")]
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 328.0
+offset_bottom = 30.0
+theme_override_constants/separation = -10
+script = ExtResource("5")
+currentMutationPointsLabel = NodePath("MarginContainer/MPBarMain/HBoxContainer/MarginContainer2/HBoxContainer/CurrentMp")
+mutationPointsArrow = NodePath("MarginContainer/MPBarMain/HBoxContainer/MarginContainer2/HBoxContainer/MpArrow")
+resultingMutationPointsLabel = NodePath("MarginContainer/MPBarMain/HBoxContainer/MarginContainer2/HBoxContainer/ResultingMp")
+baseMutationPointsLabel = NodePath("MarginContainer/MPBarMain/HBoxContainer/MarginContainer2/HBoxContainer/BaseMp")
+mutationPointsBar = NodePath("MarginContainer/MPBarMain")
+mutationPointsSubtractBar = NodePath("MarginContainer/MPBarSubtract")
+animationPlayer = NodePath("MarginContainer/MPBarMain/FlashAnimation")
+
+[node name="MPIcon" type="TextureRect" parent="." unique_id=891587875]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1821454888]
+show_behind_parent = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Background" type="ColorRect" parent="MarginContainer" unique_id=518908507]
+show_behind_parent = true
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+color = Color(0, 0, 0, 0.54902)
+
+[node name="MPBarSubtract" type="ProgressBar" parent="MarginContainer" unique_id=999195967]
+self_modulate = Color(0.721569, 0.721569, 0.721569, 1)
+show_behind_parent = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+mouse_filter = 1
+theme_override_styles/background = SubResource("StyleBoxEmpty_dqa1m")
+theme_override_styles/fill = SubResource("StyleBoxFlat_cj4jd")
+step = 0.1
+value = 100.0
+show_percentage = false
+
+[node name="MPBarMain" type="ProgressBar" parent="MarginContainer" unique_id=1493721340]
+show_behind_parent = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+mouse_filter = 1
+theme_override_styles/background = SubResource("StyleBoxEmpty_qheyi")
+theme_override_styles/fill = SubResource("StyleBoxFlat_c1jjy")
+step = 0.1
+value = 100.0
+show_percentage = false
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/MPBarMain" unique_id=1316988099]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/MPBarMain/HBoxContainer" unique_id=2031336215]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+
+[node name="MPLabel" type="Label" parent="MarginContainer/MPBarMain/HBoxContainer/MarginContainer" unique_id=1654793076]
+material = ExtResource("3")
+layout_mode = 2
+text = "MUTATION_POINTS"
+label_settings = ExtResource("4_6f2eg")
+vertical_alignment = 1
+
+[node name="MarginContainer2" type="MarginContainer" parent="MarginContainer/MPBarMain/HBoxContainer" unique_id=1087352486]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_right = 15
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/MPBarMain/HBoxContainer/MarginContainer2" unique_id=1045543713]
+layout_mode = 2
+alignment = 2
+
+[node name="CurrentMp" type="Label" parent="MarginContainer/MPBarMain/HBoxContainer/MarginContainer2/HBoxContainer" unique_id=1365515049]
+material = ExtResource("3")
+layout_mode = 2
+size_flags_horizontal = 0
+text = "100"
+label_settings = ExtResource("4_6f2eg")
+vertical_alignment = 1
+
+[node name="MpArrow" type="TextureRect" parent="MarginContainer/MPBarMain/HBoxContainer/MarginContainer2/HBoxContainer" unique_id=539993166]
+visible = false
+material = ExtResource("3")
+custom_minimum_size = Vector2(18, 20)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("4")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="ResultingMp" type="Label" parent="MarginContainer/MPBarMain/HBoxContainer/MarginContainer2/HBoxContainer" unique_id=1177275330]
+editor_description = "PLACEHOLDER"
+visible = false
+material = ExtResource("3")
+layout_mode = 2
+size_flags_horizontal = 0
+text = "100)"
+label_settings = ExtResource("4_6f2eg")
+vertical_alignment = 1
+
+[node name="BaseMp" type="Label" parent="MarginContainer/MPBarMain/HBoxContainer/MarginContainer2/HBoxContainer" unique_id=787269555]
+editor_description = "PLACEHOLDER"
+material = ExtResource("3")
+layout_mode = 2
+size_flags_horizontal = 0
+text = "/ 100 %"
+label_settings = ExtResource("4_6f2eg")
+vertical_alignment = 1
+
+[node name="FlashAnimation" type="AnimationPlayer" parent="MarginContainer/MPBarMain" unique_id=940315002]
+libraries/ = SubResource("AnimationLibrary_g5nvi")

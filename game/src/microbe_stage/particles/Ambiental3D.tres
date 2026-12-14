@@ -1,0 +1,22 @@
+[gd_resource type="ParticleProcessMaterial" format=3 uid="uid://bt0ro3lmfhb3s"]
+
+[ext_resource type="Texture2D" uid="uid://db8kib2sy8ytd" path="res://src/microbe_stage/particles/embergradient.tres" id="1"]
+
+[sub_resource type="Curve" id="1"]
+_data = [Vector2(0, 0.582955), 0.0, 1.54091, 0, 0, Vector2(1, 0.610227), -1.3697, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="2"]
+curve = SubResource("1")
+
+[resource]
+lifetime_randomness = 0.01
+emission_shape = 2
+emission_sphere_radius = 1.0
+direction = Vector3(0, 0, 0)
+spread = 180.0
+gravity = Vector3(1, -4, 0)
+scale_min = 0.0
+scale_max = 0.0
+scale_curve = SubResource("2")
+color_ramp = ExtResource("1")

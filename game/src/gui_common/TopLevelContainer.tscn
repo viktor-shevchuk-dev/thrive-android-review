@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cba187yaeukt3"]
+
+[ext_resource type="Script" uid="uid://bndxv6lwgjddr" path="res://src/gui_common/TopLevelContainer.cs" id="1"]
+
+[node name="TopLevelContainer" type="Control" unique_id=34349323]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_force_pass_scroll_events = false
+script = ExtResource("1")

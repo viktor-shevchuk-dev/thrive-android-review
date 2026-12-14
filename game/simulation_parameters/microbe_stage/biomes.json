@@ -1,0 +1,6438 @@
+﻿{
+  "default": {
+    "Name": "EPIPELAGIC",
+    "Background": "ocean",
+    "Panorama": "res://assets/textures/background/panoramas/Epipelagic.png",
+    "Icon": "res://assets/textures/gui/bevel/PatchEpipelagic.svg",
+    "Sunlight": {
+      "Colour": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "Energy": 1,
+      "Specular": 0.5,
+      "Shadows": true,
+      "Direction": {
+        "x": 0.25,
+        "y": -0.3,
+        "z": 0.75
+      }
+    },
+    "EnvironmentColour": {
+      "r": 0.6,
+      "g": 0.7,
+      "b": 0.75,
+      "a": 1
+    },
+    "WaterCurrents": {
+      "Speed": 2.5,
+      "Chaoticness": 30.0,
+      "InverseScale": 0.5,
+      "ParticleCount": 1000,
+      "UseTrails": true,
+      "Colour": {
+        "r": 0.434,
+        "g": 0.505,
+        "b": 0.498,
+        "a": 1.0
+      }
+    },
+    "CompoundCloudBrightness": 1.3,
+    "GasVolume": 1,
+    "Conditions": {
+      "Chunks": {
+        "floatingToxin": {
+          "Name": "FLOATING_HAZARD",
+          "Meshes": [
+            {
+              "ScenePath": "res://src/microbe_stage/ToxinCloud.tscn",
+              "IsParticles": true
+            }
+          ],
+          "Density": 0.0001,
+          "DespawnMode": "Permanent",
+          "Radius": 2,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1200,
+          "Size": 0,
+          "Damages": 10,
+          "DeleteOnTouch": true,
+          "Compounds": {},
+          "DamageType": "toxin"
+        },
+        "ironSmallChunk": {
+          "Name": "SMALL_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IronRock1.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRock2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock2.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron3.tscn",
+              "ConvexShapePath": "res://assets/models/Iron3.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron4.tscn",
+              "ConvexShapePath": "res://assets/models/Iron4.shape"
+            }
+          ],
+          "Density": 0,
+          "DespawnMode": "Dissolves",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 3,
+          "VentAmount": 0.1,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 15
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "ironBigChunk": {
+          "Name": "BIG_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/Iron5.tscn",
+              "ConvexShapePath": "res://assets/models/Iron5.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRockLarge2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRockLarge2.shape"
+            }
+          ],
+          "Density": 0,
+          "DespawnMode": "Dissolves",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1400,
+          "Size": 100,
+          "VentAmount": 20,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 60000
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "googlyEyeCell": {
+          "Name": "GOOGLY_EYE_CELL",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/easter_eggs/GooglyEyeCell.tscn",
+              "SceneModelPath": "Armature/Skeleton/Cube",
+              "SceneAnimationPath": "AnimationPlayer",
+              "PlayAnimation": true,
+              "MissingDefaultShaderSupport": true
+            }
+          ],
+          "Density": 1e-7,
+          "ChunkScale": 1,
+          "Size": 10,
+          "PhysicsDensity": 2000,
+          "Radius": 2,
+          "EasterEgg": true,
+          "Compounds": {
+            "glucose": {
+              "Amount": 1
+            }
+          }
+        }
+      },
+      "Compounds": {
+        "ammonia": {
+          "Amount": 200000,
+          "Density": 0.00006,
+          "Ambient": 0
+        },
+        "glucose": {
+          "Amount": 125000,
+          "Density": 0.00004,
+          "Ambient": 0
+        },
+        "phosphates": {
+          "Amount": 250000,
+          "Density": 0.00006,
+          "Ambient": 0
+        },
+        "hydrogensulfide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "oxygen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "carbondioxide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.09
+        },
+        "nitrogen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.6
+        },
+        "sunlight": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 1
+        },
+        "temperature": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 8
+        }
+      }
+    }
+  },
+  "aavolcanic_vent": {
+    "Name": "VOLCANIC_VENT",
+    "Background": "vent",
+    "Panorama": "res://assets/textures/background/panoramas/HydrothermalVents.png",
+    "Icon": "res://assets/textures/gui/bevel/PatchVents.svg",
+    "Sunlight": {
+      "Colour": {
+        "r": 0.972,
+        "g": 0.788,
+        "b": 0.788,
+        "a": 1
+      },
+      "Energy": 0.8,
+      "Specular": 0.5,
+      "Shadows": true,
+      "Direction": {
+        "x": 0.25,
+        "y": -0.3,
+        "z": 0.75
+      }
+    },
+    "EnvironmentColour": {
+      "r": 0.358,
+      "g": 0.023,
+      "b": 0.035,
+      "a": 1
+    },
+    "WaterCurrents": {
+      "Speed": 0.8,
+      "Chaoticness": 20.0,
+      "InverseScale": 0.7,
+      "ParticleCount": 900,
+      "Colour": {
+        "r": 1.0,
+        "g": 0.49,
+        "b": 0.09,
+        "a": 1
+      }
+    },
+    "ActiveMusicContexts": [
+      "PatchVents"
+    ],
+    "GasVolume": 1,
+    "TemperatureVarianceScale": 70,
+    "Conditions": {
+      "Chunks": {
+        "floatingToxin": {
+          "Name": "FLOATING_HAZARD",
+          "Meshes": [
+            {
+              "ScenePath": "res://src/microbe_stage/ToxinCloud.tscn",
+              "IsParticles": true
+            }
+          ],
+          "Density": 0.0001,
+          "DespawnMode": "Permanent",
+          "Radius": 2,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1000,
+          "Size": 0,
+          "Damages": 10,
+          "DeleteOnTouch": true,
+          "Compounds": {},
+          "DamageType": "toxin"
+        },
+        "ironSmallChunk": {
+          "Name": "SMALL_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IronRock1.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRock2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock2.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron3.tscn",
+              "ConvexShapePath": "res://assets/models/Iron3.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron4.tscn",
+              "ConvexShapePath": "res://assets/models/Iron4.shape"
+            }
+          ],
+          "Density": 0.00008,
+          "DespawnMode": "Dissolves",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 3,
+          "VentAmount": 0.1,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 15
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "ironBigChunk": {
+          "Name": "BIG_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/Iron5.tscn",
+              "ConvexShapePath": "res://assets/models/Iron5.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRockLarge2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRockLarge2.shape"
+            }
+          ],
+          "Density": 0.000055,
+          "DespawnMode": "Dissolves",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1400,
+          "Size": 100,
+          "VentAmount": 20,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 60000
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "sulfurSmallChunk": {
+          "Name": "SMALL_SULFUR_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/SulfurChunkSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/SulfurChunkAluniteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkAluniteSmall1.shape"
+            }
+          ],
+          "Density": 0.00005,
+          "DespawnMode": "Dissolves",
+          "Radius": 3,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2500,
+          "Size": 10,
+          "VentAmount": 0.7,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "hydrogensulfide": {
+              "Amount": 60
+            }
+          }
+        },
+        "sulfurMediumChunk": {
+          "Name": "MEDIUM_SULFUR_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/SulfurChunkAluniteMedium1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkAluniteMedium1.shape"
+            }
+          ],
+          "Density": 0.000015,
+          "DespawnMode": "Dissolves",
+          "Radius": 7,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1500,
+          "Size": 55,
+          "VentAmount": 1.6,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "hydrogensulfide": {
+              "Amount": 4000
+            }
+          }
+        },
+        "sulfurLargeChunk": {
+          "Name": "LARGE_SULFUR_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/SulfurChunkAluniteLarge1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkAluniteLarge1.shape"
+            }
+          ],
+          "Density": 0.000004,
+          "DespawnMode": "Dissolves",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1500,
+          "Size": 100,
+          "VentAmount": 8,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "hydrogensulfide": {
+              "Amount": 16000
+            }
+          }
+        },
+        "phosphateSmallChunk": {
+          "Name": "SMALL_PHOSPHATE_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkApatiteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkApatiteSmall1.shape"
+            }
+          ],
+          "Density": 0.00003,
+          "DespawnMode": "Dissolves",
+          "Radius": 3,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2100,
+          "Size": 8,
+          "VentAmount": 0.3,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 10
+            }
+          }
+        },
+        "phosphateBigChunk": {
+          "Name": "BIG_PHOSPHATE_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkApatiteLarge1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkApatiteLarge1.shape"
+            }
+          ],
+          "Density": 0.000006,
+          "DespawnMode": "Dissolves",
+          "Radius": 6,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2100,
+          "Size": 65,
+          "VentAmount": 8,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 15000
+            }
+          }
+        },
+        "radioactiveChunk": {
+          "Name": "RADIOACTIVE_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/RadioactiveChunk1.tscn",
+              "ConvexShapePath": "res://assets/models/RadioactiveChunk1.shape"
+            }
+          ],
+          "Density": 0.000025,
+          "DespawnMode": "Timed",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2500,
+          "Size": 0,
+          "VentAmount": 0,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "LifetimeOverride": 300,
+          "Compounds": {
+            "radiation": {
+              "Amount": 10000
+            }
+          }
+        },
+        "googlyEyeCell": {
+          "Name": "GOOGLY_EYE_CELL",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/easter_eggs/GooglyEyeCell.tscn",
+              "SceneModelPath": "Armature/Skeleton/Cube",
+              "SceneAnimationPath": "AnimationPlayer",
+              "PlayAnimation": true,
+              "MissingDefaultShaderSupport": true
+            }
+          ],
+          "Density": 1e-7,
+          "ChunkScale": 1,
+          "Size": 10,
+          "PhysicsDensity": 2000,
+          "Radius": 2,
+          "EasterEgg": true,
+          "Compounds": {
+            "glucose": {
+              "Amount": 1
+            }
+          }
+        }
+      },
+      "Compounds": {
+        "ammonia": {
+          "Amount": 250000,
+          "Density": 0.00008,
+          "Ambient": 0
+        },
+        "glucose": {
+          "Amount": 125000,
+          "Density": 0.00004,
+          "Ambient": 0
+        },
+        "phosphates": {
+          "Amount": 250000,
+          "Density": 0.00008,
+          "Ambient": 0
+        },
+        "hydrogensulfide": {
+          "Amount": 250000,
+          "Density": 0.00008,
+          "Ambient": 0
+        },
+        "oxygen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "carbondioxide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.30
+        },
+        "nitrogen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.6
+        },
+        "sunlight": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "temperature": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 98
+        }
+      }
+    },
+    "Terrain": {
+      "MinClusters": 0,
+      "MaxClusters": 5,
+      "PotentialClusters": [
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "PyriteTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/PyriteTerrainChunk1.shape",
+                  "Radius": 14.6,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/PyriteTerrainChunk2.shape",
+                  "Radius": 18,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "ChalcopyriteTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 14.8,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "ChalcopyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk2.shape",
+                  "Radius": 14.8,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "SerpentiniteTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/SerpentiniteTerrainChunk1.shape",
+                  "Radius": 12.8,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Yaw"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "SerpentiniteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/SerpentiniteTerrainChunk2.shape",
+                  "Radius": 17.5,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Yaw"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "BariteTerrainChunk1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/BariteTerrainChunk1.shape",
+                  "Radius": 15.1,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Yaw"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "BariteTerrainChunk2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/BariteTerrainChunk2.shape",
+                  "Radius": 15.3,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Yaw"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "CalciteTerrainChunk1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/CalciteTerrainChunk1.shape",
+                  "Radius": 14.8,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "CalciteTerrainChunk2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/CalciteTerrainChunk2.shape",
+                  "Radius": 16.1,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "QuartzTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk1.shape",
+                  "Radius": 12,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "QuartzTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk2.shape",
+                  "Radius": 10,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "QuartzTerrain3",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk3.shape",
+                  "Radius": 13.1,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "tidepool": {
+    "Name": "TIDEPOOL",
+    "Background": "tidepool",
+    "Panorama": "res://assets/textures/background/panoramas/Tidepool.png",
+    "Icon": "res://assets/textures/gui/bevel/PatchTidepool.svg",
+    "Sunlight": {
+      "Colour": {
+        "r": 0.972,
+        "g": 0.96,
+        "b": 0.788,
+        "a": 1
+      },
+      "Energy": 1,
+      "Specular": 0.6,
+      "Shadows": true,
+      "Direction": {
+        "x": 0.25,
+        "y": -0.3,
+        "z": 0.75
+      }
+    },
+    "EnvironmentColour": {
+      "r": 0.569,
+      "g": 0.78,
+      "b": 0.788,
+      "a": 1
+    },
+    "WaterCurrents": {
+      "Speed": 0.8,
+      "Chaoticness": 6.0,
+      "InverseScale": 0.3,
+      "ParticleCount": 1500,
+      "UseTrails": true,
+      "Colour": {
+        "r": 0.434,
+        "g": 0.505,
+        "b": 0.498,
+        "a": 1.0
+      }
+    },
+    "ActiveMusicContexts": [
+      "PatchTidepool"
+    ],
+    "CompoundCloudBrightness": 2,
+    "GasVolume": 1,
+    "TemperatureVarianceScale": 20,
+    "Conditions": {
+      "Chunks": {
+        "floatingToxin": {
+          "Name": "FLOATING_HAZARD",
+          "Meshes": [
+            {
+              "ScenePath": "res://src/microbe_stage/ToxinCloud.tscn",
+              "IsParticles": true
+            }
+          ],
+          "Density": 0.0001,
+          "DespawnMode": "Permanent",
+          "Radius": 2,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1000,
+          "Size": 0,
+          "Damages": 10,
+          "DeleteOnTouch": true,
+          "Compounds": {},
+          "DamageType": "toxin"
+        },
+        "ironSmallChunk": {
+          "Name": "SMALL_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IronRock1.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRock2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock2.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron3.tscn",
+              "ConvexShapePath": "res://assets/models/Iron3.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron4.tscn",
+              "ConvexShapePath": "res://assets/models/Iron4.shape"
+            }
+          ],
+          "Density": 0.00006,
+          "DespawnMode": "Dissolves",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 3,
+          "VentAmount": 0.1,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 15
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "ironBigChunk": {
+          "Name": "BIG_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/Iron5.tscn",
+              "ConvexShapePath": "res://assets/models/Iron5.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRockLarge2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRockLarge2.shape"
+            }
+          ],
+          "Density": 0.00004,
+          "DespawnMode": "Dissolves",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1400,
+          "Size": 100,
+          "VentAmount": 20,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 60000
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "phosphateSmallChunk": {
+          "Name": "SMALL_PHOSPHATE_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkApatiteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkApatiteSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkStruviteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkStruviteSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkStruviteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkStruviteSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkStruviteSmall2.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkStruviteSmall2.shape"
+            }
+          ],
+          "Density": 0.00009,
+          "DespawnMode": "Dissolves",
+          "Radius": 3,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2100,
+          "Size": 8,
+          "VentAmount": 0.3,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 50
+            }
+          }
+        },
+        "phosphateBigChunk": {
+          "Name": "BIG_PHOSPHATE_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkStruviteLarge.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkStruviteLarge.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkApatiteLarge1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkApatiteLarge1.shape"
+            }
+          ],
+          "Density": 0.000008,
+          "DespawnMode": "Dissolves",
+          "Radius": 6,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2100,
+          "Size": 65,
+          "VentAmount": 8,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 150
+            }
+          }
+        },
+        "googlyEyeCell": {
+          "Name": "GOOGLY_EYE_CELL",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/easter_eggs/GooglyEyeCell.tscn",
+              "SceneModelPath": "Armature/Skeleton/Cube",
+              "SceneAnimationPath": "AnimationPlayer",
+              "PlayAnimation": true,
+              "MissingDefaultShaderSupport": true
+            }
+          ],
+          "Density": 1e-7,
+          "ChunkScale": 1,
+          "Size": 10,
+          "PhysicsDensity": 2000,
+          "Radius": 2,
+          "EasterEgg": true,
+          "Compounds": {
+            "glucose": {
+              "Amount": 1
+            }
+          }
+        }
+      },
+      "Compounds": {
+        "ammonia": {
+          "Amount": 200000,
+          "Density": 0.00008,
+          "Ambient": 0
+        },
+        "glucose": {
+          "Amount": 125000,
+          "Density": 0.00004,
+          "Ambient": 0
+        },
+        "phosphates": {
+          "Amount": 250000,
+          "Density": 0.00008,
+          "Ambient": 0
+        },
+        "hydrogensulfide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "oxygen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "carbondioxide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.10
+        },
+        "nitrogen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.6
+        },
+        "sunlight": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 1
+        },
+        "temperature": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 23
+        }
+      }
+    },
+    "Terrain": {
+      "MinClusters": 1,
+      "MaxClusters": 5,
+      "PotentialClusters": [
+        {
+          "RelativeChance": 3,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "ClayTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk1.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Slight"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 3,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "ClayTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk2.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Slight"
+                },
+                {
+                  "Visuals": "ClayTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk1.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": 15,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Slight"
+                }
+              ],
+              "RandomRotation": "Yaw"
+            }
+          ]
+        },
+        {
+          "RelativeChance": 2,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "QuartzTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk1.shape",
+                  "Radius": 12,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 2,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "QuartzTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk2.shape",
+                  "Radius": 20,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                },
+                {
+                  "Visuals": "QuartzTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk1.shape",
+                  "Radius": 20,
+                  "RelativePosition": {
+                    "x": 15,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ],
+              "RandomRotation": "Yaw"
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "QuartzTerrain3",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk3.shape",
+                  "Radius": 15,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "bathypelagic": {
+    "Name": "BATHYPELAGIC",
+    "Background": "bathypelagic",
+    "Panorama": "res://assets/textures/background/panoramas/Bathypelagic.png",
+    "Icon": "res://assets/textures/gui/bevel/PatchBathypelagic.svg",
+    "Sunlight": {
+      "Colour": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "Energy": 0.2,
+      "Specular": 0.5,
+      "Shadows": true,
+      "Direction": {
+        "x": 0.25,
+        "y": -0.3,
+        "z": 0.75
+      }
+    },
+    "EnvironmentColour": {
+      "r": 0.133,
+      "g": 0.271,
+      "b": 0.357,
+      "a": 1
+    },
+    "WaterCurrents": {
+      "Speed": 2.0,
+      "Chaoticness": 0.2,
+      "InverseScale": 0.1,
+      "ParticleCount": 1000,
+      "Colour": {
+        "r": 0.24,
+        "g": 0.605,
+        "b": 0.776,
+        "a": 1.0
+      }
+    },
+    "GasVolume": 1,
+    "Conditions": {
+      "Chunks": {
+        "floatingToxin": {
+          "Name": "FLOATING_HAZARD",
+          "Meshes": [
+            {
+              "ScenePath": "res://src/microbe_stage/ToxinCloud.tscn",
+              "IsParticles": true
+            }
+          ],
+          "Density": 0.00007,
+          "DespawnMode": "Permanent",
+          "Radius": 2,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1000,
+          "Size": 0,
+          "Damages": 10,
+          "DeleteOnTouch": true,
+          "Compounds": {},
+          "DamageType": "toxin"
+        },
+        "ironSmallChunk": {
+          "Name": "SMALL_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IronRock1.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRock2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock2.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron3.tscn",
+              "ConvexShapePath": "res://assets/models/Iron3.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron4.tscn",
+              "ConvexShapePath": "res://assets/models/Iron4.shape"
+            }
+          ],
+          "Density": 0.00006,
+          "DespawnMode": "Dissolves",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 3,
+          "VentAmount": 0.1,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 15
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "ironBigChunk": {
+          "Name": "BIG_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/Iron5.tscn",
+              "ConvexShapePath": "res://assets/models/Iron5.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRockLarge2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRockLarge2.shape"
+            }
+          ],
+          "Density": 0.00003,
+          "DespawnMode": "Dissolves",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1400,
+          "Size": 100,
+          "VentAmount": 20,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 60000
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "marineSnow": {
+          "Name": "MARINE_SNOW",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/organelles/Hydrogenase.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/Hydrogenase.shape"
+            }
+          ],
+          "Density": 0,
+          "DespawnMode": "Dissolves",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1000,
+          "Size": 2,
+          "Damages": 0,
+          "VentAmount": 1,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "ammonia": {
+              "Amount": 60
+            },
+            "phosphates": {
+              "Amount": 60
+            },
+            "glucose": {
+              "Amount": 120
+            }
+          }
+        },
+        "googlyEyeCell": {
+          "Name": "GOOGLY_EYE_CELL",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/easter_eggs/GooglyEyeCell.tscn",
+              "SceneModelPath": "Armature/Skeleton/Cube",
+              "SceneAnimationPath": "AnimationPlayer",
+              "PlayAnimation": true,
+              "MissingDefaultShaderSupport": true
+            }
+          ],
+          "Density": 1e-7,
+          "ChunkScale": 1,
+          "Size": 10,
+          "PhysicsDensity": 2000,
+          "Radius": 2,
+          "EasterEgg": true,
+          "Compounds": {
+            "glucose": {
+              "Amount": 1
+            }
+          }
+        }
+      },
+      "Compounds": {
+        "ammonia": {
+          "Amount": 200000,
+          "Density": 0.00006,
+          "Ambient": 0
+        },
+        "glucose": {
+          "Amount": 125000,
+          "Density": 0.00004,
+          "Ambient": 0
+        },
+        "phosphates": {
+          "Amount": 250000,
+          "Density": 0.00006,
+          "Ambient": 0
+        },
+        "hydrogensulfide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "oxygen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "carbondioxide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.16
+        },
+        "nitrogen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.6
+        },
+        "sunlight": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "temperature": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 4
+        }
+      }
+    }
+  },
+  "abyssopelagic": {
+    "Name": "ABYSSOPELAGIC",
+    "Background": "abyssopelagic",
+    "Panorama": "res://assets/textures/background/panoramas/Abyssopelagic.png",
+    "Icon": "res://assets/textures/gui/bevel/PatchAbyss.svg",
+    "Sunlight": {
+      "Colour": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "Energy": 0.01,
+      "Specular": 0.45,
+      "Shadows": true,
+      "Direction": {
+        "x": 0.25,
+        "y": -0.3,
+        "z": 0.75
+      }
+    },
+    "EnvironmentColour": {
+      "r": 0.027,
+      "g": 0.027,
+      "b": 0.075,
+      "a": 1
+    },
+    "WaterCurrents": {
+      "Speed": 1.0,
+      "Chaoticness": 0.1,
+      "InverseScale": 0.01,
+      "ParticleCount": 800,
+      "Colour": {
+        "r": 0.035,
+        "g": 0.159,
+        "b": 0.209,
+        "a": 1.0
+      }
+    },
+    "GasVolume": 1,
+    "Conditions": {
+      "Chunks": {
+        "floatingToxin": {
+          "Name": "FLOATING_HAZARD",
+          "Meshes": [
+            {
+              "ScenePath": "res://src/microbe_stage/ToxinCloud.tscn",
+              "IsParticles": true
+            }
+          ],
+          "Density": 0.0001,
+          "DespawnMode": "Permanent",
+          "Radius": 2,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1000,
+          "Size": 0,
+          "Damages": 10,
+          "DeleteOnTouch": true,
+          "Compounds": {},
+          "DamageType": "toxin"
+        },
+        "ironSmallChunk": {
+          "Name": "SMALL_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IronRock1.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRock2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock2.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron3.tscn",
+              "ConvexShapePath": "res://assets/models/Iron3.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron4.tscn",
+              "ConvexShapePath": "res://assets/models/Iron4.shape"
+            }
+          ],
+          "Density": 0,
+          "DespawnMode": "Dissolves",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 3,
+          "VentAmount": 0.1,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 15
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "ironBigChunk": {
+          "Name": "BIG_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/Iron5.tscn",
+              "ConvexShapePath": "res://assets/models/Iron5.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRockLarge2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRockLarge2.shape"
+            }
+          ],
+          "Density": 0,
+          "DespawnMode": "Dissolves",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1400,
+          "Size": 100,
+          "VentAmount": 20,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 60000
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "phosphateSmallChunk": {
+          "Name": "SMALL_PHOSPHATE_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkApatiteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkApatiteSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkApatiteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkApatiteSmall1.shape"
+            }
+          ],
+          "Density": 0.00004,
+          "DespawnMode": "Dissolves",
+          "Radius": 3,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2100,
+          "Size": 8,
+          "VentAmount": 0.3,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 50
+            }
+          }
+        },
+        "phosphateBigChunk": {
+          "Name": "BIG_PHOSPHATE_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkApatiteLarge1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkApatiteLarge1.shape"
+            }
+          ],
+          "Density": 0.000004,
+          "DespawnMode": "Dissolves",
+          "Radius": 6,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2100,
+          "Size": 65,
+          "VentAmount": 8,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 15000
+            }
+          }
+        },
+        "marineSnow": {
+          "Name": "MARINE_SNOW",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/organelles/Hydrogenase.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/Hydrogenase.shape"
+            }
+          ],
+          "Density": 0,
+          "DespawnMode": "Dissolves",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1000,
+          "Size": 2,
+          "Damages": 0,
+          "VentAmount": 1,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "ammonia": {
+              "Amount": 60
+            },
+            "phosphates": {
+              "Amount": 60
+            },
+            "glucose": {
+              "Amount": 120
+            }
+          }
+        },
+        "googlyEyeCell": {
+          "Name": "GOOGLY_EYE_CELL",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/easter_eggs/GooglyEyeCell.tscn",
+              "SceneModelPath": "Armature/Skeleton/Cube",
+              "SceneAnimationPath": "AnimationPlayer",
+              "PlayAnimation": true,
+              "MissingDefaultShaderSupport": true
+            }
+          ],
+          "Density": 1e-7,
+          "ChunkScale": 1,
+          "Size": 10,
+          "PhysicsDensity": 2000,
+          "Radius": 2,
+          "EasterEgg": true,
+          "Compounds": {
+            "glucose": {
+              "Amount": 1
+            }
+          }
+        }
+      },
+      "Compounds": {
+        "ammonia": {
+          "Amount": 200000,
+          "Density": 0.00004,
+          "Ambient": 0
+        },
+        "glucose": {
+          "Amount": 125000,
+          "Density": 0.00004,
+          "Ambient": 0
+        },
+        "phosphates": {
+          "Amount": 250000,
+          "Density": 0.00005,
+          "Ambient": 0
+        },
+        "hydrogensulfide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "oxygen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "carbondioxide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.14
+        },
+        "nitrogen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.6
+        },
+        "sunlight": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "temperature": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 2
+        }
+      }
+    },
+    "Terrain": {
+      "MinClusters": 1,
+      "MaxClusters": 5,
+      "PotentialClusters": [
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "QuartzTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk1.shape",
+                  "Radius": 12,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "QuartzTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk2.shape",
+                  "Radius": 10,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "QuartzTerrain3",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk3.shape",
+                  "Radius": 13.1,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "ClayTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk1.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "ClayTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk2.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "PolymetallicNoduleTerrainChunk1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/PolymetallicNoduleTerrainChunk1.shape",
+                  "Radius": 14.9,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "PolymetallicNoduleTerrainChunk2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/PolymetallicNoduleTerrainChunk2.shape",
+                  "Radius": 16.9,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "PolymetallicNoduleTerrainChunk3",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/PolymetallicNoduleTerrainChunk3.shape",
+                  "Radius": 14.9,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "ZincOxideTerrainChunk1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ZincOxideTerrainChunk1.shape",
+                  "Radius": 16.8,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Yaw"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "ZincOxideTerrainChunk2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ZincOxideTerrainChunk2.shape",
+                  "Radius": 16.8,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Yaw"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "mesopelagic": {
+    "Name": "MESOPELAGIC",
+    "Background": "mesopelagic",
+    "Panorama": "res://assets/textures/background/panoramas/Mesopelagic.png",
+    "Icon": "res://assets/textures/gui/bevel/PatchMesopelagic.svg",
+    "Sunlight": {
+      "Colour": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "Energy": 0.3,
+      "Specular": 0.5,
+      "Shadows": true,
+      "Direction": {
+        "x": 0.25,
+        "y": -0.3,
+        "z": 0.75
+      }
+    },
+    "EnvironmentColour": {
+      "r": 0.133,
+      "g": 0.271,
+      "b": 0.357,
+      "a": 1
+    },
+    "WaterCurrents": {
+      "Speed": 2.5,
+      "Chaoticness": 10.0,
+      "InverseScale": 0.3,
+      "ParticleCount": 900,
+      "UseTrails": true,
+      "Colour": {
+        "r": 0.32,
+        "g": 0.4,
+        "b": 0.39,
+        "a": 1.0
+      }
+    },
+    "GasVolume": 1,
+    "Conditions": {
+      "Chunks": {
+        "floatingToxin": {
+          "Name": "FLOATING_HAZARD",
+          "Meshes": [
+            {
+              "ScenePath": "res://src/microbe_stage/ToxinCloud.tscn",
+              "IsParticles": true
+            }
+          ],
+          "Density": 0.0001,
+          "DespawnMode": "Permanent",
+          "Radius": 2,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1000,
+          "Size": 0,
+          "Damages": 10,
+          "DeleteOnTouch": true,
+          "Compounds": {},
+          "DamageType": "toxin"
+        },
+        "ironSmallChunk": {
+          "Name": "SMALL_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IronRock1.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRock2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock2.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron3.tscn",
+              "ConvexShapePath": "res://assets/models/Iron3.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron4.tscn",
+              "ConvexShapePath": "res://assets/models/Iron4.shape"
+            }
+          ],
+          "Density": 0.00008,
+          "DespawnMode": "Dissolves",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 3,
+          "VentAmount": 0.1,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 15
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "ironBigChunk": {
+          "Name": "BIG_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/Iron5.tscn",
+              "ConvexShapePath": "res://assets/models/Iron5.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRockLarge2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRockLarge2.shape"
+            }
+          ],
+          "Density": 0.00005,
+          "DespawnMode": "Dissolves",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1400,
+          "Size": 100,
+          "VentAmount": 20,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 60000
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "marineSnow": {
+          "Name": "MARINE_SNOW",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/organelles/Oxytoxy.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/ToxinVacuole.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/organelles/Nucleus.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/Nucleus.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/organelles/Chloroplast.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/Chloroplast.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/organelles/OxytoxyProteins.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/OxytoxyProteins.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/organelles/Flagellum.tscn",
+              "SceneModelPath": "Armature_001/Skeleton3D/FlagellumMesh",
+              "ConvexShapePath": "res://assets/models/organelles/Flagellum.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/organelles/SlimeJet.tscn",
+              "SceneModelPath": "Armature/Skeleton3D/Mesh",
+              "ConvexShapePath": "res://assets/models/organelles/SlimeJet.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/organelles/Cilia.tscn",
+              "SceneModelPath": "Armature/Skeleton3D/CiliaMesh",
+              "ConvexShapePath": "res://assets/models/organelles/Cilia.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/organelles/Pilus.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/Pilus.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/organelles/Chemoplast.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/Chemoplast.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/organelles/NitrogenFixingPlastid.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/NitrogenFixingPlastid.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/organelles/Metabolosome.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/Metabolosome.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/organelles/Hydrogenase.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/Hydrogenase.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/organelles/Chromatophore.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/Chromatophore.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/organelles/Vacuole.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/Vacuole.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/organelles/Mitochondrion.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/Mitochondrion.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/organelles/ChemoSynthesizingProteins.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/ChemoSynthesizingProteins.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/organelles/Nitrogenase.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/Nitrogenase.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/organelles/Rusticyanin.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/Rusticyanin.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/organelles/Ferroplast.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/Ferroplast.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/organelles/Chemoreceptor.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/Chemoreceptor.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/organelles/Lysosome.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/Lysosome.shape"
+            }
+          ],
+          "Density": 0,
+          "DespawnMode": "Dissolves",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1000,
+          "Size": 2,
+          "Damages": 0,
+          "VentAmount": 1,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "ammonia": {
+              "Amount": 60
+            },
+            "phosphates": {
+              "Amount": 60
+            },
+            "glucose": {
+              "Amount": 120
+            }
+          }
+        },
+        "googlyEyeCell": {
+          "Name": "GOOGLY_EYE_CELL",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/easter_eggs/GooglyEyeCell.tscn",
+              "SceneModelPath": "Armature/Skeleton/Cube",
+              "SceneAnimationPath": "AnimationPlayer",
+              "PlayAnimation": true,
+              "MissingDefaultShaderSupport": true
+            }
+          ],
+          "Density": 1e-7,
+          "ChunkScale": 1,
+          "Size": 10,
+          "PhysicsDensity": 2000,
+          "Radius": 2,
+          "EasterEgg": true,
+          "Compounds": {
+            "glucose": {
+              "Amount": 1
+            }
+          }
+        }
+      },
+      "Compounds": {
+        "ammonia": {
+          "Amount": 200000,
+          "Density": 0.00006,
+          "Ambient": 0
+        },
+        "glucose": {
+          "Amount": 125000,
+          "Density": 0.00004,
+          "Ambient": 0
+        },
+        "phosphates": {
+          "Amount": 250000,
+          "Density": 0.00006,
+          "Ambient": 0
+        },
+        "hydrogensulfide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "oxygen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "carbondioxide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.12
+        },
+        "nitrogen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.6
+        },
+        "sunlight": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.01
+        },
+        "temperature": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 2
+        }
+      }
+    }
+  },
+  "coastal": {
+    "Name": "COASTAL",
+    "Background": "coastal",
+    "Panorama": "res://assets/textures/background/panoramas/Epipelagic.png",
+    "Icon": "res://assets/textures/gui/bevel/PatchShore.svg",
+    "Sunlight": {
+      "Colour": {
+        "r": 1,
+        "g": 0.992,
+        "b": 0.819,
+        "a": 1
+      },
+      "Energy": 1,
+      "Specular": 0.5,
+      "Shadows": true,
+      "Direction": {
+        "x": 0.25,
+        "y": -0.3,
+        "z": 0.75
+      }
+    },
+    "EnvironmentColour": {
+      "r": 0.298,
+      "g": 0.937,
+      "b": 0.909,
+      "a": 1
+    },
+    "WaterCurrents": {
+      "Speed": 4.0,
+      "Chaoticness": 6.0,
+      "InverseScale": 0.2,
+      "ParticleCount": 1500,
+      "UseTrails": true,
+      "Colour": {
+        "r": 0.434,
+        "g": 0.505,
+        "b": 0.498,
+        "a": 1.0
+      }
+    },
+    "CompoundCloudBrightness": 2.5,
+    "GasVolume": 1,
+    "TemperatureVarianceScale": 15,
+    "Conditions": {
+      "Chunks": {
+        "floatingToxin": {
+          "Name": "FLOATING_HAZARD",
+          "Meshes": [
+            {
+              "ScenePath": "res://src/microbe_stage/ToxinCloud.tscn",
+              "IsParticles": true
+            }
+          ],
+          "Density": 0.0001,
+          "DespawnMode": "Permanent",
+          "Radius": 2,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1000,
+          "Size": 0,
+          "Damages": 10,
+          "DeleteOnTouch": true,
+          "Compounds": {},
+          "DamageType": "toxin"
+        },
+        "ironSmallChunk": {
+          "Name": "SMALL_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IronRock1.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRock2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock2.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron3.tscn",
+              "ConvexShapePath": "res://assets/models/Iron3.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron4.tscn",
+              "ConvexShapePath": "res://assets/models/Iron4.shape"
+            }
+          ],
+          "Density": 0.00008,
+          "DespawnMode": "Dissolves",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 3,
+          "VentAmount": 0.1,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 15
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "ironBigChunk": {
+          "Name": "BIG_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/Iron5.tscn",
+              "ConvexShapePath": "res://assets/models/Iron5.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRockLarge2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRockLarge2.shape"
+            }
+          ],
+          "Density": 0.00005,
+          "DespawnMode": "Dissolves",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1400,
+          "Size": 100,
+          "VentAmount": 20,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 60000
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "phosphateSmallChunk": {
+          "Name": "SMALL_PHOSPHATE_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkApatiteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkApatiteSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkStruviteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkStruviteSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkStruviteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkStruviteSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkStruviteSmall2.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkStruviteSmall2.shape"
+            }
+          ],
+          "Density": 0.00005,
+          "DespawnMode": "Dissolves",
+          "Radius": 3,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2100,
+          "Size": 8,
+          "VentAmount": 0.3,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 50
+            }
+          }
+        },
+        "phosphateBigChunk": {
+          "Name": "BIG_PHOSPHATE_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkStruviteLarge.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkStruviteLarge.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkApatiteLarge1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkApatiteLarge1.shape"
+            }
+          ],
+          "Density": 0.000004,
+          "DespawnMode": "Dissolves",
+          "Radius": 6,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2100,
+          "Size": 65,
+          "VentAmount": 6,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 15000
+            }
+          }
+        },
+        "googlyEyeCell": {
+          "Name": "GOOGLY_EYE_CELL",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/easter_eggs/GooglyEyeCell.tscn",
+              "SceneModelPath": "Armature/Skeleton/Cube",
+              "SceneAnimationPath": "AnimationPlayer",
+              "PlayAnimation": true,
+              "MissingDefaultShaderSupport": true
+            }
+          ],
+          "Density": 1e-7,
+          "ChunkScale": 1,
+          "Size": 10,
+          "PhysicsDensity": 2000,
+          "Radius": 2,
+          "EasterEgg": true,
+          "Compounds": {
+            "glucose": {
+              "Amount": 1
+            }
+          }
+        }
+      },
+      "Compounds": {
+        "ammonia": {
+          "Amount": 200000,
+          "Density": 0.00006,
+          "Ambient": 0
+        },
+        "glucose": {
+          "Amount": 125000,
+          "Density": 0.00004,
+          "Ambient": 0
+        },
+        "phosphates": {
+          "Amount": 250000,
+          "Density": 0.00006,
+          "Ambient": 0
+        },
+        "hydrogensulfide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "oxygen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "carbondioxide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.09
+        },
+        "nitrogen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.6
+        },
+        "sunlight": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 1
+        },
+        "temperature": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 17
+        }
+      }
+    },
+    "Terrain": {
+      "MinClusters": 1,
+      "MaxClusters": 5,
+      "PotentialClusters": [
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "ClayTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk1.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 3
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "ClayTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk2.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": 8,
+                    "y": -4,
+                    "z": -11
+                  },
+                  "RandomRotation": "Slight"
+                },
+                {
+                  "Visuals": "ClayTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk2.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": -5,
+                    "y": -3,
+                    "z": 11
+                  },
+                  "RandomRotation": "Slight"
+                },
+                {
+                  "Visuals": "ClayTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk1.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": 11,
+                    "y": -1,
+                    "z": 13
+                  },
+                  "RandomRotation": "Slight"
+                },
+                {
+                  "Visuals": "ClayTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk1.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": -7,
+                    "y": 0,
+                    "z": -8
+                  },
+                  "RandomRotation": "Yaw"
+                }
+              ],
+              "RandomRotation": "Disabled"
+            },
+            {
+              "RelativePosition": {
+                "x": 21,
+                "y": -6,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "QuartzTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk2.shape",
+                  "Radius": 10,
+                  "RelativePosition": {
+                    "x": 2,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ],
+              "RandomRotation": "Yaw"
+            }
+          ],
+          "RandomRotation": "Yaw"
+        },
+        {
+          "RelativeChance": 2,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "ClayTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk1.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": -11,
+                    "y": 0,
+                    "z": 1
+                  },
+                  "RandomRotation": "Slight"
+                },
+                {
+                  "Visuals": "ClayTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk2.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": 6,
+                    "y": -7,
+                    "z": -12
+                  },
+                  "RandomRotation": "Slight"
+                },
+                {
+                  "Visuals": "ClayTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk2.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": 2,
+                    "y": 8,
+                    "z": -6
+                  },
+                  "RandomRotation": "Slight"
+                },
+                {
+                  "Visuals": "ClayTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk2.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": -3,
+                    "y": -5,
+                    "z": 11
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "ClayTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk1.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": 11,
+                    "y": -1,
+                    "z": 13
+                  },
+                  "RandomRotation": "Yaw"
+                }
+              ],
+              "RandomRotation": "Yaw"
+            }
+          ],
+          "RandomRotation": "Yaw"
+        },
+        {
+          "RelativeChance": 5,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "ClayTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk2.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Slight"
+                },
+                {
+                  "Visuals": "ClayTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk1.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": 40,
+                    "y": -1,
+                    "z": 3
+                  },
+                  "RandomRotation": "Slight"
+                }
+              ],
+              "RandomRotation": "Disabled"
+            }
+          ],
+          "RandomRotation": "Yaw"
+        },
+        {
+          "RelativeChance": 2,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "ClayTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk2.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 2,
+                    "z": 0
+                  },
+                  "RandomRotation": "Slight"
+                },
+                {
+                  "Visuals": "ClayTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk2.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": -2,
+                    "y": -10,
+                    "z": -0.5
+                  },
+                  "RandomRotation": "Slight"
+                }
+              ],
+              "RandomRotation": "Yaw"
+            }
+          ],
+          "RandomRotation": "Disabled"
+        },
+        {
+          "RelativeChance": 4,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "CalciteTerrainChunk1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/CalciteTerrainChunk1.shape",
+                  "Radius": 14.8,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                },
+                {
+                  "Visuals": "CalciteTerrainChunk2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/CalciteTerrainChunk2.shape",
+                  "Radius": 14.8,
+                  "RelativePosition": {
+                    "x": 10,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ],
+              "RandomRotation": "Disabled"
+            }
+          ],
+          "RandomRotation": "Yaw"
+        },
+        {
+          "RelativeChance": 5,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "CalciteTerrainChunk1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/CalciteTerrainChunk1.shape",
+                  "Radius": 14.8,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ],
+              "RandomRotation": "Disabled"
+            }
+          ],
+          "RandomRotation": "Disabled"
+        },
+        {
+          "RelativeChance": 3,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "QuartzTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk1.shape",
+                  "Radius": 12,
+                  "RelativePosition": {
+                    "x": -3,
+                    "y": 0,
+                    "z": 11
+                  },
+                  "RandomRotation": "Slight"
+                },
+                {
+                  "Visuals": "QuartzTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk2.shape",
+                  "Radius": 10,
+                  "RelativePosition": {
+                    "x": 11,
+                    "y": -5,
+                    "z": 13
+                  },
+                  "RandomRotation": "Slight"
+                }
+              ],
+              "RandomRotation": "Slight"
+            }
+          ],
+          "RandomRotation": "Disabled"
+        },
+        {
+          "RelativeChance": 5,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 40,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "QuartzTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk2.shape",
+                  "Radius": 10,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ],
+              "RandomRotation": "Disabled"
+            }
+          ],
+          "RandomRotation": "Disabled"
+        },
+        {
+          "RelativeChance": 5,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 40,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "QuartzTerrain3",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk3.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ],
+              "RandomRotation": "Disabled"
+            }
+          ],
+          "RandomRotation": "Disabled"
+        }
+      ]
+    }
+  },
+  "underwater_cave": {
+    "Name": "UNDERWATERCAVE",
+    "Background": "cave",
+    "Panorama": "res://assets/textures/background/panoramas/Cave.png",
+    "Icon": "res://assets/textures/gui/bevel/PatchCave.svg",
+    "Sunlight": {
+      "Colour": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "Energy": 0.4,
+      "Specular": 0.5,
+      "Shadows": true,
+      "Direction": {
+        "x": 0.25,
+        "y": -0.3,
+        "z": 0.75
+      }
+    },
+    "EnvironmentColour": {
+      "r": 0.035,
+      "g": 0.035,
+      "b": 0.078,
+      "a": 1
+    },
+    "WaterCurrents": {
+      "Speed": 0.5,
+      "Chaoticness": 0.01,
+      "InverseScale": 1.0,
+      "ParticleCount": 1000,
+      "Colour": {
+        "r": 0.544,
+        "g": 0.592,
+        "b": 0.881,
+        "a": 1.0
+      }
+    },
+    "GasVolume": 1,
+    "Conditions": {
+      "Chunks": {
+        "floatingToxin": {
+          "Name": "FLOATING_HAZARD",
+          "Meshes": [
+            {
+              "ScenePath": "res://src/microbe_stage/ToxinCloud.tscn",
+              "IsParticles": true
+            }
+          ],
+          "Density": 0.0001,
+          "DespawnMode": "Permanent",
+          "Radius": 2,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1000,
+          "Size": 0,
+          "Damages": 10,
+          "DeleteOnTouch": true,
+          "Compounds": {},
+          "DamageType": "toxin"
+        },
+        "ironSmallChunk": {
+          "Name": "SMALL_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IronRock1.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRock2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock2.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron3.tscn",
+              "ConvexShapePath": "res://assets/models/Iron3.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron4.tscn",
+              "ConvexShapePath": "res://assets/models/Iron4.shape"
+            }
+          ],
+          "Density": 0.0001,
+          "DespawnMode": "Dissolves",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 3,
+          "VentAmount": 0.1,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 15
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "ironBigChunk": {
+          "Name": "BIG_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/Iron5.tscn",
+              "ConvexShapePath": "res://assets/models/Iron5.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRockLarge2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRockLarge2.shape"
+            }
+          ],
+          "Density": 0.0001,
+          "DespawnMode": "Dissolves",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1400,
+          "Size": 100,
+          "VentAmount": 20,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 60000
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "sulfurSmallChunk": {
+          "Name": "SMALL_SULFUR_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/SulfurChunkSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/SulfurChunkAluniteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkAluniteSmall1.shape"
+            }
+          ],
+          "Density": 0.00006,
+          "DespawnMode": "Dissolves",
+          "Radius": 3,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2500,
+          "Size": 10,
+          "VentAmount": 0.7,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "hydrogensulfide": {
+              "Amount": 60
+            }
+          }
+        },
+        "sulfurMediumChunk": {
+          "Name": "MEDIUM_SULFUR_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/SulfurChunkAluniteMedium1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkAluniteMedium1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/SulfurChunkAluniteMedium2.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkAluniteMedium2.shape"
+            }
+          ],
+          "Density": 0.000016,
+          "DespawnMode": "Dissolves",
+          "Radius": 7,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1500,
+          "Size": 55,
+          "VentAmount": 1.6,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "hydrogensulfide": {
+              "Amount": 4000
+            }
+          }
+        },
+        "sulfurLargeChunk": {
+          "Name": "LARGE_SULFUR_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/SulfurChunkAluniteLarge1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkAluniteLarge1.shape"
+            }
+          ],
+          "Density": 0.000004,
+          "DespawnMode": "Dissolves",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1500,
+          "Size": 100,
+          "VentAmount": 8,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "hydrogensulfide": {
+              "Amount": 16000
+            }
+          }
+        },
+        "phosphateSmallChunk": {
+          "Name": "SMALL_PHOSPHATE_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkApatiteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkApatiteSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkApatiteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkApatiteSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkStruviteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkStruviteSmall1.shape"
+            }
+          ],
+          "Density": 0.0001,
+          "DespawnMode": "Dissolves",
+          "Radius": 3,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2100,
+          "Size": 8,
+          "VentAmount": 0.3,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 50
+            }
+          }
+        },
+        "phosphateBigChunk": {
+          "Name": "BIG_PHOSPHATE_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkApatiteLarge1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkApatiteLarge1.shape"
+            }
+          ],
+          "Density": 0.00001,
+          "DespawnMode": "Dissolves",
+          "Radius": 6,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2100,
+          "Size": 65,
+          "VentAmount": 8,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 15000
+            }
+          }
+        },
+        "radioactiveChunk": {
+          "Name": "RADIOACTIVE_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/RadioactiveChunk1.tscn",
+              "ConvexShapePath": "res://assets/models/RadioactiveChunk1.shape"
+            }
+          ],
+          "Density": 0.000025,
+          "DespawnMode": "Timed",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2500,
+          "Size": 0,
+          "VentAmount": 0,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "LifetimeOverride": 300,
+          "Compounds": {
+            "radiation": {
+              "Amount": 10000
+            }
+          }
+        },
+        "googlyEyeCell": {
+          "Name": "GOOGLY_EYE_CELL",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/easter_eggs/GooglyEyeCell.tscn",
+              "SceneModelPath": "Armature/Skeleton/Cube",
+              "SceneAnimationPath": "AnimationPlayer",
+              "PlayAnimation": true,
+              "MissingDefaultShaderSupport": true
+            }
+          ],
+          "Density": 1e-7,
+          "ChunkScale": 1,
+          "Size": 10,
+          "PhysicsDensity": 2000,
+          "Radius": 2,
+          "EasterEgg": true,
+          "Compounds": {
+            "glucose": {
+              "Amount": 1
+            }
+          }
+        }
+      },
+      "Compounds": {
+        "ammonia": {
+          "Amount": 200000,
+          "Density": 0.00006,
+          "Ambient": 0
+        },
+        "glucose": {
+          "Amount": 125000,
+          "Density": 0.00004,
+          "Ambient": 0
+        },
+        "phosphates": {
+          "Amount": 250000,
+          "Density": 0.00008,
+          "Ambient": 0
+        },
+        "hydrogensulfide": {
+          "Amount": 200000,
+          "Density": 0.00004,
+          "Ambient": 0
+        },
+        "oxygen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "carbondioxide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.15
+        },
+        "nitrogen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.6
+        },
+        "sunlight": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "temperature": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 23
+        }
+      }
+    },
+    "Terrain": {
+      "MinClusters": 4,
+      "MaxClusters": 8,
+      "PotentialClusters": [
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "CalciteTerrainChunk1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/CalciteTerrainChunk1.shape",
+                  "Radius": 14.8,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "CalciteTerrainChunk2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/CalciteTerrainChunk2.shape",
+                  "Radius": 16.1,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "BasaltTerrainChunk1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/BasaltTerrainChunk1.shape",
+                  "Radius": 10.0,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Yaw"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "BasaltTerrainChunk2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/BasaltTerrainChunk2.shape",
+                  "Radius": 13.0,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Yaw"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "ice_shelf": {
+    "Name": "ICESHELF",
+    "Background": "iceshelf",
+    "Panorama": "res://assets/textures/background/panoramas/PolarSea.png",
+    "Icon": "res://assets/textures/gui/bevel/PatchIceShelf.svg",
+    "Sunlight": {
+      "Colour": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "Energy": 0.4,
+      "Specular": 0.5,
+      "Shadows": true,
+      "Direction": {
+        "x": 0.25,
+        "y": -0.3,
+        "z": 0.75
+      }
+    },
+    "EnvironmentColour": {
+      "r": 0.243,
+      "g": 0.306,
+      "b": 0.357,
+      "a": 1
+    },
+    "WaterCurrents": {
+      "Speed": 1.0,
+      "Chaoticness": 0.75,
+      "InverseScale": 1.0,
+      "ParticleCount": 900
+    },
+    "ActiveMusicContexts": [
+      "PatchIceShelf"
+    ],
+    "CompoundCloudBrightness": 1.1,
+    "GasVolume": 1,
+    "Conditions": {
+      "Chunks": {
+        "floatingToxin": {
+          "Name": "FLOATING_HAZARD",
+          "Meshes": [
+            {
+              "ScenePath": "res://src/microbe_stage/ToxinCloud.tscn",
+              "IsParticles": true
+            }
+          ],
+          "Density": 0.000005,
+          "DespawnMode": "Permanent",
+          "Radius": 2,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1000,
+          "Size": 0,
+          "Damages": 10,
+          "DeleteOnTouch": true,
+          "Compounds": {},
+          "DamageType": "toxin"
+        },
+        "iceShard": {
+          "Name": "ICESHARD",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/Iceshard1.tscn",
+              "ConvexShapePath": "res://assets/models/Iceshard1.shape"
+            }
+          ],
+          "Density": 0.00006,
+          "DespawnMode": "Permanent",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 500,
+          "Damages": 10,
+          "DeleteOnTouch": true,
+          "Compounds": {},
+          "DamageType": "ice"
+        },
+        "iceChunkSmall": {
+          "Name": "ICE_CHUNK_SMALL",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IceChunkSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/IceChunkSmall1.shape",
+              "MissingDefaultShaderSupport": true
+            },
+            {
+              "ScenePath": "res://assets/models/IceChunkSmall2.tscn",
+              "ConvexShapePath": "res://assets/models/IceChunkSmall2.shape",
+              "MissingDefaultShaderSupport": true
+            }
+          ],
+          "Density": 0.00009,
+          "DespawnMode": "Timed",
+          "Radius": 2,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 1000,
+          "Damages": 30,
+          "DeleteOnTouch": false,
+          "Compounds": {},
+          "DamageType": "ice"
+        },
+        "iceChunkBig": {
+          "Name": "ICE_CHUNK_BIG",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IceChunkLarge1.tscn",
+              "ConvexShapePath": "res://assets/models/IceChunkLarge1.shape",
+              "MissingDefaultShaderSupport": true
+            },
+            {
+              "ScenePath": "res://assets/models/IceChunkLarge2.tscn",
+              "ConvexShapePath": "res://assets/models/IceChunkLarge2.shape",
+              "MissingDefaultShaderSupport": true
+            },
+            {
+              "ScenePath": "res://assets/models/IceChunkLarge3.tscn",
+              "ConvexShapePath": "res://assets/models/IceChunkLarge3.shape",
+              "MissingDefaultShaderSupport": true
+            }
+          ],
+          "Density": 0.00005,
+          "DespawnMode": "Timed",
+          "Radius": 6,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 1200,
+          "Damages": 30,
+          "DeleteOnTouch": false,
+          "Compounds": {},
+          "DamageType": "ice"
+        },
+        "iceSnowflakeBig": {
+          "Name": "ICE_SNOWFLAKE_BIG",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IceSnowflakeChunk1.tscn",
+              "ConvexShapePath": "res://assets/models/IceSnowflakeChunk1Shape.json",
+              "MissingDefaultShaderSupport": true
+            },
+            {
+              "ScenePath": "res://assets/models/IceSnowflakeChunk2.tscn",
+              "ConvexShapePath": "res://assets/models/IceSnowflakeChunk2.shape",
+              "MissingDefaultShaderSupport": true
+            },
+            {
+              "ScenePath": "res://assets/models/IceSnowflakeChunk3.tscn",
+              "ConvexShapePath": "res://assets/models/IceSnowflakeChunk3Shape.json",
+              "MissingDefaultShaderSupport": true
+            }
+          ],
+          "Density": 0.00007,
+          "DespawnMode": "Timed",
+          "Radius": 40,
+          "ChunkScale": 1,
+          "PhysicsDensity": 10000,
+          "Size": 1200,
+          "Damages": 45,
+          "DeleteOnTouch": false,
+          "Compounds": {},
+          "DamageType": "ice"
+        },
+        "iceSnowflake": {
+          "Name": "SNOWFLAKE",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IceChunkSnowflake.tscn",
+              "ConvexShapePath": "res://assets/models/IceChunkSnowflake.shape"
+            }
+          ],
+          "Density": 0.000001,
+          "DespawnMode": "Dissolves",
+          "Radius": 6,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 1500,
+          "VentAmount": 0.01,
+          "Damages": 30,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 0.6
+            }
+          },
+          "DamageType": "ice"
+        },
+        "ironSmallChunk": {
+          "Name": "SMALL_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IronRock1.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRock2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock2.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron3.tscn",
+              "ConvexShapePath": "res://assets/models/Iron3.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron4.tscn",
+              "ConvexShapePath": "res://assets/models/Iron4.shape"
+            }
+          ],
+          "Density": 0.00007,
+          "DespawnMode": "Dissolves",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 3,
+          "VentAmount": 0.1,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 15
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "ironBigChunk": {
+          "Name": "BIG_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/Iron5.tscn",
+              "ConvexShapePath": "res://assets/models/Iron5.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRockLarge2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRockLarge2.shape"
+            }
+          ],
+          "Density": 0.000015,
+          "DespawnMode": "Dissolves",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1400,
+          "Size": 100,
+          "VentAmount": 20,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 60000
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "googlyEyeCell": {
+          "Name": "GOOGLY_EYE_CELL",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/easter_eggs/GooglyEyeCell.tscn",
+              "SceneModelPath": "Armature/Skeleton/Cube",
+              "SceneAnimationPath": "AnimationPlayer",
+              "PlayAnimation": true,
+              "MissingDefaultShaderSupport": true
+            }
+          ],
+          "Density": 1e-7,
+          "ChunkScale": 1,
+          "Size": 10,
+          "PhysicsDensity": 2000,
+          "Radius": 2,
+          "EasterEgg": true,
+          "Compounds": {
+            "glucose": {
+              "Amount": 1
+            }
+          }
+        }
+      },
+      "Compounds": {
+        "ammonia": {
+          "Amount": 200000,
+          "Density": 0.00006,
+          "Ambient": 0
+        },
+        "glucose": {
+          "Amount": 125000,
+          "Density": 0.00004,
+          "Ambient": 0
+        },
+        "phosphates": {
+          "Amount": 250000,
+          "Density": 0.00006,
+          "Ambient": 0
+        },
+        "hydrogensulfide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "oxygen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "carbondioxide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.08
+        },
+        "nitrogen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.6
+        },
+        "sunlight": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.5
+        },
+        "temperature": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": -1
+        }
+      }
+    }
+  },
+  "estuary": {
+    "Name": "ESTUARY",
+    "Background": "estuary",
+    "Panorama": "res://assets/textures/background/panoramas/Estuary.png",
+    "Icon": "res://assets/textures/gui/bevel/PatchEstuary.svg",
+    "Sunlight": {
+      "Colour": {
+        "r": 0.882,
+        "g": 0.552,
+        "b": 0.298,
+        "a": 1
+      },
+      "Energy": 1,
+      "Specular": 0.5,
+      "Shadows": true,
+      "Direction": {
+        "x": 0.25,
+        "y": -0.3,
+        "z": 0.75
+      }
+    },
+    "WaterCurrents": {
+      "Speed": 3.0,
+      "Chaoticness": 0.05,
+      "InverseScale": 0.2,
+      "ParticleCount": 1500,
+      "UseTrails": true,
+      "Colour": {
+        "r": 0.434,
+        "g": 0.505,
+        "b": 0.498,
+        "a": 1.0
+      }
+    },
+    "EnvironmentColour": {
+      "r": 0.684,
+      "g": 0.725,
+      "b": 0.596,
+      "a": 1
+    },
+    "CompoundCloudBrightness": 2.5,
+    "GasVolume": 1,
+    "TemperatureVarianceScale": 18,
+    "Conditions": {
+      "Chunks": {
+        "floatingToxin": {
+          "Name": "FLOATING_HAZARD",
+          "Meshes": [
+            {
+              "ScenePath": "res://src/microbe_stage/ToxinCloud.tscn",
+              "IsParticles": true
+            }
+          ],
+          "Density": 0.0001,
+          "DespawnMode": "Permanent",
+          "Radius": 2,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1000,
+          "Size": 0,
+          "Damages": 10,
+          "DeleteOnTouch": true,
+          "Compounds": {},
+          "DamageType": "toxin"
+        },
+        "ironSmallChunk": {
+          "Name": "SMALL_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IronRock1.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRock2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock2.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron3.tscn",
+              "ConvexShapePath": "res://assets/models/Iron3.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron4.tscn",
+              "ConvexShapePath": "res://assets/models/Iron4.shape"
+            }
+          ],
+          "Density": 0.00006,
+          "DespawnMode": "Dissolves",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 3,
+          "VentAmount": 0.1,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 15
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "ironBigChunk": {
+          "Name": "BIG_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/Iron5.tscn",
+              "ConvexShapePath": "res://assets/models/Iron5.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRockLarge2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRockLarge2.shape"
+            }
+          ],
+          "Density": 0.00005,
+          "DespawnMode": "Dissolves",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1400,
+          "Size": 100,
+          "VentAmount": 20,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 60000
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "sulfurSmallChunk": {
+          "Name": "SMALL_SULFUR_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/SulfurChunkAluniteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkAluniteSmall1.shape"
+            }
+          ],
+          "Density": 0.00002,
+          "DespawnMode": "Dissolves",
+          "Radius": 3,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2500,
+          "Size": 10,
+          "VentAmount": 0.7,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "hydrogensulfide": {
+              "Amount": 60
+            }
+          }
+        },
+        "sulfurMediumChunk": {
+          "Name": "MEDIUM_SULFUR_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/SulfurChunkAluniteMedium1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkAluniteMedium1.shape"
+            }
+          ],
+          "Density": 0.000005,
+          "DespawnMode": "Dissolves",
+          "Radius": 7,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1500,
+          "Size": 55,
+          "VentAmount": 1.6,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "hydrogensulfide": {
+              "Amount": 4000
+            }
+          }
+        },
+        "phosphateSmallChunk": {
+          "Name": "SMALL_PHOSPHATE_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkApatiteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkApatiteSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkApatiteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkApatiteSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkStruviteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkStruviteSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkStruviteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkStruviteSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkStruviteSmall2.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkStruviteSmall2.shape"
+            }
+          ],
+          "Density": 0.00007,
+          "DespawnMode": "Dissolves",
+          "Radius": 3,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2100,
+          "Size": 8,
+          "VentAmount": 0.3,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 50
+            }
+          }
+        },
+        "phosphateBigChunk": {
+          "Name": "BIG_PHOSPHATE_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkStruviteLarge.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkStruviteLarge.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkApatiteLarge1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkApatiteLarge1.shape"
+            }
+          ],
+          "Density": 0.000006,
+          "DespawnMode": "Dissolves",
+          "Radius": 6,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2100,
+          "Size": 65,
+          "VentAmount": 8,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 15000
+            }
+          }
+        },
+        "googlyEyeCell": {
+          "Name": "GOOGLY_EYE_CELL",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/easter_eggs/GooglyEyeCell.tscn",
+              "SceneModelPath": "Armature/Skeleton/Cube",
+              "SceneAnimationPath": "AnimationPlayer",
+              "PlayAnimation": true,
+              "MissingDefaultShaderSupport": true
+            }
+          ],
+          "Density": 1e-7,
+          "ChunkScale": 1,
+          "Size": 10,
+          "PhysicsDensity": 2000,
+          "Radius": 2,
+          "EasterEgg": true,
+          "Compounds": {
+            "glucose": {
+              "Amount": 1
+            }
+          }
+        }
+      },
+      "Compounds": {
+        "ammonia": {
+          "Amount": 200000,
+          "Density": 0.00006,
+          "Ambient": 0
+        },
+        "glucose": {
+          "Amount": 125000,
+          "Density": 0.00004,
+          "Ambient": 0
+        },
+        "phosphates": {
+          "Amount": 250000,
+          "Density": 0.00006,
+          "Ambient": 0
+        },
+        "hydrogensulfide": {
+          "Amount": 25000,
+          "Density": 0.00003,
+          "Ambient": 0
+        },
+        "oxygen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "carbondioxide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.08
+        },
+        "nitrogen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.6
+        },
+        "sunlight": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 1
+        },
+        "temperature": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 17
+        }
+      }
+    },
+    "Terrain": {
+      "MinClusters": 1,
+      "MaxClusters": 5,
+      "PotentialClusters": [
+        {
+          "RelativeChance": 3,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "ClayTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk1.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 3,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "ClayTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk2.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 2,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "QuartzTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk1.shape",
+                  "Radius": 12,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 2,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "QuartzTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk2.shape",
+                  "Radius": 10,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "QuartzTerrain3",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk3.shape",
+                  "Radius": 13.1,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "seafloor": {
+    "Name": "SEA_FLOOR",
+    "Background": "seafloor",
+    "Panorama": "res://assets/textures/background/panoramas/Abyssopelagic.png",
+    "Icon": "res://assets/textures/gui/bevel/PatchAbyssFloor.svg",
+    "Sunlight": {
+      "Colour": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      },
+      "Energy": 0.05,
+      "Specular": 0.4,
+      "Shadows": true,
+      "Direction": {
+        "x": 0.25,
+        "y": -0.3,
+        "z": 0.75
+      }
+    },
+    "EnvironmentColour": {
+      "r": 0.039,
+      "g": 0.114,
+      "b": 0.133,
+      "a": 1
+    },
+    "WaterCurrents": {
+      "Speed": 1.5,
+      "Chaoticness": 0.75,
+      "InverseScale": 0.5,
+      "ParticleCount": 900,
+      "Colour": {
+        "r": 0.45,
+        "g": 0.7,
+        "b": 0.9,
+        "a": 1.0
+      }
+    },
+    "GasVolume": 1,
+    "Conditions": {
+      "Chunks": {
+        "floatingToxin": {
+          "Name": "FLOATING_HAZARD",
+          "Meshes": [
+            {
+              "ScenePath": "res://src/microbe_stage/ToxinCloud.tscn",
+              "IsParticles": true
+            }
+          ],
+          "Density": 0.0001,
+          "DespawnMode": "Permanent",
+          "Radius": 2,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1000,
+          "Size": 0,
+          "Damages": 10,
+          "DeleteOnTouch": true,
+          "Compounds": {},
+          "DamageType": "toxin"
+        },
+        "ironSmallChunk": {
+          "Name": "SMALL_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IronRock1.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRock2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock2.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron3.tscn",
+              "ConvexShapePath": "res://assets/models/Iron3.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron4.tscn",
+              "ConvexShapePath": "res://assets/models/Iron4.shape"
+            }
+          ],
+          "Density": 0.00005,
+          "DespawnMode": "Dissolves",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 3,
+          "VentAmount": 0.1,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 15
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "ironBigChunk": {
+          "Name": "BIG_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/Iron5.tscn",
+              "ConvexShapePath": "res://assets/models/Iron5.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRockLarge2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRockLarge2.shape"
+            }
+          ],
+          "Density": 0.00005,
+          "DespawnMode": "Dissolves",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1400,
+          "Size": 100,
+          "VentAmount": 20,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 60000
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "sulfurSmallChunk": {
+          "Name": "SMALL_SULFUR_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/SulfurChunkSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/SulfurChunkAluniteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkAluniteSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/SulfurChunkAluniteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkAluniteSmall1.shape"
+            }
+          ],
+          "Density": 0.00004,
+          "DespawnMode": "Dissolves",
+          "Radius": 3,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2500,
+          "Size": 10,
+          "VentAmount": 0.7,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "hydrogensulfide": {
+              "Amount": 60
+            }
+          }
+        },
+        "sulfurMediumChunk": {
+          "Name": "MEDIUM_SULFUR_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/SulfurChunkAluniteMedium1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkAluniteMedium1.shape"
+            }
+          ],
+          "Density": 0.000014,
+          "DespawnMode": "Dissolves",
+          "Radius": 7,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1500,
+          "Size": 55,
+          "VentAmount": 1.6,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "hydrogensulfide": {
+              "Amount": 4000
+            }
+          }
+        },
+        "sulfurLargeChunk": {
+          "Name": "LARGE_SULFUR_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/SulfurChunkAluniteLarge1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkAluniteLarge1.shape"
+            }
+          ],
+          "Density": 0.000003,
+          "DespawnMode": "Dissolves",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1500,
+          "Size": 100,
+          "VentAmount": 8,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "hydrogensulfide": {
+              "Amount": 16000
+            }
+          }
+        },
+        "phosphateSmallChunk": {
+          "Name": "SMALL_PHOSPHATE_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkApatiteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkApatiteSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkStruviteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkStruviteSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkStruviteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkStruviteSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkStruviteSmall2.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkStruviteSmall2.shape"
+            }
+          ],
+          "Density": 0.0001,
+          "DespawnMode": "Dissolves",
+          "Radius": 3,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2100,
+          "Size": 8,
+          "VentAmount": 0.3,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 50
+            }
+          }
+        },
+        "phosphateBigChunk": {
+          "Name": "BIG_PHOSPHATE_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkStruviteLarge.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkStruviteLarge.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkApatiteLarge1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkApatiteLarge1.shape"
+            }
+          ],
+          "Density": 0.00001,
+          "DespawnMode": "Dissolves",
+          "Radius": 6,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2100,
+          "Size": 65,
+          "VentAmount": 8,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 15000
+            }
+          }
+        },
+        "marineSnow": {
+          "Name": "MARINE_SNOW",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/organelles/Hydrogenase.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/Hydrogenase.shape"
+            }
+          ],
+          "Density": 0,
+          "DespawnMode": "Dissolves",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1000,
+          "Size": 2,
+          "Damages": 0,
+          "VentAmount": 1,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "ammonia": {
+              "Amount": 60
+            },
+            "phosphates": {
+              "Amount": 60
+            },
+            "glucose": {
+              "Amount": 120
+            }
+          }
+        },
+        "googlyEyeCell": {
+          "Name": "GOOGLY_EYE_CELL",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/easter_eggs/GooglyEyeCell.tscn",
+              "SceneModelPath": "Armature/Skeleton/Cube",
+              "SceneAnimationPath": "AnimationPlayer",
+              "PlayAnimation": true,
+              "MissingDefaultShaderSupport": true
+            }
+          ],
+          "Density": 1e-7,
+          "ChunkScale": 1,
+          "Size": 10,
+          "PhysicsDensity": 2000,
+          "Radius": 2,
+          "EasterEgg": true,
+          "Compounds": {
+            "glucose": {
+              "Amount": 1
+            }
+          }
+        }
+      },
+      "Compounds": {
+        "ammonia": {
+          "Amount": 200000,
+          "Density": 0.00006,
+          "Ambient": 0
+        },
+        "glucose": {
+          "Amount": 125000,
+          "Density": 0.00004,
+          "Ambient": 0
+        },
+        "phosphates": {
+          "Amount": 250000,
+          "Density": 0.00006,
+          "Ambient": 0
+        },
+        "hydrogensulfide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "oxygen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "carbondioxide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.16
+        },
+        "nitrogen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.6
+        },
+        "sunlight": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "temperature": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 4
+        }
+      }
+    },
+    "Terrain": {
+      "MinClusters": 0,
+      "MaxClusters": 5,
+      "PotentialClusters": [
+        {
+          "RelativeChance": 2,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "QuartzTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk1.shape",
+                  "Radius": 12,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 2,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "QuartzTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk2.shape",
+                  "Radius": 10,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "QuartzTerrain3",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/QuartzTerrainChunk3.shape",
+                  "Radius": 13.1,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "BasaltTerrainChunk1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/BasaltTerrainChunk1.shape",
+                  "Radius": 10.0,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Yaw"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "BasaltTerrainChunk2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/BasaltTerrainChunk2.shape",
+                  "Radius": 13.0,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Yaw"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "GabbroTerrainChunk1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/GabbroTerrainChunk1.shape",
+                  "Radius": 17.5,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Yaw"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "GabbroTerrainChunk2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/GabbroTerrainChunk2.shape",
+                  "Radius": 14.1,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Yaw"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "ClayTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk1.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "ClayTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ClayTerrainChunk2.shape",
+                  "Radius": 13,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "banana": {
+    "Name": "COASTAL",
+    "Background": "banana",
+    "Panorama": "res://assets/textures/background/panoramas/Epipelagic.png",
+    "Icon": "res://assets/models/easter_eggs/PatchBanana.svg",
+    "Sunlight": {
+      "Colour": {
+        "r": 1,
+        "g": 0.9,
+        "b": 0.3,
+        "a": 1
+      },
+      "Energy": 1,
+      "Specular": 0.5,
+      "Shadows": true,
+      "Direction": {
+        "x": 0.25,
+        "y": -0.3,
+        "z": 0.75
+      }
+    },
+    "EnvironmentColour": {
+      "r": 0.841,
+      "g": 0.765,
+      "b": 0.406,
+      "a": 1
+    },
+    "WaterCurrents": {
+      "Speed": 4.0,
+      "Chaoticness": 6.0,
+      "InverseScale": 0.4,
+      "ParticleCount": 1500,
+      "UseTrails": true,
+      "Colour": {
+        "r": 0.434,
+        "g": 0.505,
+        "b": 0.498,
+        "a": 1.0
+      }
+    },
+    "CompoundCloudBrightness": 2.2,
+    "GasVolume": 1,
+    "Conditions": {
+      "Chunks": {
+        "floatingToxin": {
+          "Name": "FLOATING_HAZARD",
+          "Meshes": [
+            {
+              "ScenePath": "res://src/microbe_stage/ToxinCloud.tscn",
+              "IsParticles": true
+            }
+          ],
+          "Density": 0.00007,
+          "DespawnMode": "Permanent",
+          "Radius": 2,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1000,
+          "Size": 10000,
+          "Damages": 10,
+          "DeleteOnTouch": true,
+          "Compounds": {},
+          "DamageType": "toxin"
+        },
+        "ironSmallChunkBanana": {
+          "Name": "SMALL_IRON_CHUNK_BANANA",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/easter_eggs/IronRockLittleBanana.tscn",
+              "ConvexShapePath": "res://assets/models/easter_eggs/LittleBanana.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/easter_eggs/IronRockLittleBanana.tscn",
+              "ConvexShapePath": "res://assets/models/easter_eggs/LittleBanana.shape"
+            }
+          ],
+          "Density": 0.00008,
+          "DespawnMode": "Dissolves",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 3,
+          "VentAmount": 0.1,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 15
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "ironBigChunkBanana": {
+          "Name": "BIG_IRON_CHUNK_BANANA",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/easter_eggs/IronRockBigBanana.tscn",
+              "ConvexShapePath": "res://assets/models/easter_eggs/BigBanana.shape"
+            }
+          ],
+          "Density": 0.00005,
+          "DespawnMode": "Dissolves",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1400,
+          "Size": 65,
+          "VentAmount": 6,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 6000
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "phosphateSmallChunkBanana": {
+          "Name": "SMALL_PHOSPHATE_CHUNK_BANANA",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/easter_eggs/PhosphateRockLittleBanana.tscn",
+              "ConvexShapePath": "res://assets/models/easter_eggs/LittleBanana.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/easter_eggs/PhosphateRockLittleBanana.tscn",
+              "ConvexShapePath": "res://assets/models/easter_eggs/LittleBanana.shape"
+            }
+          ],
+          "Density": 0.00005,
+          "DespawnMode": "Dissolves",
+          "Radius": 3,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2100,
+          "Size": 8,
+          "VentAmount": 0.3,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 50
+            }
+          }
+        },
+        "phosphateBigChunkBanana": {
+          "Name": "BIG_PHOSPHATE_CHUNK_BANANA",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/easter_eggs/PhosphateRockBigBanana.tscn",
+              "ConvexShapePath": "res://assets/models/easter_eggs/BigBanana.shape"
+            }
+          ],
+          "Density": 0.000001,
+          "DespawnMode": "Dissolves",
+          "Radius": 6,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2100,
+          "Size": 65,
+          "VentAmount": 4,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 6000
+            }
+          }
+        },
+        "marineSnow": {
+          "Name": "MARINE_SNOW",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/organelles/NitrogenFixingPlastid.tscn",
+              "ConvexShapePath": "res://assets/models/organelles/NitrogenFixingPlastid.shape"
+            }
+          ],
+          "Density": 0,
+          "DespawnMode": "Dissolves",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1000,
+          "Size": 2,
+          "Damages": 0,
+          "VentAmount": 1,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "ammonia": {
+              "Amount": 60
+            },
+            "phosphates": {
+              "Amount": 60
+            },
+            "glucose": {
+              "Amount": 120
+            }
+          }
+        },
+        "radioactiveChunk": {
+          "Name": "RADIOACTIVE_CHUNK_BANANA",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/easter_eggs/RadioactiveBanana.tscn",
+              "ConvexShapePath": "res://assets/models/easter_eggs/PeeledBanana.shape"
+            }
+          ],
+          "Density": 0.000025,
+          "DespawnMode": "Timed",
+          "Radius": 20,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2500,
+          "Size": 0,
+          "VentAmount": 0,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "LifetimeOverride": 300,
+          "Compounds": {
+            "radiation": {
+              "Amount": 10000
+            }
+          }
+        }
+      },
+      "Compounds": {
+        "ammonia": {
+          "Amount": 180000,
+          "Density": 0.00006,
+          "Ambient": 0
+        },
+        "glucose": {
+          "Amount": 112500,
+          "Density": 0.00004,
+          "Ambient": 0
+        },
+        "phosphates": {
+          "Amount": 225000,
+          "Density": 0.00006,
+          "Ambient": 0
+        },
+        "hydrogensulfide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "oxygen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "carbondioxide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.09
+        },
+        "nitrogen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.6
+        },
+        "sunlight": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 1
+        },
+        "temperature": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 17
+        }
+      }
+    },
+    "Terrain": {
+      "MinClusters": 0,
+      "MaxClusters": 2,
+      "PotentialClusters": [
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": -55,
+                    "y": 1,
+                    "z": 38
+                  },
+                  "RandomRotation": "Disabled"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": -55,
+                    "y": 0,
+                    "z": 29
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": -56,
+                    "y": 3,
+                    "z": 15
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": -57,
+                    "y": 4,
+                    "z": 4
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": -51,
+                    "y": 5,
+                    "z": -7
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": -42,
+                    "y": 5,
+                    "z": -14
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": -31,
+                    "y": 5,
+                    "z": -19
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": -21,
+                    "y": 5,
+                    "z": -21
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": -8,
+                    "y": 5,
+                    "z": -23
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": 3,
+                    "y": 5,
+                    "z": -23
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": 11,
+                    "y": 5,
+                    "z": -22
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": 21,
+                    "y": 5,
+                    "z": -21
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": 30,
+                    "y": 5,
+                    "z": -18
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": 38,
+                    "y": 5,
+                    "z": -14
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": 45,
+                    "y": 5,
+                    "z": -10
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": 51,
+                    "y": 5,
+                    "z": -4
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": 56,
+                    "y": 4,
+                    "z": 3
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": 59,
+                    "y": 3,
+                    "z": 12
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": 63,
+                    "y": 0,
+                    "z": 20
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": 52,
+                    "y": 3,
+                    "z": 15
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": 44,
+                    "y": 4,
+                    "z": 12
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": 36,
+                    "y": 5,
+                    "z": 8
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": 28,
+                    "y": 5,
+                    "z": 4
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": 21,
+                    "y": 5,
+                    "z": 1
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": 10,
+                    "y": 5,
+                    "z": -2
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 5,
+                    "z": -4
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": -11,
+                    "y": 5,
+                    "z": -3
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": -20,
+                    "y": 5,
+                    "z": 0
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": -29,
+                    "y": 5,
+                    "z": 5
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": -36,
+                    "y": 4,
+                    "z": 11
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": -46,
+                    "y": 3,
+                    "z": 19
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk2.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": -45,
+                    "y": 0,
+                    "z": 3
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk2.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": -32,
+                    "y": 0,
+                    "z": -8
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk2.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": -11,
+                    "y": 0,
+                    "z": -15
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk2.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": 9,
+                    "y": 0,
+                    "z": -13
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk2.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": 27,
+                    "y": 0,
+                    "z": -8
+                  },
+                  "RandomRotation": "Yaw"
+                },
+                {
+                  "Visuals": "PyriteTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk2.shape",
+                  "Radius": 100,
+                  "RelativePosition": {
+                    "x": 44,
+                    "y": 0,
+                    "z": 1
+                  },
+                  "RandomRotation": "Yaw"
+                }
+              ],
+              "RandomRotation": "Disabled"
+            }
+          ],
+          "RandomRotation": "Yaw"
+        },
+        {
+          "RelativeChance": 5,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "ChalcopyriteTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 20,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ],
+              "RandomRotation": "Disabled"
+            }
+          ],
+          "RandomRotation": "Disabled"
+        },
+        {
+          "RelativeChance": 3,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "ChalcopyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk2.shape",
+                  "Radius": 50,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Slight"
+                },
+                {
+                  "Visuals": "ChalcopyriteTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 20,
+                  "RelativePosition": {
+                    "x": 10,
+                    "y": 0,
+                    "z": 2
+                  },
+                  "RandomRotation": "Slight"
+                }
+              ],
+              "RandomRotation": "Yaw"
+            },
+            {
+              "RelativePosition": {
+                "x": 15,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "ChalcopyriteTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/ChalcopyriteTerrainChunk1.shape",
+                  "Radius": 20,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ],
+              "RandomRotation": "Yaw"
+            }
+          ],
+          "RandomRotation": "Disabled"
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "PyriteTerrain1",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/PyriteTerrainChunk1.shape",
+                  "Radius": 14.6,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "RelativeChance": 1,
+          "TerrainGroups": [
+            {
+              "RelativePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "Chunks": [
+                {
+                  "Visuals": "PyriteTerrain2",
+                  "CollisionShapePath": "res://assets/models/microbe_terrain/PyriteTerrainChunk2.shape",
+                  "Radius": 18,
+                  "RelativePosition": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "RandomRotation": "Full"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "speciesInitialCompoundsBiome": {
+    "Name": "VOLCANIC_VENT",
+    "Background": "vent",
+    "Panorama": "res://assets/textures/background/panoramas/HydrothermalVents.png",
+    "Icon": "res://assets/textures/gui/bevel/PatchVents.svg",
+    "Sunlight": {
+      "Colour": {
+        "r": 0.972,
+        "g": 0.788,
+        "b": 0.788,
+        "a": 1
+      },
+      "Energy": 0.8,
+      "Specular": 0.5,
+      "Shadows": true,
+      "Direction": {
+        "x": 0.25,
+        "y": -0.3,
+        "z": 0.75
+      }
+    },
+    "WaterCurrents": {
+      "Speed": 1.0,
+      "Chaoticness": 1.0,
+      "InverseScale": 1.0,
+      "ParticleCount": 1000
+    },
+    "GasVolume": 1,
+    "Conditions": {
+      "Chunks": {
+        "ironSmallChunk": {
+          "Name": "SMALL_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IronRock1.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRock2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock2.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron3.tscn",
+              "ConvexShapePath": "res://assets/models/Iron3.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron4.tscn",
+              "ConvexShapePath": "res://assets/models/Iron4.shape"
+            }
+          ],
+          "Density": 0.00005,
+          "DespawnMode": "Dissolves",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 3,
+          "VentAmount": 0.1,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 15
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "ironBigChunk": {
+          "Name": "BIG_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/Iron5.tscn",
+              "ConvexShapePath": "res://assets/models/Iron5.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRockLarge2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRockLarge2.shape"
+            }
+          ],
+          "Density": 0.00008,
+          "DespawnMode": "Dissolves",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1400,
+          "Size": 100,
+          "VentAmount": 20,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 60000
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        }
+      },
+      "Compounds": {
+        "ammonia": {
+          "Amount": 250000,
+          "Density": 0.00008,
+          "Ambient": 0
+        },
+        "glucose": {
+          "Amount": 125000,
+          "Density": 0.00004,
+          "Ambient": 0
+        },
+        "phosphates": {
+          "Amount": 250000,
+          "Density": 0.00008,
+          "Ambient": 0
+        },
+        "hydrogensulfide": {
+          "Amount": 250000,
+          "Density": 0.00008,
+          "Ambient": 0
+        },
+        "oxygen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.2
+        },
+        "carbondioxide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.3
+        },
+        "nitrogen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.5
+        },
+        "sunlight": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "temperature": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 50
+        }
+      }
+    }
+  },
+  "patchEventTemplateBiome": {
+    "Name": "VOLCANIC_VENT",
+    "Background": "vent",
+    "Panorama": "res://assets/textures/background/panoramas/HydrothermalVents.png",
+    "Icon": "res://assets/textures/gui/bevel/PatchVents.svg",
+    "Sunlight": {
+      "Colour": {
+        "r": 0.972,
+        "g": 0.788,
+        "b": 0.788,
+        "a": 1
+      },
+      "Energy": 0.8,
+      "Specular": 0.5,
+      "Shadows": true,
+      "Direction": {
+        "x": 0.25,
+        "y": -0.3,
+        "z": 0.75
+      }
+    },
+    "WaterCurrents": {
+      "Speed": 0.6,
+      "Chaoticness": 0.5,
+      "InverseScale": 0.6,
+      "ParticleCount": 700
+    },
+    "ActiveMusicContexts": [
+      "PatchVents"
+    ],
+    "GasVolume": 1,
+    "TemperatureVarianceScale": 70,
+    "Conditions": {
+      "Chunks": {
+        "glaciationIceShard": {
+          "Name": "ICESHARD",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/Iceshard1.tscn",
+              "ConvexShapePath": "res://assets/models/Iceshard1.shape"
+            }
+          ],
+          "Density": 0.00009,
+          "DespawnMode": "Permanent",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 500,
+          "Damages": 10,
+          "DeleteOnTouch": true,
+          "Compounds": {},
+          "DamageType": "ice"
+        },
+        "glaciationIceChunkSmall": {
+          "Name": "ICE_CHUNK_SMALL",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IceChunkSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/IceChunkSmall1.shape",
+              "MissingDefaultShaderSupport": true
+            },
+            {
+              "ScenePath": "res://assets/models/IceChunkSmall2.tscn",
+              "ConvexShapePath": "res://assets/models/IceChunkSmall2.shape",
+              "MissingDefaultShaderSupport": true
+            }
+          ],
+          "Density": 0.00009,
+          "DespawnMode": "Timed",
+          "Radius": 2,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 1000,
+          "Damages": 30,
+          "DeleteOnTouch": false,
+          "Compounds": {},
+          "DamageType": "ice"
+        },
+        "glaciationIceChunkBig": {
+          "Name": "ICE_CHUNK_BIG",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IceChunkLarge1.tscn",
+              "ConvexShapePath": "res://assets/models/IceChunkLarge1.shape",
+              "MissingDefaultShaderSupport": true
+            },
+            {
+              "ScenePath": "res://assets/models/IceChunkLarge2.tscn",
+              "ConvexShapePath": "res://assets/models/IceChunkLarge2.shape",
+              "MissingDefaultShaderSupport": true
+            },
+            {
+              "ScenePath": "res://assets/models/IceChunkLarge3.tscn",
+              "ConvexShapePath": "res://assets/models/IceChunkLarge3.shape",
+              "MissingDefaultShaderSupport": true
+            }
+          ],
+          "Density": 0.00009,
+          "DespawnMode": "Timed",
+          "Radius": 6,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 1200,
+          "Damages": 30,
+          "DeleteOnTouch": false,
+          "Compounds": {},
+          "DamageType": "ice"
+        },
+        "glaciationIceSnowflake": {
+          "Name": "SNOWFLAKE",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IceChunkSnowflake.tscn",
+              "ConvexShapePath": "res://assets/models/IceChunkSnowflake.shape"
+            }
+          ],
+          "Density": 0.00005,
+          "DespawnMode": "Dissolves",
+          "Radius": 6,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 1500,
+          "VentAmount": 0.01,
+          "Damages": 30,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 0.6
+            }
+          },
+          "DamageType": "ice"
+        },
+        "glaciationIceSnowflakeBig": {
+          "Name": "ICE_SNOWFLAKE_BIG",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IceSnowflakeChunk1.tscn",
+              "ConvexShapePath": "res://assets/models/IceSnowflakeChunk1Shape.json",
+              "MissingDefaultShaderSupport": true
+            },
+            {
+              "ScenePath": "res://assets/models/IceSnowflakeChunk2.tscn",
+              "ConvexShapePath": "res://assets/models/IceSnowflakeChunk2.shape",
+              "MissingDefaultShaderSupport": true
+            },
+            {
+              "ScenePath": "res://assets/models/IceSnowflakeChunk3.tscn",
+              "ConvexShapePath": "res://assets/models/IceSnowflakeChunk3Shape.json",
+              "MissingDefaultShaderSupport": true
+            }
+          ],
+          "Density": 0.00007,
+          "DespawnMode": "Timed",
+          "Radius": 40,
+          "ChunkScale": 1,
+          "PhysicsDensity": 10000,
+          "Size": 1200,
+          "Damages": 45,
+          "DeleteOnTouch": false,
+          "Compounds": {},
+          "DamageType": "ice"
+        },
+        "meteorIronSmallChunk": {
+          "Name": "SMALL_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IronRock1.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRock2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock2.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron3.tscn",
+              "ConvexShapePath": "res://assets/models/Iron3.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron4.tscn",
+              "ConvexShapePath": "res://assets/models/Iron4.shape"
+            }
+          ],
+          "Density": 0.00009,
+          "DespawnMode": "Dissolves",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 3,
+          "VentAmount": 0.1,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 25
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "meteorIronBigChunk": {
+          "Name": "BIG_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/Iron5.tscn",
+              "ConvexShapePath": "res://assets/models/Iron5.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRockLarge2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRockLarge2.shape"
+            }
+          ],
+          "Density": 0.00009,
+          "DespawnMode": "Dissolves",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1400,
+          "Size": 100,
+          "VentAmount": 20,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 88000
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "meteorSulfurSmallChunk": {
+          "Name": "SMALL_SULFUR_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/SulfurChunkSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/SulfurChunkAluniteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkAluniteSmall1.shape"
+            }
+          ],
+          "Density": 0.00009,
+          "DespawnMode": "Dissolves",
+          "Radius": 3,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2500,
+          "Size": 10,
+          "VentAmount": 0.7,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "hydrogensulfide": {
+              "Amount": 100
+            }
+          }
+        },
+        "meteorSulfurMediumChunk": {
+          "Name": "MEDIUM_SULFUR_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/SulfurChunkAluniteMedium1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkAluniteMedium1.shape"
+            }
+          ],
+          "Density": 0.00009,
+          "DespawnMode": "Dissolves",
+          "Radius": 7,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1500,
+          "Size": 55,
+          "VentAmount": 1.6,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "hydrogensulfide": {
+              "Amount": 5000
+            }
+          }
+        },
+        "meteorSulfurLargeChunk": {
+          "Name": "LARGE_SULFUR_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/SulfurChunkAluniteLarge1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkAluniteLarge1.shape"
+            }
+          ],
+          "Density": 0.00009,
+          "DespawnMode": "Dissolves",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1500,
+          "Size": 100,
+          "VentAmount": 8,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "hydrogensulfide": {
+              "Amount": 20000
+            }
+          }
+        },
+        "meteorPhosphateSmallChunk": {
+          "Name": "SMALL_PHOSPHATE_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkApatiteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkApatiteSmall1.shape"
+            }
+          ],
+          "Density": 0.00009,
+          "DespawnMode": "Dissolves",
+          "Radius": 3,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2100,
+          "Size": 8,
+          "VentAmount": 0.3,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 20
+            }
+          }
+        },
+        "meteorPhosphateBigChunk": {
+          "Name": "BIG_PHOSPHATE_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkApatiteLarge1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkApatiteLarge1.shape"
+            }
+          ],
+          "Density": 0.00009,
+          "DespawnMode": "Dissolves",
+          "Radius": 6,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2100,
+          "Size": 65,
+          "VentAmount": 8,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 15000
+            }
+          }
+        },
+        "meteorRadioactiveChunk": {
+          "Name": "RADIOACTIVE_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/RadioactiveChunk1.tscn",
+              "ConvexShapePath": "res://assets/models/RadioactiveChunk1.shape"
+            }
+          ],
+          "Density": 0.000075,
+          "DespawnMode": "Timed",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2500,
+          "Size": 0,
+          "VentAmount": 0,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "LifetimeOverride": 300,
+          "Compounds": {
+            "radiation": {
+              "Amount": 10000
+            }
+          }
+        },
+        "ironSmallChunk": {
+          "Name": "SMALL_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/IronRock1.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRock2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRock2.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron3.tscn",
+              "ConvexShapePath": "res://assets/models/Iron3.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/Iron4.tscn",
+              "ConvexShapePath": "res://assets/models/Iron4.shape"
+            }
+          ],
+          "Density": 0.00001,
+          "DespawnMode": "Dissolves",
+          "Radius": 1,
+          "ChunkScale": 1,
+          "PhysicsDensity": 4000,
+          "Size": 3,
+          "VentAmount": 0.1,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 25
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "ironBigChunk": {
+          "Name": "BIG_IRON_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/Iron5.tscn",
+              "ConvexShapePath": "res://assets/models/Iron5.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/IronRockLarge2.tscn",
+              "ConvexShapePath": "res://assets/models/IronRockLarge2.shape"
+            }
+          ],
+          "Density": 0.000001,
+          "DespawnMode": "Dissolves",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1400,
+          "Size": 100,
+          "VentAmount": 20,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "iron": {
+              "Amount": 60000
+            }
+          },
+          "DissolverEnzyme": "rusticyanin"
+        },
+        "sulfurSmallChunk": {
+          "Name": "SMALL_SULFUR_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/SulfurChunkSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkSmall1.shape"
+            },
+            {
+              "ScenePath": "res://assets/models/SulfurChunkAluniteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkAluniteSmall1.shape"
+            }
+          ],
+          "Density": 0.000001,
+          "DespawnMode": "Dissolves",
+          "Radius": 3,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2500,
+          "Size": 10,
+          "VentAmount": 0.7,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "hydrogensulfide": {
+              "Amount": 60
+            }
+          }
+        },
+        "sulfurMediumChunk": {
+          "Name": "MEDIUM_SULFUR_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/SulfurChunkAluniteMedium1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkAluniteMedium1.shape"
+            }
+          ],
+          "Density": 0.000001,
+          "DespawnMode": "Dissolves",
+          "Radius": 7,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1500,
+          "Size": 55,
+          "VentAmount": 1.6,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "hydrogensulfide": {
+              "Amount": 4000
+            }
+          }
+        },
+        "sulfurLargeChunk": {
+          "Name": "LARGE_SULFUR_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/SulfurChunkAluniteLarge1.tscn",
+              "ConvexShapePath": "res://assets/models/SulfurChunkAluniteLarge1.shape"
+            }
+          ],
+          "Density": 0.000001,
+          "DespawnMode": "Dissolves",
+          "Radius": 10,
+          "ChunkScale": 1,
+          "PhysicsDensity": 1500,
+          "Size": 100,
+          "VentAmount": 8,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "hydrogensulfide": {
+              "Amount": 16000
+            }
+          }
+        },
+        "phosphateSmallChunk": {
+          "Name": "SMALL_PHOSPHATE_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkApatiteSmall1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkApatiteSmall1.shape"
+            }
+          ],
+          "Density": 0.000001,
+          "DespawnMode": "Dissolves",
+          "Radius": 3,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2100,
+          "Size": 8,
+          "VentAmount": 0.3,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 10
+            }
+          }
+        },
+        "phosphateBigChunk": {
+          "Name": "BIG_PHOSPHATE_CHUNK",
+          "Meshes": [
+            {
+              "ScenePath": "res://assets/models/PhosphateChunkApatiteLarge1.tscn",
+              "ConvexShapePath": "res://assets/models/PhosphateChunkApatiteLarge1.shape"
+            }
+          ],
+          "Density": 0.000001,
+          "DespawnMode": "Dissolves",
+          "Radius": 6,
+          "ChunkScale": 1,
+          "PhysicsDensity": 2100,
+          "Size": 65,
+          "VentAmount": 8,
+          "Damages": 0,
+          "DeleteOnTouch": false,
+          "Compounds": {
+            "phosphates": {
+              "Amount": 15000
+            }
+          }
+        }
+      },
+      "Compounds": {
+        "ammonia": {
+          "Amount": 200000,
+          "Density": 0.00006,
+          "Ambient": 0
+        },
+        "glucose": {
+          "Amount": 125000,
+          "Density": 0.00004,
+          "Ambient": 0
+        },
+        "phosphates": {
+          "Amount": 250000,
+          "Density": 0.00006,
+          "Ambient": 0
+        },
+        "hydrogensulfide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "oxygen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0
+        },
+        "carbondioxide": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.08
+        },
+        "nitrogen": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.6
+        },
+        "sunlight": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": 0.5
+        },
+        "temperature": {
+          "Amount": 0,
+          "Density": 0,
+          "Ambient": -1
+        }
+      }
+    }
+  }
+}

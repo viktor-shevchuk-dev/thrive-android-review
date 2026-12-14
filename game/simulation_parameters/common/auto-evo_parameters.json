@@ -1,0 +1,5 @@
+﻿{
+  "MutationsPerSpecies": 5,
+  "MoveAttemptsPerSpecies": 8,
+  "StrictNicheCompetition": true
+}
